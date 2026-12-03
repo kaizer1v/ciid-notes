@@ -1,3 +1,6 @@
+---
+dg-publish: true
+---
 # 🧰 The Toolkit
 
 A toolbox and its manual. Built from weeks 1–8 at CIID, to open when I'm stuck on a real project.

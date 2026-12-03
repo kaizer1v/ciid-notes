@@ -1,3 +1,6 @@
+---
+dg-publish: true
+---
 # Intro to Workshops
 
 Andrea Desiato - from south of Italy, CIID 2018 (in copenhagen) - advertising, teaching, freelancing

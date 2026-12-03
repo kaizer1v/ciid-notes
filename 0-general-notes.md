@@ -1,6 +1,13 @@
-# Why take notes?
+# Learnings
 
-Purpose: A set of notes, that I can refer and remind me what I did and in what situation would I do something... almost like a toolkit and a manual to a toolkit. Make it look like that, feel like that.. take the metaphor of that too.
+- Try and stick to references that are given / provided and find a way to utilise it. Whenever you feel lost, come back to the "compass" which is the reference material. But also allow yourself to wander.
+
+- Focus on applying the principles rather than thinking too much about theory and about how it would work etc. There is enough information to begin with and start practicing. I dilly dally with decisions. When I encounter a time when it's hard to make a decision, rely on existing frameworks
+
+## About holding strong opinions
+Having a very strong opinion of something, is a sign that you need to validate that by conducting an experiment
+
+------
 
 # General notes that are generic
 
@@ -19,7 +26,7 @@ I asked AI, what does an interaction designer really do? It boiled down to some 
 > Listen, build, test & repeat
 
 1. Listen - to understand the problem deeper and clearly, sometimes to discover not-so-obvious things (also observe & document etc.)
-2. Build - prototype in order to test and evaulate, make from the information at hand
+2. Build - prototype in order to test and evaluate, make from the information at hand
 3. Test - Evaluate and gather feedback. Almost like listen and observe again
 
 
@@ -85,8 +92,6 @@ This is personally a very deep pursuit to figure out when particuarly choosing a
 > What are the goals of learning? What should be the goals or learning?
 - to be able to put into practice
 - to be able to demonstrate it into a practical scenario (a 'real' problem)
-- 
-
 - One of the biggest things that I have learnt about participating at CIID remotely is - how much structure and accountability that it provides that I was unable to replicate by my own. Firstly, there's nothing apart from CIID i.e. no job. So, my time is dedicated to playing and exploring a new area of design every week. Something that is very hard to replicate with a job, because often times, the motivation or energy levels drop down for me to start exploring or enjoying. 
 
 - Teaching is learning. I started to write and reflect more, as if talking to myself which is being vocal about my own thoughts. Hearing and reading them back enforces data into knowledge.
@@ -98,20 +103,13 @@ This is personally a very deep pursuit to figure out when particuarly choosing a
 - A sense of time bound deadline, every Friday being a presentation day
 
 These raised questions like (what and how would I continue doing it post CIID?)
+
 > how is accountability and self discipline related? how to strengthen both for self
-
-
-
----- 
-
-Fucking doing this remotely is really really really pushing me beyond this goddamn comfort zone. I really am unable to fcking catchup with what's being said and I need to do this by myself and read it by myself
-
-I really need additional time to catchup with the content
-
-
-24 Nov - 2026
 
 -----
 
-* Every week at CIID are a bunch of toolboxes
-* It accumulates every week - learn to use and play with these tools and learn how to combine them to upgrade these tools
+# Why take notes?
+
+Purpose: A set of notes, that I can refer and remind me what I did and in what situation would I do something... almost like a toolkit and a manual to a toolkit. Make it look like that, feel like that.. take the metaphor of that too.
+
+-----

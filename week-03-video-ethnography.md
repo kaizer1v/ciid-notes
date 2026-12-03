@@ -1,3 +1,6 @@
+---
+dg-publish: true
+---
 # Video Ethnography
 
 Priscilla Ferreira - Originally from Brazil, runs a studio in Paris
@@ -74,9 +77,6 @@ focus on artisnal work
 participatory + sensory
 1 - 1:30 long video (exploration)
 focus on the person + env around them (working): goal: ...
-
-
-- ceremic artist, 
 
 **TODO**
 1. build a guide (themes of exploration)

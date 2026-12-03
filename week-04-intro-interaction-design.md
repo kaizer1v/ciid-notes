@@ -1,3 +1,6 @@
+---
+dg-publish: true
+---
 # Intro to interaction design
 
 - Erik Dahl (https://www.dahl.studio/)

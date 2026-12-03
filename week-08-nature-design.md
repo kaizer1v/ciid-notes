@@ -70,14 +70,10 @@ look at a biological function -> form an abstracted function -> that brings an o
 
 biology is an inspiration and we dont need to copy from nature directly, but can be inspired to translate it to solve for human problems
 
------
-
-# Day 03
-
 
 -----
 
-# Learninigs / Thoughts / Questions
+# Learnings / Thoughts / Questions
 
 - when thinking in systems, try to identify the nodes/characters/elements of the system first, then see the relationships b/w each of them. Think of these relationships as 'verbs' that was moving b/w them
 - Then, look into ...
@@ -99,6 +95,25 @@ One of the biggest thing about system thinking is, if you are able to simulate t
 
 Largely, the way we went broad and narrowed down (double diamond) was almost camoflagued in the way we worked on the process/sessions. 
 
+## Meditation
+The daily meditation works - a good ritual to begin the day with. Take away a question in mind for the rest of the day.
+
+> What would a tree sacrifice or take from others in order to survive in grow
+
+> What is that I am giving back to the group? What am I taking from the group?
+## Bio-mimicry
+
+There are patterns and behaviours in nature that we could take inspiration from, learn from, and refer from. 
+
+* Ibis fly in the shape of a 'V' where they keep switching the leader, for them not to loose too much energy
+* Chimps also reconcile immediately after a conflict
+* ...
+There are many in the references mentioned below
+
+There are specific framework principles that help us to understand the knowledge that we have gathered and pin point the function (verb)
+
+> Given a set of system constraints and principles, the elements that arise from within the system are almost obvious in nature
+
 # References / Links / Read More
 - Donella meadows - what is a system. Thinking in system
 - Nature’s Unifying patterns
@@ -109,13 +124,21 @@ To read https://toolbox.biomimicry.org/wp-content/uploads/2019/06/NUPs-Examples-
 https://www.linkedin.com/pulse/biomimicrys-life-principles-teenage-edition-lian-van-leeuwen-murve/
 
 - William McDonough - Nature doesn't have a design problem, people do
-
 - Peter Senge - 
-
 - J. Benyus - mother of biomimicry (see books about that)
-
 - Nature of fashion - explains talks about the circular economy
+- Trust in Nature - Rebecca Mora's work
+- Bio360 Trust in nature report
 
+* https://asknature.org/ - is a great resource to see whatever you do that might be happening in nature, and how to mimic it, learn from it. Even principles can be drawn from nature
+
+* [A very specific report/website/org](https://www.natureoftrust.org/) trying to understand how nature solves for trust
+
+
+
+# Questions / Ponder
+
+* Is there trust in nature? How do they establish it? How would the organism/animal feel when its broken?
 
 
 -----
