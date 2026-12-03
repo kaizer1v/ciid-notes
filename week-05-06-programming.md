@@ -1,6 +1,3 @@
----
-dg-publish: true
----
 # Intro to Programming / Creative coding
 
 * Dennis Paul - https://www.ciid.dk/community/dennis-paul (Munich, Germany)
@@ -22,7 +19,6 @@ Really excited about doing this from a very fresh perspective
 
 > 2 is the oddest prime
 > 
-
 -----
 
 # Day 01

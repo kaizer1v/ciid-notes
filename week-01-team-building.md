@@ -1,37 +1,17 @@
----
-dg-publish: true
----
-# Week 01
+# Team Building
 
-## Day 01
+**Momo Miyazaki**
+- Based out of USA
+- IDP alumni
+- momomiyazaki.design@gmail.com
 
 **Thoughts before I begin**
-The disappointing thing about joining is - I am joining remotely. Thanks to the Italian consulate and the grumpy interviewer who rejected my visa. Regardless, I do start CIID remotely - from Bangalore, from my own room, my own desk, yet preparing to re-apply for my visa.
-
-Momo Miyazaki is our tutor for this week who has planned introduction and ice breaker games.
-
-**Introductions**
-
-- Michael: cycling
-- Davide: host at CIID, mountain climber, cycling, coffee lover
-- Fabio Sergio: staff, Roche 
-- Dennis Paul: lecturer
-- Matteo Signorini: CIID partner projects
-- ...? someone from Albania
-- Line: Denmark, 
-- Momo: Portland Oregon, 
-- Paola: Gigi's assitance (staff)
-- Rocco: 
-
-campagnolo
-
-proseco (2) + campari (3) + soda water/sparkling (1) + lime/ice finisher
+The disappointing thing about joining is - I am joining remotely. Thanks to the Italian consulate and the grumpy interviewer who rejected my visa. Regardless, I do start CIID remotely - from Bangalore, from my own room, my own desk, yet preparing to re-apply for my visa
 
 -----
 
-## Day 02 - Foundations of team work
+# Foundations of team work
 
-momomiyazaki.design@gmail.com
 - jewelry -> product design -> CIID ->
 - Holocaust memorial (from IDEO) -> NASA (mission critical systems) -> civictech work + textile archive art installation
 - 
@@ -59,20 +39,34 @@ Icebreakers are really good. talk to one person, for 3 - 4 mins, and know
 
 -----
 
-### Tools for successful teams
+# Tools for successful teams
 
-**Museum walk**
+## Ice breakers
+If the team members doesn't know eachother, use some ice breaking games to know each other. Take 2 - 3 mins to do
+1. where they are from
+2. what's their background and how they reached here
+3. what's their hobbies, stuff that they like
+4. find something common b/w you and them
+
+At times, for larger teams, there's also **culture of scale** where you scale yourselves based on a set of 20 questions
+- ref: the culture map - erin meyer
+- how to measure culture of an org/team? the authoer says it's multi dimensional
+we learnt when people prefer to work vs who likes to work in silos vs teams
+
+When the team has just started to work together on a project, its probably a good idea to have a team contract. The idea is to put stuff on it that helps operate as a team better and know how they should operate. Stuff like
+- what does success look like for us?
+
+## Museum walks
 - we gathered objects and categorised it in a way that would be exhibited in a museum
 
-**culture of scale**
+## Culture of scale
 we scaled ourselves based on a set of 20 questions.
 - the culture map - erin meyer
 - how to measure culture of an org/team? the authoer says it's multi dimensional
 we learnt when people prefer to work vs who likes to work in silos vs teams
 
-**Forming - Storming - Norming - Performing**
-
-Bruce tuckman (1960s framework)
+## Forming - Storming - Norming - Performing
+A frameowrk by Bruce tuckman (1960s framework)
 
 a good exercise to profile each other
 
@@ -88,27 +82,19 @@ a good exercise to profile each other
 
 2. **Storming** - the ugly part of conflicts/disagreements
 
+3. **Norming** - conscious about other's needs and our needs. achieve trust (usually post conflict)
 
-3. Norming - conscious about other's needs and our needs. achieve trust (usually post conflict)
-
-
-4. Performing - Back into rhythm
-
+4. **Performing** - Back into rhythm
 - similar to doing retros
 - read about team-work frameworks
 
-**Game on**
+## Game on
 Design a game
 1. should be played within 5 mins
 2. definitive winner/loser
 3. ...
 
------
-
-## Day 03 - Ideation
-
-**Brainstorming**
-
+## Brainstorming
 ❌ HMW design a new coffee cup for CIID? vs
 ✅ HMW design a new coffee experience at CIID?
 
@@ -120,26 +106,85 @@ Design a game
     => its good to define a success metric (as on a team contract)
     => 
 
-One of the method is
-
-**Crazy Eights**
+### Crazy Eights
 Within 8 mins, get 8 ideas
 
-**Round Robin**
+### Round Robin
 Additive brainstorming : 1 person puts the idea -> passed to 2nd one who adds something mroe -> passed to 3rd who adds more
 
-**Brainstorm Improv**
+### Brainstorm Improv
 Discuss to come up with new ideas
 
-### Rules of brainstorming
+**Rules of brainstorming**
 
 1. be as visual as possible (this is almost like prototyping)
 2. go for quantity (this is really important to go bredth instead of depth)
 3. stay focused on the topic / define the success factors maybe / contract is good to have (make it while we are brainstorming maybe)
 
-### Project 01
-**The perfect wallet**
+when you want to generate ideas, there are some stuff that are helpful
+- Crazy8 - usually, timebox yourself for 8-10 mins and then come up with 8 - 10 ideas superfast
+- RoundRobin - anotherway is to make an idea, hand it over to next person and let them twist and add their flavour to it
+- Brainstorm Improv - 
 
+**Some rules**
+1. be as visual as possible (this is almost like prototyping)
+2. go for quantity (this is really important to go bredth instead of depth)
+3. stay focused on the topic / define the success factors maybe / contract is good to have (make it while we are brainstorming maybe)
+- Always think visually, draw it out, show it with existing objects or share references (but in context)
+- When there's more than one in the group, it's a good idea to ask them about their idea of success for the project (for the self as well as for the group)
+
+## 4 player model
+this is a david kantor - framework that brings perspectives in brainstorming (everybody plays a bit of these roles)
+- Mover: Proposes an idea, initiates action, or sets a direction
+- Follower: Supports, completes, or builds on a proposal 
+- Opposers: Challenges assumptions, raises concerns, or pushes back on a move
+- Bystander: Steps back to observe the conversation and name patterns or bigger-picture context
+
+These are more like tools to have in mind when the group is stuck, to have this on the conscious mind to be able to choose when to realise and pick this framework
+
+## Decision making frameworks
+When there are too many ideas, take a vote using these lenses
+
+1. Most effective
+2. Most fun to prototype
+3. Most useful / human-centred
+4. Most time/cost effective
+
+You can make your own decision matrices, based on the idea in context and judgement that we want. Here are some that we used
+1. Low impact vs high imact and low effort vs high effort
+2. 
+
+## Timeboxing 
+8 switches with 2 states - 20 mins
+
+One tactic to get through to the goal is
+1. timeboxing
+2. pomodoro (focused sprints)
+
+use this when
+1. when we are stuck and want to unstuck
+2. want to create momentum
+3. when it's hard to focus on things and things are going to wild
+4. when time is of the essence / deadline
+
+
+## Prototpying
+Almost everything is re-designing than just designing from scratch. so does mish-mashing existing stuff together count as a prototype?
+how does AI tools impact the process of prototyping?
+
+but prototyope is also a form of expression / visualisation / communication
+
+"be more scrappy as possible" - whatever exists is part of the prototype
+
+
+### Giving constructive feedback
+When trying to give feedback, categorise the points within 3 buckets i.e. start, stop & continue - what should they start doing and stop doing and what should they continue doing. This gives them a more actionable way to take something and reflect on
+
+-----
+
+# Exercises
+
+## Activity 01 - The perfect wallet
 
 1. current picture - what's he carrying in his bag/pocket/generally
 alan key
@@ -175,95 +220,7 @@ I rarely wear pants/shorts without pockets. PS - like the thing that goes around
 - slim. 
 
 
-**4 player model** david kantor - framework
-
-the perspectives in brainstorming (everybody plays a bit of these roles)
-- mover
-- follower: (?)
-- opposers
-- bystander
-these are more like tools to have in mind when the group is stuck. to have this on the conscious mind to be able to choose when to realise and pick this framework
-
-**decision making frameworks**
-vote for (use these lenses)
-1. most effective
-2. most fun to prototype
-3. most useful / human-centred
-4. most time/cost effective
-
-decision matrices (use your own)
-1. low/high imact / effort
-2. 
-
-
-### Reflect
-
-Govind, Siddhant
-
-**Start**
-- going broader with our ideas (we did, but)
-- should consiciously use the frameworks (again, we did, but these tools should be in the back-of-mind)
-- [Govind] speak up more
-- [Siddhant] be more direct
-
-**Stop**
-- we should never complain about time (this programme is designed around it)
-- not waste time on logistics (remote vs in-person)
-- [vivek] do better illustration + drawing
-
-**Continue**
-- we respected time and didn't feel short of it
-- we divided our tasks/what-to-do really well. it was clear
-- "mover" + "opposer" (Siddhanth)
-- do more of "mover" (Govind)
-- visulised very well (Govind)
-- defining the questions well + aligning on the discussions well
-- [Vivek] continue taking notes + pitch in & fill the gaps
-- [vivek] bring more good questions / perspectives
-- [vivek] good at synthesisng ideas
-
------
-
-## Day 04 - Feedbacks
-
-
-### Feedback
-
-Feedback in context of organisation and teams that one has worked with. usually in this context, its a framework that I would use mostly post project / team-work. Its also good to keep the team contract in context/scale to measure for this discussion.
-
-context - the event you want to discuss about the feedback
-observation - factual description of what occurred
-impact - how it affected the team
-next - suggestions for the future
-
-### Prototypnig
-
-almost everything is re-designing than just designing from scratch. so does mish-mashing existing stuff together count as a prototype?
-how does AI tools impact the process of prototyping?
-
-but prototyope is also a form of expression / visualisation / communication
-
-"be more scrappy as possible" - whatever exists is part of the prototype.
-
-> Affordance
-
-
-### Timeboxing 
-8 switches with 2 states - 20 mins
-
-One tactic to get through to the goal is
-1. timeboxing
-2. pomodoro (focused sprints)
-
-use this when
-1. when we are stuck and want to unstuck
-2. want to create momentum
-3. when it's hard to focus on things and things are going to wild
-4. when time is of the essence / deadline
-5. 
-
-
-### Project
+## Activity 02 - Transcending human life
 
 > Design and prototype an experience that transcends the time scale of a human life.
 
@@ -299,83 +256,60 @@ Audience should be able to experience this fully
 * natural decay / or nature contributing to our planet
 * interjection of us/user
 
-### vote
+**vote**
 2 x 2 matrix
 dot vote
 
-
 - prototype
-
-
 - finesse
-
-
-- ppt*
+- ppt
 
 **Our team Feedback**
 - get to the point faster
 - we had a hard time letting go of our personal ideas -> it cost / showed in the narration
 - we in some ways over emphasised
 
-
-**Notes / feedback to others - the weight of us**
-the question was an assumption (how much would you - maybe you could have asked how much did/have-you)
-- maybe you could have divided the grid into morning/noon/evening/night - and taken count of plastic objects people used during that time
-- 
-
-
-Recipe library
-- it's good to try things out if we are stuck at a particular version of the idea
-- 
-
 "I am here to make mistakes" - "experiment" 
 
 -----
 
-# My Take / Practice
+# Feedback
 
-There were some useful frameworks that we were introduced to. In hindsight, I was able to relate to some of the situations I was in during my work, to see how I could have done it better.
+Govind, Siddhant
 
-### On Ice breakers
-If the team members doesn't know eachother, use some ice breaking games to know each other. Take 2 - 3 mins to do
-1. where they are from
-2. what's their background and how they reached here
-3. what's their hobbies, stuff that they like
-4. find something common b/w you and them
+**Start**
+- going broader with our ideas (we did, but)
+- should consiciously use the frameworks (again, we did, but these tools should be in the back-of-mind)
+- [Govind] speak up more
+- [Siddhant] be more direct
 
-At times, for larger teams, there's also **culture of scale** where you scale yourselves based on a set of 20 questions
-- ref: the culture map - erin meyer
-- how to measure culture of an org/team? the authoer says it's multi dimensional
-we learnt when people prefer to work vs who likes to work in silos vs teams
+**Stop**
+- we should never complain about time (this programme is designed around it)
+- not waste time on logistics (remote vs in-person)
+- [vivek] do better illustration + drawing
 
-When the team has just started to work together on a project, its probably a good idea to have a team contract. The idea is to put stuff on it that helps operate as a team better and know how they should operate. Stuff like
-- what does success look like for us?
-- 
-
-### On brainstorming
-when you want to generate ideas, there are some stuff that are helpful
-- Crazy8 - usually, timebox yourself for 8-10 mins and then come up with 8 - 10 ideas superfast
-- RoundRobin - anotherway is to make an idea, hand it over to next person and let them twist and add their flavour to it
-- Brainstorm Improv - 
-
-**Some rules**
-1. be as visual as possible (this is almost like prototyping)
-2. go for quantity (this is really important to go bredth instead of depth)
-3. stay focused on the topic / define the success factors maybe / contract is good to have (make it while we are brainstorming maybe)
-- Always think visually, draw it out, show it with existing objects or share references (but in context)
-- When there's more than one in the group, it's a good idea to ask them about their idea of success for the project (for the self as well as for the group)
-
-### On defining a direction
-this step is usually followed after a brainstorming session. Document or put it on paper in some form. Once it's out there, an easy way to decide is - use your team contract to define a scale on which you can vote your ideas on. and then each take votes on them. This method is `dot voting` and more quantity helps. After this is when the design process starts -> defining `how might we` statements etc.
+**Continue**
+- we respected time and didn't feel short of it
+- we divided our tasks/what-to-do really well. it was clear
+- "mover" + "opposer" (Siddhanth)
+- do more of "mover" (Govind)
+- visulised very well (Govind)
+- defining the questions well + aligning on the discussions well
+- [Vivek] continue taking notes + pitch in & fill the gaps
+- [vivek] bring more good questions / perspectives
+- [vivek] good at synthesisng ideas
 
 
-### On Giving constructive feedback
-when trying to give feedback, categorise the points within 3 buckets i.e. start, stop & continue - what should they start doing and stop doing and what should they continue doing. This gives them a more actionable way to take something and reflect on
+Feedback in context of organisation and teams that one has worked with. usually in this context, its a framework that I would use mostly post project / team-work. Its also good to keep the team contract in context/scale to measure for this discussion.
 
+context - the event you want to discuss about the feedback
+observation - factual description of what occurred
+impact - how it affected the team
+next - suggestions for the future
 
 -----
 
-# Claude Summary
+# Summary
 
 I took this as Week 1, since that's the file you have open: [week-01-team-building.md](notes-ciid/week-01-team-building.md).
 

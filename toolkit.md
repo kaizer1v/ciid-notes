@@ -3,7 +3,7 @@ dg-publish: true
 ---
 # 🧰 The Toolkit
 
-A toolbox and its manual. Built from weeks 1–8 at CIID, to open when I'm stuck on a real project.
+A toolbox and its manual. Built from weeks 1–10 at CIID, to open when I'm stuck on a real project.
 
 **How to use it**
 1. Find your situation in [Which tool do I grab?](#which-tool-do-i-grab)
@@ -31,8 +31,15 @@ A toolbox and its manual. Built from weeks 1–8 at CIID, to open when I'm stuck
 | Both of us are doing everything at once          | `T5` split the work                                         |
 | The brief is vague, or I don't care about it yet | `F2` rewrite the brief → `L2` specific questions            |
 | I know nothing about this domain                 | `L6` desk research → `L7` interview map                     |
+| I'm about to start research and need a plan      | `L9` research plan → `L10` hypothesis line → `L11` who to learn from |
+| I have strong opinions about the users           | `L10` hypothesis line                                       |
+| I don't know which research method to use        | `L12` say · do · feel · think                               |
+| I need numbers from many people                  | `L15` survey → `L6` desk research                           |
+| I'm stuck inside the domain                      | `L14` analogous experience → `F3` ask nature                |
 | People say one thing, but what do they do?       | `L1` spot observation → `L2` specific questions             |
-| I'm interviewing someone tomorrow                | `L3` prompt guide → `L4` shot list                          |
+| I'm interviewing someone tomorrow                | `L3` prompt guide → `L4` shot list → `L17` activities       |
+| Interview answers stay vague or polite           | `L16` interview moves → `L2` specific questions             |
+| The topic is sensitive (health, money, shame)    | `L18` ethics check                                          |
 | I have hours of recordings                       | `L5` tagged transcript                                      |
 | I have lots of notes and no point                | `M1` affinity map → `M2` insight ladder → `M3` insight test |
 | The data says X, but I don't trust it            | `M4` 5 whys                                                 |
@@ -46,6 +53,7 @@ A toolbox and its manual. Built from weeks 1–8 at CIID, to open when I'm stuck
 | It's too hard to build                           | `P3` simplify to build                                      |
 | I have to give difficult feedback                | `S1` context-observation-impact-next                        |
 | I have to present                                | `S3` story chapters → `S4` process trail                    |
+| The team needs a calmer start to the day         | `T7` morning question                                       |
 
 -----
 
@@ -92,6 +100,11 @@ A toolbox and its manual. Built from weeks 1–8 at CIID, to open when I'm stuck
 - 🔧 One person gives a short tour of something they know well.
 - 📍 [Weeks 5–6](week-05-06-programming.md): Dennis on Umfeld. We also did this at SAP.
 
+### T7. Morning question 🟡
+- 🎯 Starting a working day together, especially on a long project.
+- 🔧 A few quiet minutes together (we did meditation) → take away **one question** to carry through the day.
+- 📍 [Week 8](week-08-nature-design.md): *What would a tree sacrifice or take from others to survive and grow?* led to *What am I giving back to the group, and what am I taking?* It worked as a ritual, and it made me notice what each teammate gives: Andy sees the bigger picture, Govind asks good questions about small things, Nel talks in short bursts.
+
 -----
 
 # Tray L: Look & listen
@@ -100,6 +113,7 @@ A toolbox and its manual. Built from weeks 1–8 at CIID, to open when I'm stuck
 - 🎯 Before designing. People don't observe themselves, they just do.
 - 🔧 Pick a spot, stay, document. Look for **routines, friction, workarounds, interactions, space**. Note one thing that stood out, small details, sounds and senses. Photo and video count as data.
 - 📍 [Week 3](week-03-video-ethnography.md): observation exercise. [Week 8](week-08-nature-design.md): the same eye on plants (what do we see? what do we *not* see? what do we think is happening?).
+- 📍 [Weeks 9–10](week-09-10-people-design.md): observing in silence, to use all the senses. Shruti: simple observation is underrated.
 - 💡 Best question: *what workarounds are people using, and what do they reveal?*
 - ⚠️ Don't think about solutions while observing.
 
@@ -115,6 +129,7 @@ A toolbox and its manual. Built from weeks 1–8 at CIID, to open when I'm stuck
 
 - 📍 [Week 4](week-04-intro-interaction-design.md): "unable to connect at a personal level" was too broad. Jose: break it into smaller components. One artefact can solve one specific aspect.
 - 📍 [Week 1](week-01-team-building.md): our feedback to "The weight of us" team, whose question carried an assumption.
+- 📍 [Weeks 9–10](week-09-10-people-design.md): "anchor to concrete moments". In the role play, the interviewee was told to give only general answers. See `L16`.
 
 ### L3. Prompt guide 🟢
 - 🎯 Any planned interview.
@@ -122,7 +137,11 @@ A toolbox and its manual. Built from weeks 1–8 at CIID, to open when I'm stuck
   - *Person and place:* who are you → what do you enjoy, and why → show me around → a memorable piece or moment.
   - *Object:* what do you carry now → habits and activities → what you wish you could carry → your ideal.
 - 📍 [Week 3](week-03-video-ethnography.md): Riddhi, designer and hobby potter, 4 prompts, 20–30 mins. [Week 1](week-01-team-building.md): the perfect wallet (the second order).
-- ⚠️ Impromptu questions were hard to categorise later. Go in pairs: one moderates, one takes notes.
+- 📍 [Weeks 9–10](week-09-10-people-design.md): a **discussion guide** of *topics*, not a fixed script, so it can follow the conversation and doesn't tire anyone. **Funnel** from factual → emotional and general → personal, so trust builds over time.
+- ⚠️ Impromptu questions were hard to categorise later. Go in pairs, with roles:
+  - *Interviewer:* leads and asks.
+  - *Note taker:* notes, keeps time, photographs what they show.
+  - *Translator (if needed):* translates literally, doesn't interpret. Brief them on the subject first.
 
 ### L4. Shot list 🟢
 - 🎯 Filming or photographing research.
@@ -139,6 +158,7 @@ A toolbox and its manual. Built from weeks 1–8 at CIID, to open when I'm stuck
 - 🎯 New domain, or before meeting an expert.
 - 🔧 Understand the domain → list assumptions and hypotheses → gather sources → write questions → narrow down → work with a researcher.
 - 📍 [Week 7](week-07-data-design.md): Bergamo's circular economy. Group searching filled gaps and produced questions. Also met Beautiful Soup and pandas for data work.
+- 📍 [Weeks 9–10](week-09-10-people-design.md): secondary research as the first step of `L9`, to get an overview before stating assumptions. For numbers and reports: [statista](https://www.statista.com).
 
 ### L7. Interview map 🟢
 - 🎯 One rich stakeholder interview, a whole team to inform.
@@ -150,6 +170,96 @@ A toolbox and its manual. Built from weeks 1–8 at CIID, to open when I'm stuck
 - 🔧 Pick one ordinary object. Ask who, what, when, why. Circle the questions worth chasing.
 - 📍 [Week 7](week-07-data-design.md): a local Bergamo cheese. *How was it made? How old? Why circular?* "Data begins with our curiosity."
 
+### L9. Research plan 🟢
+- 🎯 Before any fieldwork, once desk research (`L6`) has given an overview.
+- 🔧 Answer three questions:
+  ```
+  1. What do we want to learn?   key questions, assumptions, hypotheses (L10), gaps
+  2. Who do we want to learn from?   (L11)
+  3. How?   methods (L12) and activities (L17)
+  ```
+  Then screen and shortlist participants, and run the ethics check (`L18`).
+- 📍 [Weeks 9–10](week-09-10-people-design.md): diaper recycling in Bergamo, [in Figma](https://www.figma.com/board/1mpClBowm3vhObNgoDeK66/People-Centred-Dersign?node-id=0-1&p=f&t=b2jNbfQSsSfakopw-0). Gaps we chose: what stops people quitting single-use diapers? What would they need to recycle them? What would motivate them to take part?
+- 💡 The goal isn't to understand the now, but to understand *enough* of the now to inspire the next. "Enough" is a muscle built with repetition.
+- ⚠️ The participants we got weren't the ones we planned for, and we had to retrofit our questions. Expect it: keep the *what* steady and flex the *who* and *how* ✏️.
+
+### L10. Hypothesis line 🟢
+- 🎯 A belief about users the team keeps circling, or one I feel strongly about.
+- 🔧 Sort each statement: **assumption** (taken as given) · **hypothesis** (testable) · **gap** (want to understand). Write hypotheses as `We believe (X) because (Y)`, then reframe them so they can be tested: `If (change), then (people will ...)`.
+- 📍 [Weeks 9–10](week-09-10-people-design.md): *We believe people don't use cloth diapers because washing them is a chore or they're expensive* → *If cloth diapers are easy to wash, people will switch.* Assumptions we named: a recycling programme will exist, and parents who switched to cloth did it for the environment.
+- 💡 A strong opinion is a sign to run an experiment.
+
+### L11. Who to learn from 🟢
+- 🎯 Choosing participants.
+- 🔧 List people across these groups, and write next to each what I want to learn from them:
+  - **Current users** of existing products and services
+  - **Might-be users** of a new idea
+  - **Extreme users**, who are acutely aware and give intense data points
+  - **Experts** in the domain
+  - **More-than-human** stakeholders (nature, the tree)
+- 📍 [Weeks 9–10](week-09-10-people-design.md): parents who switched to cloth (why? was it easy? cheaper?), parents who stopped diapers early, new parents, parents of 1- and 2-year-olds, childcare facilities, parents keen on or reluctant about recycling. Extremes: cloth-only or no-diaper families.
+- ⚠️ What counts as "extreme" depends on the problem. Define it each time.
+
+### L12. Say · do · feel · think ⚪️
+- 🎯 Choosing a research method.
+- 🔧 What people say, do, feel and think are all different (they often say what they aspire to). Pick the layer, then the method:
+
+  | Layer | Methods |
+  |---|---|
+  | **Say** | interviews (in-context `L3`, intercept `L13`), group discussions |
+  | **Do** | observation `L1`, behavioural data, diary studies `L17` |
+  | **Feel** | immersive experiences: log or live the person's life |
+  | **Think** | surveys `L15`, online tests |
+
+  *Qualitative:* deep, with few people. *Quantitative:* broad, with many. *Secondary:* from the desk (`L6`).
+- 📍 Introduced in [Weeks 9–10](week-09-10-people-design.md).
+- ⚠️ Group discussions bias people. Use them only with one specific topic that can sustain a group. In-context interviews let you *see*, not just hear.
+
+### L13. Intercept interview 🟢
+- 🎯 Quick, simple reactions from the public.
+- 🔧 Stop someone in the street. Ask one short, simple question they might know about. Nothing sensitive.
+- 📍 [Weeks 9–10](week-09-10-people-design.md): diaper research.
+- ⚠️ Our feedback: the intercepts weren't very helpful. Use them for breadth, not depth ✏️.
+
+### L14. Analogous experience ⚪️
+- 🎯 Stuck inside the domain, or needing a fresh angle.
+- 🔧 Find another domain where a similar problem has been solved, and go and observe it. Note how close the match is, and what does and doesn't carry over.
+- 📍 Introduced in [Weeks 9–10](week-09-10-people-design.md). Nature is one analogous domain, so it's a cousin of `F3` ✏️.
+
+### L15. Survey ⚪️
+- 🎯 I need numbers across many people, usually after qualitative work.
+- 🔧 Before sending:
+  - [ ] I know what I'll do with every answer (else cut the question)
+  - [ ] Piloted: the questions read as I intended
+  - [ ] I've thought about who will receive it
+- 📍 Introduced in [Weeks 9–10](week-09-10-people-design.md). Check [statista](https://www.statista.com) first in case the numbers already exist.
+
+### L16. Interview moves 🟡
+- 🎯 During any interview, especially when answers stay general.
+- 🔧 Ask open questions and don't lead · anchor to concrete moments (`L2`) · ask why when curious · let silences sit · ask them to **show** you where and with what · probe inconsistencies kindly: *"You said X, and earlier you mentioned Y. What was different about Y?"*
+- 📍 [Weeks 9–10](week-09-10-people-design.md), role play with Mati. As interviewee, I had to give only general answers, which was hard. As interviewer, I had to get past her general answers with 5 whys (`M4`). Rather than asking "why?" outright, catch something interesting and ask *"why is that...?"* or *"can you tell me more...?"*
+- ⚠️ Silence feels awkward. Wait anyway.
+
+### L17. Interview activities ⚪️
+- 🎯 Questions alone aren't getting there, or the topic is abstract or in the future.
+- 🔧 Bring an activity:
+
+  | Activity | How |
+  |---|---|
+  | **Timeline** | They draw how something changed over time ✏️ |
+  | **Card sort** | Pre-made cards: "this or that?", then they group them into categories |
+  | **Sacrificial concept** | A hypothetical or extreme idea to provoke a reaction. It's not meant to be built |
+  | **Diary study** | They log behaviour over days (form, WhatsApp) |
+  | **Magic object** | An object role-plays the product we might make, to uncover needs, wishes and scenarios |
+
+- 📍 Introduced in [Weeks 9–10](week-09-10-people-design.md).
+- ⚠️ Diary studies are demanding: people have to remember. Make logging as easy as possible.
+
+### L18. Ethics check ⚪️
+- 🎯 Health, money, shame, or anything people might regret sharing.
+- 🔧 Ethics isn't just consent or regulation. Before: consent, how data is recorded and stored, whether they can see and delete it (privacy law), how to compensate them. During: notice discomfort, and be ready to move on. After: nothing recorded should expose who they are.
+- 📍 Introduced in [Weeks 9–10](week-09-10-people-design.md). A sensitive question in a health interview is like stomping into a flowing river: all the sediment rises and unsettles.
+
 -----
 
 # Tray M: Make sense
@@ -158,6 +268,11 @@ A toolbox and its manual. Built from weeks 1–8 at CIID, to open when I'm stuck
 - 🎯 Many responses, no pattern yet.
 - 🔧 One note per point → group what feels similar → name each group → look for outliers too.
 - 📍 [Week 4](week-04-intro-interaction-design.md): clustering responses about being remote.
+- 📍 [Weeks 9–10](week-09-10-people-design.md), the full synthesis steps:
+  1. **Externalise:** put everything where everyone can see it. Not in my head.
+  2. **Group, and say why:** write 1–2 sentences on why each group belongs together. Do it with stakeholders for more points of view.
+  3. A bucket that's too full isn't granular enough. Split it into sub-groups.
+- 💡 Research breaks assumptions into small pieces. Synthesis puts the pieces back together in a combination that breaks the assumptions.
 
 ### M2. Insight ladder 🟡
 - 🎯 I have clusters and need a "so what".
@@ -168,6 +283,7 @@ A toolbox and its manual. Built from weeks 1–8 at CIID, to open when I'm stuck
   4. **Insight:** pattern + why + a tension, opening a design question.
      ✏️ *e.g. Remote students depend on asking to stay included, but the gaps that matter most are the ones they can't see to ask about.*
 - 📍 [Week 4](week-04-intro-interaction-design.md): the remote student brief.
+- 📍 [Weeks 9–10](week-09-10-people-design.md), in short: **observations + interpretations = insights**. An insight is about people's behaviours and motivations, and drives new ideas.
 
 ### M3. Insight test ⚪️
 - 🎯 Before building anything on an insight.
@@ -177,12 +293,16 @@ A toolbox and its manual. Built from weeks 1–8 at CIID, to open when I'm stuck
   - [ ] Breaks if I swap in another group
   - [ ] Names a tension
   - [ ] Contains no solution ("so what", not "so build this")
-- 📍 Written up in [week 4](week-04-intro-interaction-design.md).
+  - [ ] States a point of view that someone could disagree with
+  - [ ] Passes "so what?": it sparks a direction, not "maybe that's how it is"
+- 📍 Written up in [week 4](week-04-intro-interaction-design.md). The last two came from [Weeks 9–10](week-09-10-people-design.md).
 
-### M4. 5 Whys ⚪️
-- 🎯 Data or a request points at a symptom.
+### M4. 5 Whys 🟡
+- 🎯 Data or a request points at a symptom, or an interviewee stays on the surface.
 - 🔧 Ask why, then why to the answer, about five times. Stop where you can act.
 - 📍 Introduced in [week 7](week-07-data-design.md), with the reminder that correlation isn't causation.
+- 📍 [Weeks 9–10](week-09-10-people-design.md): used in the interview role play (`L16`). I had to nudge and give pointers.
+- ⚠️ In an interview, a bare "why?" five times feels like interrogation. Use *"why is that...?"* and *"tell me more"*.
 
 ### M5. Meaning behind the action ⚪️
 - 🎯 A behaviour looks odd or irrational.
@@ -193,6 +313,7 @@ A toolbox and its manual. Built from weeks 1–8 at CIID, to open when I'm stuck
 - 🎯 Many actors, where fixing one thing shifts another.
 - 🔧 Nodes first → arrows as **verbs** → for each: who benefits? what is given and taken? → what goes in and out? → patterns → behaviour → **leverage points**, where a nudge shifts the whole.
 - 📍 [Week 8](week-08-nature-design.md): connections between elements of nature. Then the question for our project: what does nature do when we discard a diaper?
+- 💡 If you can simulate a system's core conditions, what emerges from them becomes fairly "obvious". Read: Donella Meadows, *Thinking in Systems*.
 
 -----
 
@@ -212,6 +333,8 @@ A toolbox and its manual. Built from weeks 1–8 at CIID, to open when I'm stuck
 - 🎯 The obvious solutions are exhausted, or materials and resources matter.
 - 🔧 `What does nature [function] in [context]?` → biological function → abstract it → design opportunity. Look at three levels: form, process, system. Translate, don't copy.
 - 📍 [Week 8](week-08-nature-design.md): how camels regulate temperature, ceramics from how seashells form, Velcro. In [week 2](week-02-intro-labs.md) a weaver bird's nest had already inspired our bird feeder 🟢.
+- 💡 Look for the **verb**: how does a camel stay *hydrated*? How does a pebble plant *filter* sunlight to save water? Behaviours count too: ibises fly in a V and swap the leader to save energy; chimps reconcile straight after a conflict.
+- 📍 Search by function at [AskNature](https://asknature.org/). For trust specifically: [Nature of Trust](https://www.natureoftrust.org/).
 
 -----
 
@@ -377,7 +500,7 @@ A toolbox and its manual. Built from weeks 1–8 at CIID, to open when I'm stuck
 ### S2. Start / stop / continue 🟢
 - 🎯 End of a project or sprint.
 - 🔧 Each person gives each teammate one or more of each. Make them actionable.
-- 📍 [Week 1](week-01-team-building.md): wallet project. [Week 4](week-04-intro-interaction-design.md): both ways.
+- 📍 [Week 1](week-01-team-building.md): wallet project. [Week 4](week-04-intro-interaction-design.md): both ways. [Weeks 9–10](week-09-10-people-design.md): we drifted apart in the first few days, then converged on one focus area.
 - 💡 Mine to keep reading: stop saying "it's fine", don't compete, go easier on myself, draw more. Keep: notes, good questions, synthesis.
 
 ### S3. Story chapters 🟢
@@ -400,22 +523,26 @@ Tools snapped together for real-life jobs ✏️
 |---|---|
 | **Kick off a project** | `T1` → `T3` → `T5` → `L6` |
 | **A stakeholder hands me a solution** | `M4` → `L2` → `M2` → `F1` |
-| **Research sprint** | `L6` → `L3` + `L4` → `L1` → `L5` → `M1` → `M2` → `M3` |
+| **Plan research** | `L6` → `L9` → `L10` → `L11` → `L12` → `L18` |
+| **Research sprint** | `L9` → `L3` + `L4` → `L16` + `L17` → `L1` → `L5` → `M1` → `M2` → `M3` |
+| **Sensitive topic (health, money)** | `L18` → `L11` → `L3` → `L16` → `L17` (sacrificial concept, magic object) |
 | **One-day concept** | `F1` → `I1` → `I2` → `D1` → `P1` → `P2` → `S2` |
 | **Fix an existing product** | `L1` → `X3` → `X4` → `F1` → `P2` → test |
 | **Design a new interaction** | `F1` → `X1` → `X2` → `I4` → `X6` → `P2` |
 | **"We have this cool tech"** | `P4` → `I3` → `D1` → `P5` → `S4` |
-| **Policy or sustainability problem** | `L6` → `L7` → `M6` → `M4` → `F3` → `F1` |
+| **Policy or sustainability problem** | `L6` → `L7` → `M6` → `M4` → `F3` → `L14` → `F1` |
 | **Physical product** | `F3` → sketch → `P2` → feedback → `P3` → `P8` |
 | **Team is in trouble** | `T4` → `S1` → reopen `T3` → `T5` |
 
 CIID's mantra is the master sequence: **Listen** (L, M, F) → **Build** (I, D, X, P) → **Test** (back to L) → **repeat**. T and S run throughout.
 
+Underneath it is the double diamond: go broad, then narrow down, twice. First find the *right problem*, then make the *problem right* ([week 8](week-08-nature-design.md), [weeks 9–10](week-09-10-people-design.md)).
+
 -----
 
 # Workbench
 
-**Sharpen next** (the ⚪️ tools): `T4` `M3` `M4` `M5` `F3` `I1` `I2` `X3` `X4` `X5` `X6` `P7` `S1`. Pick one per week and use it on purpose.
+**Sharpen next** (the ⚪️ tools): `T4` `L12` `L14` `L15` `L17` `L18` `M3` `M5` `F3` `I1` `I2` `X3` `X4` `X5` `X6` `P7` `S1`. Pick one per week and use it on purpose.
 
 **Add a tool**
 ```

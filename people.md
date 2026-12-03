@@ -1,6 +1,6 @@
 
 ## 👨‍🎤 Andrew Majek
-> 36 - M, Houston (USA), escape rooms, board game collector (100+), LOTR fan. Experience in working in the teaching industry and has had experience in systems design thinking. Lactose & Gluten intolerant
+> Houston, Texas (USA, 36, M), escape rooms, board game collector (100+), LOTR fan. Experience in working in the teaching industry and has had experience in systems design thinking. Lactose & Gluten intolerant
 
 * Comes from a systems thinking and research background - he's comfort zone is doing research and synthesising data
 * During times of distress and high pressure, able to navigate through by focusing on the framework at hand, of what has been specifically asked for
@@ -12,16 +12,21 @@
 -----
 
 ## 🧝🏽 Fabian Cheves
-> 27, M, Costa Rica, graphic designer, stamp collector, visual communication designer, board game collector
+> Costa Rica (27, M), graphic designer, stamp collector, visual communication designer, board game collector
 
 * Think visually and has ability to think visually. Worked on visual branding and logo making and typography making
+* Likes to make and collect stickers and also make small stamp with this stamp cutter
+* Does nice photography (instagram)
+* Enthusiastic and energetic to go out and do everything
 
 -----
 
 ## 👨‍🔬 Govind Krishnamani
-> Canada / Switzerland (Indian roots). Scientist, primary school teacher, butterfly lover, nature photographer
+> Canada / Switzerland (Indian roots, M, 28). Scientist, primary school teacher, butterfly lover, nature photographer
 
 * Has ability to go deep into a topic and become research oriented - for personal interests
+* Has a background in teaching kindergarten kids
+* Takes a lot of time to clearly frame a sentence or question
 
 -----
 
@@ -33,11 +38,12 @@
 
 -----
 
-## Nicha
+## 👩‍🎓 Nicha
 > Thailand (F, 25), Product designer and recent graduate. 
 
 * Soft natured and usually silent. Introspective in nature and brings a unique point of view
-* Typical Gen-z and 
+* Typical Gen-z and Thai
+* ⭐️ Great at sketching. Illustrative sketching, product design sketching and has very nice taste in colours
 
 ------
 
@@ -50,8 +56,43 @@
 
 -----
 
+# Tutors / Staff
+
 ## 🔬 Lorenzo Costanzo
 > Biomimicry expert, PhD Chemistry, Italian, currently writing a book, teaches at multiple places
 
 * Learnt and emphasised how to slow down in thinking and being with nature. Meditations that helped take a moment to step back and a way to ask yourself a question for the day and carry it through to learn and be with that
 * 
+
+-----
+
+## Momo Miyazaki
+> USA, IDEO
+
+* momomiyazaki.design@gmail.com
+* Very energetic and postiive vibes
+* Taught strategies about team building and situations and tools to use during situations with team members
+* characterised students on scale and spoke about
+
+-----
+
+## Shruti Ramaiah
+> Design researcher, Berlin, Independent consultant, previously at IDEO, Zalando. Worked on womens health, done 0 - 1 and scaled startups as well
+
+* Vast variety of experience across geography in desing research
+* Has experience in working with 0 - 1 startup as well as scaling to large orgs
+* Currently in Berlin
+
+-----
+
+# Others
+
+- Michael: cycling
+- Davide: host at CIID, mountain climber, cycling, coffee lover
+- Fabio Sergio: staff, Roche 
+- Dennis Paul: lecturer
+- Matteo Signorini: CIID partner projects
+- Kristina - helps in CIID logistics and operations - from Albania
+- Line: Denmark, 
+- Paola: Gigi's assitance (staff)
+- Rocco: 

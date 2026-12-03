@@ -144,7 +144,6 @@ Research is like breaking assumptions and hypotheses apart into much smaller gra
 - Observations + Interpretations = Insights (1 level validation of assumptions/hypotheses)
 
 
-
 -----
 
 
