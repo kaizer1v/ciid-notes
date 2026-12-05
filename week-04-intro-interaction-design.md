@@ -3,7 +3,6 @@
 - Erik Dahl (https://www.dahl.studio/)
 - Anthropologist, independent, been teaching at CIID since 2018
 
-
 -----
 
 # Learnings / Notes
@@ -111,6 +110,50 @@ This framework is useful after defining a specific problem statement in mind (af
 - https://www.youtube.com/watch?v=2lXh2n0aPyw - how can we get more people to choose the stairs by making it fun to do?
 - https://vimeo.com/40980676 - how can a boring footpath area be more fun and attract crowd to spend more time there.
 
+
+## Design principles
+
+[Don norman's principles](https://uxdesign.cc/ux-psychology-principles-seven-fundamental-design-principles-39c420a05f84)
+
+1. Discoverability - just by looking at something, what do you assume it can do
+2. Feedback - how does the system communicate when the user interacts with it, the way the system is giving a feedback
+3. Mental Model - eg: a digital (apple) pen uses the model of a real pencil that has an eraser at the top of it. Thus, the digial pen trying to replicate that model of flipping it to erase it on the digital screen
+4. Affordance - the relationship b/w human vs the object. eg: does the object invite you to interact with it and how?
+5. Signifier - using communication to notify the user about taking some action
+6. Mapping - relationship b/w control & feedback/action'
+
+## Leban's framework
+- https://www.erikdahl.io/writing/2016/4/19/embodied-interactions-and-emotions
+
+What if there were notations, just like in music, but also for dancing? The link (article) above written by Erik, explores the connection between the human body movement and emotion. The Laban's framework was originally designed for dancing, but Erik explored how this would also fit into "physicality or posture of product design". 
+The framework especially was divided into 3 main factors
+
+1. Weight = Light  ↔️ Strong
+2. Space  = Direct ↔️ Indirect
+3. Time   = Sudden ↔️ Sustained
+
+Particularly, I feel, this framework might be useful is in situations where there're movement based interactions. It could also be applied to analyse, interaction animations or animations in general. I wonder how these are applied to mathematical functions and bezer curved functions that are used for interactions on the web. I intend to write about this sometime soon/someday. Although it seems like giving these funtions, a more human name using this framework. Sort of like a guide for people to use appropriate function based on a specific use case. 
+
+## Bodystorming
+- _something that happened in the Atrium_
+
+
+## Sketching, Storyboarding and Prototyping
+
+**Prototyping**
+- Spend least amount of time and resources to make a prototype
+- Always have a compass (a question that we are trying to answer) when prototyping - so that it actually adds value in solving the problem rather than focusing on something else like - _how it looks_
+- Time box prototyping. Time is different from the compass, the compass defines the direction and the time defines the how fast you want to get there
+- a model is specifically different from a prototype. The diff is, model describes the setting/setup of the product where as the prototype allows someone to use/play with the 
+
+**Storyboarding**
+- a visual representation of someone interacting with the prototype/product
+- can be used to 
+
+**Flows & Timelines**
+- A tool to detail out the interaction for a fairly complex set of interaction
+- A flow map and states of the interaction
+
 -----
 
 # Exercises
@@ -123,7 +166,7 @@ Overall, it was an intense start to this week. The brief instigated us to think 
 
 Now, given a situation or brief like this, the first question that comes to mind is "How do I go about thinking about this"? This was a brain explosion situation where a lot of things came to mind. Past conversations, some little exposure to design thinking methods or just plain and simple, my own way. So, I consciously had to shift gears to think about this more "structurally" that was not my own way.
 
-## Step 01 - Ask questions
+### Step 01 - Ask questions
 This step is usually called as observation, research and gathering some real data about this brief to question my assumptions. So a bunch of questions come to mind. The key here is really to understand the 'why' to generic statements
 
 In this particular scenario, it made sense to ask questions (interivew as a research method). For a different brief, I probably would have used a different method - whatever begged to be seen/extracted. There are many methods of research, from qualitative to quantitative, interview to observation using photo/video or surveys, to google analytics or even heat maps. There are many ways to see and gather observations. For this particular brief interviewing someone made best sense. (side note: I'll write more about what mix/match of methods best fit a brief)
@@ -165,7 +208,7 @@ Q: What does a typical conversation with a staff look like? How would that conve
 
 There's no wrong answer, there probably is only a wrong question. 🤷‍♂️ These questions would have triggered better responses, more specific ones that can be inferred.
 
-## Step 02 - Synthesise the feedback & Interpret
+### Step 02 - Synthesise the feedback & Interpret
 
 **Cluster them**
 Generally, when there's enough responses that are good, it would make this step easier to cluster into patterns. These groupings could be logical or categorical - it could also be scaled. I wonder what it would be like to group them on a standard deviation graph to identify commonalities as well as outliers. This part of the process has a name for it - affinity mapping (what seems similar ref: universal methods of design)
@@ -186,7 +229,7 @@ An insight should tell you 'what' is true and 'why'. Some ways to validate a goo
 - Does it contain a solution? If so, strip the solution out and see what’s left.
 - Does it name a tension? If not, look for what the student is trading off.
 
-## Step 03 - Frame how-might-we
+### Step 03 - Frame how-might-we
 
 How might we <do something>
 for <type of people>
@@ -202,50 +245,6 @@ The framing is essentially, taking the insight and framing it such a way that it
 This is crucial because, it's essentially going to act at as a starting point from where you'll ideate, generate ideas, brain storm etc.
 
 
-## Design principles
-
-[Don norman's principles](https://uxdesign.cc/ux-psychology-principles-seven-fundamental-design-principles-39c420a05f84)
-
-1. Discoverability - just by looking at something, what do you assume it can do
-2. Feedback - how does the system communicate when the user interacts with it, the way the system is giving a feedback
-3. Mental Model - eg: a digital (apple) pen uses the model of a real pencil that has an eraser at the top of it. Thus, the digial pen trying to replicate that model of flipping it to erase it on the digital screen
-4. Affordance - the relationship b/w human vs the object. eg: does the object invite you to interact with it and how?
-5. Signifier - using communication to notify the user about taking some action
-6. Mapping - relationship b/w control & feedback/action'
-
-## Leban;s framework
-- https://www.erikdahl.io/writing/2016/4/19/embodied-interactions-and-emotions
-
-What if there were notations, just like in music, but also for dancing? The link (article) above written by Erik, explores the connection between the human body movement and emotion. The Laban's framework was originally designed for dancing, but Erik explored how this would also fit into "physicality or posture of product design". 
-The framework especially was divided into 3 main factors
-
-1. Weight = Light  ↔️ Strong
-2. Space  = Direct ↔️ Indirect
-3. Time   = Sudden ↔️ Sustained
-
-Particularly, I feel, this framework might be useful is in situations where there're movement based interactions. It could also be applied to analyse, interaction animations or animations in general. I wonder how these are applied to mathematical functions and bezer curved functions that are used for interactions on the web. I intend to write about this sometime soon/someday. Although it seems like giving these funtions, a more human name using this framework. Sort of like a guide for people to use appropriate function based on a specific use case. 
-
-## Bodystorming
-- _something that happened in the Atrium_
-
-
-## Sketching, Storyboarding and Prototyping
-
-**Prototyping**
-- Spend least amount of time and resources to make a prototype
-- Always have a compass (a question that we are trying to answer) when prototyping - so that it actually adds value in solving the problem rather than focusing on something else like - _how it looks_
-- Time box prototyping. Time is different from the compass, the compass defines the direction and the time defines the how fast you want to get there
-- a model is specifically different from a prototype. The diff is, model describes the setting/setup of the product where as the prototype allows someone to use/play with the 
-
-**Storyboarding**
-- a visual representation of someone interacting with the prototype/product
-- can be used to 
-
-**Flows & Timelines**
-- A tool to detail out the interaction for a fairly complex set of interaction
-- A flow map and states of the interaction
-
-
 ------
 
 # References
@@ -257,6 +256,8 @@ Particularly, I feel, this framework might be useful is in situations where ther
 -----
 
 # Feedback
+
+## For Rishi
 
 **Start**
 - I feel you seem be missing the point at times, about what needs to be done
@@ -271,23 +272,11 @@ Particularly, I feel, this framework might be useful is in situations where ther
 **Stop**
 - thinking that this course might not be worth it, there's still something you can learn even though it might be repetitive
 
-
 **feedback for Vivek from Rishi**
 - don't compete with them
 - stop saying it's fine and that it's bothering us
 - don't push yourself so much that it starts affecting the collobration, work that I am doing
 - dont' be too hard on yourself, chill a bit
-
-let's share our personal contracts with each other
-
------
-
-# TODO
-
-- small intelligences: eg: a cardboard box having some intelligence that is 'closed' or 'being kicked around' or if it's full/empty' etc. making dumb objects into smarter objects that then has the ability to 'interact' to others
--  
-
-Erik definitely pushed us in newer directions and beyond by asking many questions. Be shameless in asking every detail of the interaction.. which is out of my comfort zone, which are the things I need to answer for a product that I am designing. Also, get feedback surely
 
 **Challenging**
 - was definitely very exhausting working with Rishi - trying to convince and sticking to the framework (or making him)
@@ -296,4 +285,15 @@ Erik definitely pushed us in newer directions and beyond by asking many question
 **Take away**
 - Miscommunication, team-discipline and open-ness
 - We should have split our tasks in a linear fashion rather than both doing all tasks simultaneously
-- 
+
+## For Erik
+
+Erik definitely pushed us in newer directions and beyond by asking many questions. Be shameless in asking every detail of the interaction.. which is out of my comfort zone, which are the things I need to answer for a product that I am designing. Also, get feedback surely
+
+
+-----
+
+# TODO
+
+- small intelligences: eg: a cardboard box having some intelligence that is 'closed' or 'being kicked around' or if it's full/empty' etc. making dumb objects into smarter objects that then has the ability to 'interact' to others
+-  
