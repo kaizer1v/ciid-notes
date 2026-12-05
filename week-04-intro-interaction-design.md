@@ -1,6 +1,3 @@
----
-dg-publish: true
----
 # Intro to interaction design
 
 - Erik Dahl (https://www.dahl.studio/)
@@ -8,7 +5,8 @@ dg-publish: true
 
 
 -----
-# Day 01
+
+# Learnings / Notes
 
 who am I?
 
@@ -59,8 +57,6 @@ bill verplank - 3 main questions to (interaction )
 metaphor based relationship - use verb based metaphors vs noun based metaphor
 there are multiple elements of a system that as a designer, I would need to consider and choose which one would fit best for the user and the context/situation. 
 
-
-
 **Core interaction loop**
 1. trigger - a cue for the user to take action eg: could be internal need, visual cue (advert) or even a task given/prompted
 2. action - the input provided by the subject that was caused by the trigger
@@ -74,12 +70,52 @@ In this loop, there are frictions that can hamper the interaction, usually
 3. Emotional friction - when there's no reward, when progress isn't visible or clear
 
 **Leban movement analysis**
+....
+
+## Know-Do-Feel
+
+We started seeing bill verplank's framework of breaking down the elements of an interaction. Generally started off by understanding the 'know-do-feel' interaction loop. According to Bill Verplank, there are 3 main questions that an interaction designer needs to ask:
+
+**Do**
+It starts by attracting the user to 'do' and perform an action using the example of 
+1. button - a more binary action that only has 2 states
+2. handle - a way to maniupulate the input in a more discrete way, more than just binary - a way to 'handle' and control the input in a more nuanced way
+
+**Feel**
+Usually after the user 'does' something, the feedback from the system is how it would make the user 'feel' something. These are generally categorised in
+1. cold - a more open ended response where the user needs to spend sometime in interpreting the response (invokes participation)
+2. hot - a more direct response that would make the user get a reponse without much interpretation (high-sensory/spoon-fed)
+Best products have 'cool' attractors to engage new visitors as well as definitive 'hot' information that provide clear information and outputs
+
+**Know**
+The combination of doing and feeling, would then trigger the user to understand the system by 'knowing' it better. It's the mental-model that the system creates in the user's head by the above 'doing' and 'feeling' by interacting with the system. Here there are two kinds of mental models that could be created generally
+1. map - some problems require maps, where landmarks and layout of the solution help communicate the user how to navigate. Good for empowering the user to chart own's path
+2. path - some problems require a predetermined set of steps that the user can follow. Good for consistent repetitive workflow
 
 
-## Design Brief
+## Interaction design process framework
+
+A useful framework to break down an interaction design problem into it's components. Generally consisting of
+
+
+| IDEA  | METAPHOR | MODEL | DISPLAY |      --> motivation | meaning | models | mappings            <equivalent terms>
+--
+| ERROR | SCENARIO | TASK  | CONTROL |      --> observation | invention | engineering | appearance  <processes involved>
+
+
+This framework is useful after defining a specific problem statement in mind (after defining the HMW). 
+
+![bill-verplank-interaction-design-process-framework](assets/w3-d2-image.png)
+
+
+- https://www.youtube.com/watch?v=2lXh2n0aPyw - how can we get more people to choose the stairs by making it fun to do?
+- https://vimeo.com/40980676 - how can a boring footpath area be more fun and attract crowd to spend more time there.
 
 -----
-# Notes / My Thoughts
+
+# Exercises
+
+## Activity 01 - Computational device
 
 Overall, it was an intense start to this week. The brief instigated us to think about
 
@@ -165,82 +201,6 @@ The framing is essentially, taking the insight and framing it such a way that it
 
 This is crucial because, it's essentially going to act at as a starting point from where you'll ideate, generate ideas, brain storm etc.
 
------
-
-# Day 02
-
-## Know-Do-Feel
-
-We started seeing bill verplank's framework of breaking down the elements of an interaction. Generally started off by understanding the 'know-do-feel' interaction loop. According to Bill Verplank, there are 3 main questions that an interaction designer needs to ask:
-
-**Do**
-It starts by attracting the user to 'do' and perform an action using the example of 
-1. button - a more binary action that only has 2 states
-2. handle - a way to maniupulate the input in a more discrete way, more than just binary - a way to 'handle' and control the input in a more nuanced way
-
-**Feel**
-Usually after the user 'does' something, the feedback from the system is how it would make the user 'feel' something. These are generally categorised in
-1. cold - a more open ended response where the user needs to spend sometime in interpreting the response (invokes participation)
-2. hot - a more direct response that would make the user get a reponse without much interpretation (high-sensory/spoon-fed)
-Best products have 'cool' attractors to engage new visitors as well as definitive 'hot' information that provide clear information and outputs
-
-**Know**
-The combination of doing and feeling, would then trigger the user to understand the system by 'knowing' it better. It's the mental-model that the system creates in the user's head by the above 'doing' and 'feeling' by interacting with the system. Here there are two kinds of mental models that could be created generally
-1. map - some problems require maps, where landmarks and layout of the solution help communicate the user how to navigate. Good for empowering the user to chart own's path
-2. path - some problems require a predetermined set of steps that the user can follow. Good for consistent repetitive workflow
-
-
-## Interaction design process framework
-
-A useful framework to break down an interaction design problem into it's components. Generally consisting of
-
-
-| IDEA  | METAPHOR | MODEL | DISPLAY |      --> motivation | meaning | models | mappings            <equivalent terms>
---
-| ERROR | SCENARIO | TASK  | CONTROL |      --> observation | invention | engineering | appearance  <processes involved>
-
-
-This framework is useful after defining a specific problem statement in mind (after defining the HMW). 
-
-![bill-verplank-interaction-design-process-framework](assets/w3-d2-image.png)
-
-
-- https://www.youtube.com/watch?v=2lXh2n0aPyw - how can we get more people to choose the stairs by making it fun to do?
-- https://vimeo.com/40980676 - how can a boring footpath area be more fun and attract crowd to spend more time there.
-
-
-### Feedback
-
-**Start**
-- I feel you seem be missing the point at times, about what needs to be done
-- It would help for you to listen more openly, with an open mind
-- maybe take some time to unlearn and get some fresher perspective rather than relying on past experience at times
-
-**Continue**
-- to be confident about your past experience and draw anecdotes from it
-- to reach out to others whenever they might need help (thanks for that)
-- be expressive about your thoughts. I think you are pretty direct in sharing your thoughts, which is great
-
-**Stop**
-- thinking that this course might not be worth it, there's still something you can learn even though it might be repetitive
-
-
-**feedback for Vivek from Rishi**
-- don't compete with them
-- stop saying it's fine and that it's bothering us
-- don't push yourself so much that it starts affecting the collobration, work that I am doing
-- dont' be too hard on yourself, chill a bit
-
-let's share our personal contracts with each other
-
------
-
-# Day 03
-
-## Feedback on the interaction design framework
-- a lot of notes taken on figma
-
-
 
 ## Design principles
 
@@ -269,9 +229,7 @@ Particularly, I feel, this framework might be useful is in situations where ther
 - _something that happened in the Atrium_
 
 
-
 ## Sketching, Storyboarding and Prototyping
-
 
 **Prototyping**
 - Spend least amount of time and resources to make a prototype
@@ -288,8 +246,7 @@ Particularly, I feel, this framework might be useful is in situations where ther
 - A flow map and states of the interaction
 
 
-
------
+------
 
 # References
 - Leban movement analysis - to understand human behaviour through their movement like body, effort, shape and space
@@ -297,10 +254,35 @@ Particularly, I feel, this framework might be useful is in situations where ther
 - interaction aesthetics: https://boxesandarrows.com/foundations-of-interaction-design/. In order to have any sort of productive discussion about aesthetics we need to start by understanding our language, how can we describe aesthetic and formal aspects of a solution in a way that others will understand
 - https://uxdesign.cc/ux-psychology-principles-seven-fundamental-design-principles-39c420a05f84 - 7 design principles
 
+-----
+
+# Feedback
+
+**Start**
+- I feel you seem be missing the point at times, about what needs to be done
+- It would help for you to listen more openly, with an open mind
+- maybe take some time to unlearn and get some fresher perspective rather than relying on past experience at times
+
+**Continue**
+- to be confident about your past experience and draw anecdotes from it
+- to reach out to others whenever they might need help (thanks for that)
+- be expressive about your thoughts. I think you are pretty direct in sharing your thoughts, which is great
+
+**Stop**
+- thinking that this course might not be worth it, there's still something you can learn even though it might be repetitive
+
+
+**feedback for Vivek from Rishi**
+- don't compete with them
+- stop saying it's fine and that it's bothering us
+- don't push yourself so much that it starts affecting the collobration, work that I am doing
+- dont' be too hard on yourself, chill a bit
+
+let's share our personal contracts with each other
 
 -----
 
-# Some Ideas
+# TODO
 
 - small intelligences: eg: a cardboard box having some intelligence that is 'closed' or 'being kicked around' or if it's full/empty' etc. making dumb objects into smarter objects that then has the ability to 'interact' to others
 -  
@@ -315,65 +297,3 @@ Erik definitely pushed us in newer directions and beyond by asking many question
 - Miscommunication, team-discipline and open-ness
 - We should have split our tasks in a linear fashion rather than both doing all tasks simultaneously
 - 
-
-# TODO / 
-- catchup on the sessions
-- 2 min video explaining the product and the interactions
-- 
-
------
-
-# Summary
-
-**In a nutshell:** Interaction design shapes the conversation between a person and a system. Ask better questions, turn the answers into an insight, frame it, then design what people *do*, *feel* and *know*.
-
-## From brief to question
-1. **Ask:** anchor people to a specific *time, action and person*. "I can't connect with people" is too vague to design for.
-2. **Synthesise:** cluster responses (affinity mapping), then move from **observation → pattern → interpretation → insight**.
-3. **Frame:** *How might we* (action) *for* (people) *in* (context) *that* (goal). Action and goal are musts.
-
-**Testing an insight**
-- At least 3 people and 2 clusters support it; otherwise it's a hunch.
-- It would surprise a team member.
-- It's specific to this group.
-- It names a tension.
-- It contains no solution: "so what", not "so build this".
-
-## Frameworks
-
-**Bill Verplank: Do, Feel, Know**
-
-| Question | Options |
-|---|---|
-| How do you **do**? | Button (binary) ↔ handle (continuous control) |
-| How do you **feel**? | Cold (open, needs interpretation) ↔ hot (direct, explicit) |
-| How do you **know**? | Map (explore your own way) ↔ path (follow the steps) |
-
-His process framework takes a defined problem through: idea / error → metaphor / scenario → model / task → display / control. For metaphors, verbs work better than nouns.
-
-**Core interaction loop:** trigger → action → feedback → reward → progress. Friction in it can be **cognitive** (unclear), **operational** (slow, hidden, buggy) or **emotional** (no reward or visible progress).
-
-**Don Norman's principles:** discoverability, feedback, mental model, affordance, signifier, mapping.
-
-**Laban, for movement and animation:** weight (light ↔ strong), space (direct ↔ indirect), time (sudden ↔ sustained).
-
-## Making
-- **Prototype:** least time and resources, guided by a *compass* (the question to answer) and a *timebox*.
-- **Model vs prototype:** a model describes the setup; a prototype can be used.
-- **Storyboards** show someone interacting with it; **flows** detail complex interactions and their states.
-
-## History worth remembering
-Engelbart's mother of all demos, Sutherland's Sketchpad, Alan Kay and Xerox PARC, ubiquitous computing. The thread: computation that augments people, and metaphors that make it understandable.
-
-## Reflections
-- Be shameless about asking every detail of an interaction, and get feedback early.
-- Collaboration was the hard part: miscommunication, discipline and openness. Splitting tasks linearly would have worked better than both of us doing everything at once.
-- **Feedback I got:** don't compete, stop saying "it's fine", don't push so hard that collaboration suffers, and be less hard on myself.
-
-## Loose ends
-- Norman's seventh principle is missing: *constraints*.
-- Laban's effort also has a fourth factor, *flow*, and the spelling is *Laban*.
-- "Handle" is described as "discrete" on Day 02, but it's the *continuous* one (as on Day 01).
-- The blank hot/cold reference is likely Marshall McLuhan's hot and cool media.
-- Bodystorming and storyboarding notes are unfinished.
-- To do: catch up on sessions, make the 2-minute product video.

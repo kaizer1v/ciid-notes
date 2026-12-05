@@ -1,6 +1,3 @@
----
-dg-publish: true
----
 # Video Ethnography
 
 Priscilla Ferreira - Originally from Brazil, runs a studio in Paris
@@ -8,12 +5,36 @@ Priscilla Ferreira - Originally from Brazil, runs a studio in Paris
 ethnography = "ethno" (people, culture, community) + "graphy" (field of study)
 anthropology = 
 
+------
+
+# Learnings / Notes
+
+**In a nutshell:** Ethnography means paying attention to people in their context. Video and photos are both a way of seeing and a form of data.
+
+## Observing
+
+- People don't observe themselves, they just do. Look for **routines, friction, workarounds, interactions and context**.
+- It helps at every stage: observing before design, documenting the process, giving evidence, testing prototypes, faking interactions (Wizard of Oz) and storytelling.
+- **Modes:** documentary (as it is), sensory (how the audience feels) and participatory.
+
+
 - images/video as a medium to understand people and looking at it as data
 - a way that images and video reveal some things that 
 
 eg: standing at the same place, observing how people are parking their cars, or how children are entering the school building/campus and identify challenges
 
-> context is part of the research / process
+Here are some of the tips for observing as an activity
+
+- pick a spot, observe and document
+- are people interacting with each other? what are people doing there?
+- identify repetitions
+- identify workarounds in interactions
+- describe what you notice, one-thing that was outstanding
+- do you spot anything interesting?
+
+bus stop and central station?
+
+context is part of the research / process
 
 **why use this method?**
 - people don't observe themselves, they just do
@@ -39,39 +60,46 @@ Video or documenting can be of various detail
 - sensory: focusing on how the audience "feels"
 - participatory: 
 
+Some of the tips to keep in mind while observing
+- Don't think about solutions while observing
+- Notice small details and the sensory experience of the place
+- **Themes to explore:** who they are, what they do, their relationship to the place, what matters in their work, and a memory tied to the space
 
-### Activity
+## Camera
 
-played around with the camera
-- light
-- shutter speed vs aperture vs motion vs ISO vs white-balance
-- light painting (shutter speed stuff)
-- story telling / narrative
+Camera as a tool for observing is good. It helps record pictures and video as well as voice. Understanding some of the features of a camera that is helpful for observing and some best practices are
+
+* Always shoot in landscape mode - this is good for video esp as well as pictures
+* Lighting is controlled by shutter speed + aperture + ISO & also white balance
 
 
-played around with video making
-- different angles of the shot
-- zoom-in/zoom-out
-- panning the subject, out of focus and in focus
-- perspective shots (far-away, close-up)
-- wide angle, medium angle, narrow angle
+## Storyboarding
+* Using this as a paper prototype for story telling, narration and scene setting
+
+## iMovie / Adobe Premiere pro
+* ...
+
+## Profile interviewing (using camera/video)
+
+some of the tips to better videography
+- know your tools better (focusing / ISO / settings etc.)
+- follow some basic shooting principles landscape vs portrait or using a tri-pod stand and take time to focus on subject
+- find better angles and use light appropriately
+- have someone with you to help/note-take and the other moderate the session
+- 🚨 i was shooting and asking some impromptu questions on the fly (outside of the script), got hard categorise them and spoilt the narrative maybe
+- 🚨 i kept the audio recording on but broke the video - damn editing is going to be pain in the arse
+- my video became more about the space than the "person"
+
+- 💡 focus on some of the personality traits of the person, their quirks, behaviours - these might help oncover nuances later in the design process
+- 💡 keep in mind the background noise when shooting
+
+Before interviewing for a profile and defining a persona. This is solely for the purpose of creating a profile of someone - a very artistic way or film making way of capturing bits
 
 -----
 
-## Day 02
+# Exercises
 
-### Observe
-- pick a spot, observe and document
-- are people interacting with each other? what are people doing there?
-- identify repetitions
-- identify workarounds in interactions
-- describe what you notice, one-thing that was outstanding
-- do you spot anything interesting?
-- 
-
-bus stop and central station? 
-
-### Brief of the week
+### Activity 01 - Artisanal profile
 
 focus on artisnal work
 participatory + sensory
@@ -95,36 +123,20 @@ focus on the person + env around them (working): goal: ...
 4. what matters in their work
 5. a memory or meaning connected to the space
 
-
-### Tool - Adobe Premiere pro
-- storyboarding
-- 
-
------
-
-## Day 03
-
-**Overview of the brief**
-
-
 **Participant Name**
 Riddhi Dehdia 
-
 
 **Profile**
 Riddhi is a full time UX designer professionally and is a hobby potter who works at ... pottery studio. She likes to spend time outside of work doing pottery.
 
-
 **Schedule**
 20 mins to 30 mins to talk to them.
-
 
 **Prompts**
 1. Tell me about yourself and this studio? and tell me about the studio, how you found it (Objective: to know about the person and the studio)
 2. what's something you particulary enjoy about pottery making? and why? (Objective: to know why they do pottery)
 3. can you show me around the studio's physical space? (Objective: to know how they use the space to do pottery)
 4. Anything particulary memorable about an artefact you made? perhaps, making a gift or anything like that? (Objective: diving deeper to understand more about them + pottery)
-
 
 **Things I need out of the interview**
 - ✅ first person shot of them telling about themselves
@@ -137,9 +149,7 @@ Riddhi is a full time UX designer professionally and is a hobby potter who works
 - record the sounds of people making potterry / glazing / mud / rotating wheel
 - ✅ sounds of pottery making (everything in the studio)
 
-
-### Notes from audio recording (verbatim)
-
+**Notes from the interview**
 > 01-audio-intro
 _tell me about yourself and the studio_
 
@@ -207,7 +217,7 @@ MY TAKE: also touches about the process a lot
 - ... these are currently stage of bone dry
 - 
 
-### Output final version
+**Output final version**
 
 Chapter 01 - arriving at the studio
 Chapter 02 - intro about Riddhi
@@ -218,22 +228,7 @@ Chapter 06 - stock footage space + close
 
 -----
 
-## Reflection on the final exercise
-
-- know your tools better (focusing / ISO / settings etc.)
-- follow some basic shooting principles landscape vs portrait or using a tri-pod stand and take time to focus on subject
-- find better angles and use light appropriately
-- have someone with you to help/note-take and the other moderate the session
-- 🚨 i was shooting and asking some impromptu questions on the fly (outside of the script), got hard categorise them and spoilt the narrative maybe
-- 🚨 i kept the audio recording on but broke the video - damn editing is going to be pain in the arse
-- my video became more about the space than the "person"
-
-- 💡 focus on some of the personality traits of the person, their quirks, behaviours - these might help oncover nuances later in the design process
-- 💡 keep in mind the background noise when shooting
-
------
-
-## References
+# References
 
 - Thougtless Acts by Jane Fulton Suri
 - Case study of zerox parc (video)
@@ -249,7 +244,8 @@ Chapter 06 - stock footage space + close
 - Ellen Isaacs - Xerox Parc research: https://www.youtube.com/watch?v=nV0jY5VgymIx 
 - Mule design studio
 
-## My Notes / Ideas / TODOs
+## Feedback / Thoughts
+
 - what workarounds are people using and what do they reveal?
 
 I think this is more about observations and documenting those observations, through media
@@ -272,30 +268,6 @@ this came to mind: https://opencity.in/bengaluru-walkability-datajam-december-20
 
 -----
 
-# Summary
-
-**In a nutshell:** Ethnography means paying attention to people in their context. Video and photos are both a way of seeing and a form of data.
-
-## Why use video
-- People don't observe themselves, they just do. Look for **routines, friction, workarounds, interactions and context**.
-- It helps at every stage: observing before design, documenting the process, giving evidence, testing prototypes, faking interactions (Wizard of Oz) and storytelling.
-- **Modes:** documentary (as it is), sensory (how the audience feels) and participatory.
-
-## Observing well
-- Don't think about solutions while observing.
-- Notice small details and the sensory experience of the place.
-- **Themes to explore:** who they are, what they do, their relationship to the place, what matters in their work, and a memory tied to the space.
-
-## Craft
-- **Camera:** light, shutter speed, aperture, ISO, white balance, light painting.
-- **Video:** angles, zoom, panning, focus, and wide/medium/close shots.
-- **Editing:** Adobe Premiere Pro and storyboarding.
-
-## Project: Riddhi, designer by day and potter by hobby
-- **Prepared:** prompts with an objective behind each one, plus a shot list.
-- **What came through:** working with the hands away from screens, patience through failure (a bubble plate took about 10 tries), no single right way to make a pot, and the studio as a community and "third space".
-- **Story:** arriving → intro → inspiration → process → memory → close.
-
 ## What I'd do differently
 - Know the tools better: focus, ISO, tripod, orientation, angles and light.
 - Work in pairs, with one person moderating and one taking notes.
@@ -304,12 +276,8 @@ this came to mind: https://opencity.in/bengaluru-walkability-datajam-december-20
 - Stay with the person. The video became more about the space, while quirks and personality reveal useful nuance.
 
 ## Ideas that stuck
+
 - **Geertz:** describe the *meaning* behind actions, not only the actions (Balinese cockfight; it reminded me of the Maasai Mara jumping).
 - **William H. Whyte:** public spaces succeed or fail on how people behave, not on abstract aesthetics.
 - **Closer to home:** Bengawalk and Bengaluru walkability mapping, and Shobhan's work on designing rituals.
 - **Question to keep:** what workarounds are people using, and what do they reveal?
-
-## Loose ends
-- The definitions of anthropology and the "participatory" mode are blank.
-- The "brisk firing" in the interview notes is probably *bisque* firing.
-- The Ellen Isaacs YouTube link looks mistyped (one character too long).

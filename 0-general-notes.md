@@ -113,3 +113,15 @@ These raised questions like (what and how would I continue doing it post CIID?)
 Purpose: A set of notes, that I can refer and remind me what I did and in what situation would I do something... almost like a toolkit and a manual to a toolkit. Make it look like that, feel like that.. take the metaphor of that too.
 
 -----
+
+# Call Juan Garo (Mentor)
+
+* Take it one day at a time
+* Have the best gelato
+* Hike and take time to do that stuff
+* There are known unknowns and unknown unknowns - don't think too much about the design field you want to end up doing or working on, rather focus on the people around you and meet and learn from them
+* In essence - be in the moment
+
+> HMW be in the moment and learn the best from the people around me?
+- Medidate in the morning before beginning - it helps focus me in the present
+- Listen intently, don't do other things while we are around the people

@@ -58,14 +58,6 @@
 
 # Tutors / Staff
 
-## 🔬 Lorenzo Costanzo
-> Biomimicry expert, PhD Chemistry, Italian, currently writing a book, teaches at multiple places
-
-* Learnt and emphasised how to slow down in thinking and being with nature. Meditations that helped take a moment to step back and a way to ask yourself a question for the day and carry it through to learn and be with that
-* 
-
------
-
 ## Momo Miyazaki
 > USA, IDEO
 
@@ -73,6 +65,38 @@
 * Very energetic and postiive vibes
 * Taught strategies about team building and situations and tools to use during situations with team members
 * characterised students on scale and spoke about
+
+-----
+
+## Erik Dahl
+> USA
+
+- 400km endurance athelete runner
+- taching interaction design
+- Anthropologist, independent, been teaching at CIID since 2018
+- https://www.dahl.studio/
+- Brilliant structured teaching and covered some concrete frameworks
+
+-----
+
+## Dennis Paul
+
+- https://www.ciid.dk/community/dennis-paul (Bremen, Germany)
+- has done a lot of work in coding + tech side but creative
+- backrooms is a software tool he developed to generate live looping music
+
+He told me to focus on
+- it's hard to keep balance between the creative and the tech side
+- encouraged me to work on the living cities exhibition. Take 1 or 2 word from the chapter and then visualise it
+- do more sketches, its iterative in nature
+
+-----
+
+## 🔬 Lorenzo Costanzo
+> Biomimicry expert, PhD Chemistry, Italian, currently writing a book, teaches at multiple places
+
+* Learnt and emphasised how to slow down in thinking and being with nature. Meditations that helped take a moment to step back and a way to ask yourself a question for the day and carry it through to learn and be with that
+* 
 
 -----
 
@@ -85,12 +109,18 @@
 
 -----
 
+# Alumni / Other Students
+
+## Juan Garro
+Assigned mentor, have a lot of questions for him
+
+-----
+
 # Others
 
 - Michael: cycling
 - Davide: host at CIID, mountain climber, cycling, coffee lover
 - Fabio Sergio: staff, Roche 
-- Dennis Paul: lecturer
 - Matteo Signorini: CIID partner projects
 - Kristina - helps in CIID logistics and operations - from Albania
 - Line: Denmark, 

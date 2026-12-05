@@ -1,4 +1,5 @@
 # People Centred Design
+
 - Shruti Ramaiah - she/her IDEO, Zalando, Researcher, Munich, women's health in Bihar, N26 (finance / banking), The studio - which iniated from IDEO. Works independently, mentors. expertises in health
 - shruti.ramaiah@gmail
 - 0 to 1, startups how to scale, how to close
@@ -9,7 +10,7 @@
 Shruti is also currently working towards 'more-than-human' voices. I can share and talk, and get feedback on 'impulse 2025' project
 
 
-# Thoughts / Learnings / Notes
+# Learnings / Notes
 
 **Why do we research?**
 - discover
@@ -78,8 +79,6 @@ The essence of qualitative research should
 - feel: immersive experiences
 - think: surveys, online tests
 
-
-
 ## How to interview
 
 - Ask open questions, more exploratory question, don't lead the person
@@ -130,6 +129,8 @@ Ethics is not just consent or regulations
 ## How to Synthesise
 
 Research is like breaking assumptions and hypotheses apart into much smaller granular parts. Synthesis is collecting and putting the granular pieces together, but with a combination that broke the assumptions.
+
+- The goal is to look for design opportunities
 
 1. Externalise the research - put it in a form which is visible for everyone so that everyone has a point of view. Don't do it in your head
 

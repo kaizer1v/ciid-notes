@@ -1,21 +1,19 @@
----
-dg-publish: true
----
 # Intro to Workshops
 
-Andrea Desiato - from south of Italy, CIID 2018 (in copenhagen) - advertising, teaching, freelancing
+Andrea Desiato Uabldo - from south of Italy, CIID 2018 (in copenhagen) - advertising, teaching, freelancing
 Jose Chavarria - 
 
 ## Sketching
+- to convey the idea
+- 2D and 3D
+- isometric drawing grid paper are 30 deg on angle
 
-to convey the idea
-2D and 3D
+## Fusion 360
+For 3D modeling. Great tool to model in 3D. The basic tool for 3D printing
 
-isometric drawing grid paper are 30 deg on angle
+-----
 
-## tools
-Fusion 360
-
+# Exercise
 
 ## Brief 01
 - try and inculcate stuff that I learnt in the last week
@@ -38,7 +36,7 @@ Fusion 360
 - should be able to re-fill easily
 
 
-## Day 02 - Fusion 360 modeling objects
+## Fusion 360 modeling objects
 
 - Basic surfaces on fusion 360
 - extrude for expanding from 2D to 3D
@@ -50,11 +48,9 @@ Fusion 360
 
 always start from a sketch (2D) and then go to 3D
 - sketch (2D)
-    = 
 
 
-### Final project ppt - notes
-
+## Final project ppt - notes
 
 **Slide 3 - First sketches**
 Before we started out - we asked ourselves, 
@@ -89,11 +85,11 @@ The model was simplified to 3 main shapes - top face, middle face and bottom fac
 - assembly
 - project on a plane (etc.)
 
-**slide 7, 8 & 9 - ...**
-...
 
+-----
 
-**Learnings**
+# Reflections
+
 - Iterations weren’t linear
 
 - Getting feedback after 1st prototype was crucial - to help modify our design according to capacity and resources available
