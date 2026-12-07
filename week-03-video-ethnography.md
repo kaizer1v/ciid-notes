@@ -7,24 +7,20 @@ anthropology =
 
 ------
 
-# Learnings / Notes
+# Tools
 
 **In a nutshell:** Ethnography means paying attention to people in their context. Video and photos are both a way of seeing and a form of data.
 
 ## Observing
-
 - People don't observe themselves, they just do. Look for **routines, friction, workarounds, interactions and context**.
 - It helps at every stage: observing before design, documenting the process, giving evidence, testing prototypes, faking interactions (Wizard of Oz) and storytelling.
 - **Modes:** documentary (as it is), sensory (how the audience feels) and participatory.
-
-
 - images/video as a medium to understand people and looking at it as data
 - a way that images and video reveal some things that 
 
 eg: standing at the same place, observing how people are parking their cars, or how children are entering the school building/campus and identify challenges
 
-Here are some of the tips for observing as an activity
-
+**Here are some of the tips for observing as an activity**
 - pick a spot, observe and document
 - are people interacting with each other? what are people doing there?
 - identify repetitions
@@ -66,21 +62,18 @@ Some of the tips to keep in mind while observing
 - **Themes to explore:** who they are, what they do, their relationship to the place, what matters in their work, and a memory tied to the space
 
 ## Camera
-
 Camera as a tool for observing is good. It helps record pictures and video as well as voice. Understanding some of the features of a camera that is helpful for observing and some best practices are
-
 * Always shoot in landscape mode - this is good for video esp as well as pictures
 * Lighting is controlled by shutter speed + aperture + ISO & also white balance
 
 
 ## Storyboarding
-* Using this as a paper prototype for story telling, narration and scene setting
+Using this as a paper prototype for story telling, narration and scene setting. Storyboarding is a great way to visualise how the story would be narrated in cohesion before putting effort in shooting the film.
 
 ## iMovie / Adobe Premiere pro
-* ...
+* Its a tool to edit movies
 
 ## Profile interviewing (using camera/video)
-
 some of the tips to better videography
 - know your tools better (focusing / ISO / settings etc.)
 - follow some basic shooting principles landscape vs portrait or using a tri-pod stand and take time to focus on subject
@@ -100,16 +93,12 @@ Before interviewing for a profile and defining a persona. This is solely for the
 # Exercises
 
 ### Activity 01 - Artisanal profile
-
-focus on artisnal work
-participatory + sensory
-1 - 1:30 long video (exploration)
+focus on artisnal work. participatory + sensory
 focus on the person + env around them (working): goal: ...
 
 **TODO**
 1. build a guide (themes of exploration)
 2. perform
-3. 
 
 **Tips while observing**
 - don't focus on the solution while observing
@@ -244,9 +233,9 @@ Chapter 06 - stock footage space + close
 - Ellen Isaacs - Xerox Parc research: https://www.youtube.com/watch?v=nV0jY5VgymIx 
 - Mule design studio
 
-## Feedback / Thoughts
+# Feedback
 
-- what workarounds are people using and what do they reveal?
+what workarounds are people using and what do they reveal?
 
 I think this is more about observations and documenting those observations, through media
 
@@ -266,18 +255,10 @@ I also came across behaviour mapping documentary - social life in urban spaces h
 
 this came to mind: https://opencity.in/bengaluru-walkability-datajam-december-2023/ - a truly imapctful exercise of behaviour mapping for assessing walk-ability in areas of Bengaluru (bengawalk 👏)
 
------
 
-## What I'd do differently
+## Feedback for me
 - Know the tools better: focus, ISO, tripod, orientation, angles and light.
 - Work in pairs, with one person moderating and one taking notes.
 - Be careful with impromptu questions; they were hard to categorise and may have hurt the narrative.
 - Plan sound and video together. Continuous audio with broken video makes editing painful, and background noise matters.
 - Stay with the person. The video became more about the space, while quirks and personality reveal useful nuance.
-
-## Ideas that stuck
-
-- **Geertz:** describe the *meaning* behind actions, not only the actions (Balinese cockfight; it reminded me of the Maasai Mara jumping).
-- **William H. Whyte:** public spaces succeed or fail on how people behave, not on abstract aesthetics.
-- **Closer to home:** Bengawalk and Bengaluru walkability mapping, and Shobhan's work on designing rituals.
-- **Question to keep:** what workarounds are people using, and what do they reveal?

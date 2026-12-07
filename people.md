@@ -48,11 +48,22 @@
 ------
 
 ## 🧘🏻 Vivek (Myself)
-> Feedback from others about me
+> Feedback from others about me + my observations from exercises
 
 * I am able to concretise and ground the ideas in a more practical way (maker mentality)
 * Ability to generate ideas and correlate abstract ideas
 * I also am supportive in a direction that might have been made/taken by another & ready to go with the flow
+
+**Start to...**
+* illustrations and sketching
+* proceeding and deciding with minimal data points and trusting the process. This is hard, because I still need something to rely on, which is mainly on some frameworks
+* think big: I still think in terms of executions, it's hard to think at a strategic
+
+**Continue to ...**
+* documentation and writing - I am really good at spilling all notes into a form that helps give clarity to me
+
+**Stop...**
+* 
 
 -----
 

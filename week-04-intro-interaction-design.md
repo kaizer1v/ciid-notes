@@ -71,8 +71,9 @@ In this loop, there are frictions that can hamper the interaction, usually
 **Leban movement analysis**
 ....
 
-## Know-Do-Feel
+# Tools
 
+## Know-Do-Feel
 We started seeing bill verplank's framework of breaking down the elements of an interaction. Generally started off by understanding the 'know-do-feel' interaction loop. According to Bill Verplank, there are 3 main questions that an interaction designer needs to ask:
 
 **Do**

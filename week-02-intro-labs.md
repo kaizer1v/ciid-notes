@@ -3,6 +3,8 @@
 Andrea Desiato Uabldo - from south of Italy, CIID 2018 (in copenhagen) - advertising, teaching, freelancing
 Jose Chavarria - 
 
+# Tools
+
 ## Sketching
 - to convey the idea
 - 2D and 3D
@@ -90,48 +92,11 @@ The model was simplified to 3 main shapes - top face, middle face and bottom fac
 
 # Reflections
 
-- Iterations weren’t linear
+- Iterations weren’t linear, we went back-and-forth between design and model before printing it out. Even after printing, there were minor changes that we had to tweak to assemble it out. Only at the end, did we realise, we could have done this by modularising the pieces in such a way that it essentially only needed to design 3 pieces of the product and then just repeat print them.
 
 - Getting feedback after 1st prototype was crucial - to help modify our design according to capacity and resources available
 Circular to hexagonal simplified the design and construction part - without compromising on parts of the original idea. The compromise was that the end form didn’t exactly match the shape of a bird’s nest. (Learning: compromised justice to original idea - but that’s alright)
 
-
 - <BIG> - The compromises we made realising that modeling (fusion360) the original would be challenging based on existing capabilities and assembly structures (“design” is impacted by things that are beyond design - which means, even building and printing is part of ‘design’) as opposed to how organisations look at this separately
 
 - Take assembly into consideration when designing
-
------
-
-# Summary
-
-**In a nutshell:** Making is part of designing. What can be modelled, printed and assembled shaped the bird feeder as much as the original idea did.
-
-## Skills
-- **Sketching:** convey an idea in 2D and 3D; isometric grid paper uses 30° angles.
-- **Fusion 360:** always start from a 2D sketch, then go to 3D.
-
-| Tool | What it does |
-|---|---|
-| Extrude | Pulls a 2D shape into 3D |
-| Revolve | Spins a profile around an axis, for circular shapes |
-| Fillet / chamfer | Softens edges |
-| Shell | Hollows out a solid |
-| Project | Copies geometry from one surface to another |
-| Section analysis | Shows the cross-section, useful for checking joinery |
-
-## Project: bird feeder
-1. **Research:** 3–4 sparrow/bulbul-sized birds at a time, seeds and water, easy to refill.
-2. **Concept:** a timeboxed brainstorm led to a feeder inspired by the weaver bird's nest.
-3. **Prototype 1:** 6–7 stacked plates of varying diameter. Good for finding the form, but an organic sphere was hard to model.
-4. **Redesign after feedback:** a hexagonal shape with fewer plates, easier to model, print and assemble.
-5. **Final model:** three parts (top, middle and bottom face), repeated and scaled down to fit the print bed.
-
-## Key learnings
-- Iteration isn't linear.
-- Feedback right after the first prototype mattered most, because the design could still change to fit our skills and resources.
-- Simplifying is a trade-off. The hexagon lost some likeness to the nest but kept the core idea.
-- **The big one:** building, printing and assembly are part of design, even though organisations often treat them separately.
-
-## Loose ends
-- The print bed size is written as 180 *cm*; it is probably 180 *mm*.
-- Slides 7–9 and the sub-list under "sketch (2D)" are empty.

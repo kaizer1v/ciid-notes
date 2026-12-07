@@ -4,6 +4,9 @@
 - Based out of USA
 - IDP alumni
 - momomiyazaki.design@gmail.com
+- jewelry -> product design -> CIID ->
+- Holocaust memorial (from IDEO) -> NASA (mission critical systems) -> civictech work + textile archive art installation
+
 
 **Thoughts before I begin**
 The disappointing thing about joining is - I am joining remotely. Thanks to the Italian consulate and the grumpy interviewer who rejected my visa. Regardless, I do start CIID remotely - from Bangalore, from my own room, my own desk, yet preparing to re-apply for my visa
@@ -11,10 +14,6 @@ The disappointing thing about joining is - I am joining remotely. Thanks to the 
 -----
 
 # Foundations of team work
-
-- jewelry -> product design -> CIID ->
-- Holocaust memorial (from IDEO) -> NASA (mission critical systems) -> civictech work + textile archive art installation
-- 
 
 Icebreakers are really good. talk to one person, for 3 - 4 mins, and know
 1. where they are from
@@ -39,7 +38,7 @@ Icebreakers are really good. talk to one person, for 3 - 4 mins, and know
 
 -----
 
-# Tools for successful teams
+# Tools
 
 ## Ice breakers
 If the team members doesn't know eachother, use some ice breaking games to know each other. Take 2 - 3 mins to do
@@ -57,7 +56,7 @@ When the team has just started to work together on a project, its probably a goo
 - what does success look like for us?
 
 ## Museum walks
-- we gathered objects and categorised it in a way that would be exhibited in a museum
+We gathered objects and categorised it in a way that would be exhibited in a museum. This was just a fun thing to do
 
 ## Culture of scale
 we scaled ourselves based on a set of 20 questions.
@@ -88,15 +87,22 @@ a good exercise to profile each other
 - similar to doing retros
 - read about team-work frameworks
 
-## Game on
-Design a game
-1. should be played within 5 mins
-2. definitive winner/loser
-3. ...
+## Team contracts
+Team contracts help define a direction. These are some of the 
 
-## Brainstorming
-❌ HMW design a new coffee cup for CIID? vs
-✅ HMW design a new coffee experience at CIID?
+## Manual of Me
+This is a great tool that describes what others should know about you when they are working with you. It essentially asks the following questions and you should take some time and put 3 points for each of these
+
+1. What gives me energy in my work is…
+2. What drains me when I work is…
+3. My superpowers are…
+4. I’m trying to learn…
+5. When I'm stressed you can help me by...
+6. Other things you should know about me
+
+## Brainstorming Tools
+❌ HMW design a new coffee cup for CIID? (not a good HWM)
+✅ HMW design a new coffee experience at CIID? (a good HMW that allows ideas to be generated and not too specific)
 
 1. intentionally crafted question
 2. insipration
@@ -133,7 +139,7 @@ when you want to generate ideas, there are some stuff that are helpful
 - Always think visually, draw it out, show it with existing objects or share references (but in context)
 - When there's more than one in the group, it's a good idea to ask them about their idea of success for the project (for the self as well as for the group)
 
-## 4 player model
+### 4 player model
 this is a david kantor - framework that brings perspectives in brainstorming (everybody plays a bit of these roles)
 - Mover: Proposes an idea, initiates action, or sets a direction
 - Follower: Supports, completes, or builds on a proposal 
@@ -177,12 +183,20 @@ but prototyope is also a form of expression / visualisation / communication
 "be more scrappy as possible" - whatever exists is part of the prototype
 
 
-### Giving constructive feedback
+## Giving constructive feedback
 When trying to give feedback, categorise the points within 3 buckets i.e. start, stop & continue - what should they start doing and stop doing and what should they continue doing. This gives them a more actionable way to take something and reflect on
 
 -----
 
 # Exercises
+
+## Activity 01 - Game On
+As part of the activity, we were asked to design a game
+1. should be played within 5 mins
+2. definitive winner/loser
+3. ...
+
+This was essentially a test of using some of the brainstorming and prototyping tools we had learnt earlier
 
 ## Activity 01 - The perfect wallet
 
@@ -306,63 +320,3 @@ context - the event you want to discuss about the feedback
 observation - factual description of what occurred
 impact - how it affected the team
 next - suggestions for the future
-
------
-
-# Summary
-
-I took this as Week 1, since that's the file you have open: [week-01-team-building.md](notes-ciid/week-01-team-building.md).
-
-# Week 1: Working as a team
-
-**In a nutshell:** Good teamwork can be designed. Get to know each other, agree on what success means, generate lots of ideas, choose with a method, build something scrappy, and reflect honestly.
-
-## 1. Building the team
-- **Icebreakers:** talk one-to-one for 3–4 minutes about where someone is from, their path here, their hobbies and something you share.
-- **Culture scale:** place yourselves on a set of 20 questions to see how people prefer to work, such as solo or in teams (ref: Erin Meyer's *The Culture Map*).
-- **Tuckman's stages:**
-  - *Forming:* get in sync on hopes, fears, roles and milestones.
-  - *Storming:* conflict and disagreement.
-  - *Norming:* trust, and awareness of each other's needs.
-  - *Performing:* back in rhythm.
-- **Team contract:** write down what success looks like and where friction might arise. You return to it when ideating, voting and giving feedback.
-
-## 2. Generating ideas
-- **Frame the question openly:** "a new coffee *experience*" opens up more than "a new coffee *cup*".
-- **Methods:** Crazy Eights (8 ideas in 8 minutes), Round Robin (each person builds on the last idea) and Brainstorm Improv (build ideas through discussion).
-- **Rules:** be visual, go for quantity and stay focused on the topic.
-- **When stuck, use Kantor's four-player model:** mover, follower, opposer and bystander. Everyone plays a bit of each, so notice which one is missing.
-
-## 3. Choosing a direction
-- **Dot voting** through lenses: most effective, most fun to prototype, most human-centred, most time/cost effective.
-- **2×2 matrices**, such as impact vs effort.
-- Use the success measures in your contract as the voting criteria.
-
-## 4. Prototyping
-- Be as scrappy as possible; whatever already exists can be part of the prototype.
-- Prototypes are also a way to express, visualise and communicate.
-- **Timebox or use pomodoros** when you're stuck, unfocused, short on time or need momentum.
-- Treat mistakes as experiments: "I am here to make mistakes."
-
-## 5. Giving feedback
-- **Context → Observation → Impact → Next** for a specific event.
-- **Start / Stop / Continue** for actionable reflection.
-
-## What you learnt by doing
-
-| | Reflection |
-|---|---|
-| **Going well** | Clear division of work, respect for time, well-defined questions |
-| **Your strengths** | Taking notes, filling gaps, asking good questions, synthesising ideas |
-| **Your growth area** | Illustration and drawing |
-| **Team: do more** | Go broader with ideas, use the frameworks consciously |
-| **Team: do less** | Complaining about time, losing time to remote/in-person logistics |
-
-**From the "beyond a human lifetime" project:** get to the point faster, and let go of personal ideas sooner. Holding on to them showed in the narration. Your feedback to the other team was also a useful lesson: ask what people *did*, not what they *would* do, because the latter builds in an assumption.
-
-## Loose ends in your notes
-- Storming has no guidance on what to do, Brainstorm Improv has only a line, and the team contract list in "My Take" stops after one point.
-- "My Take" puts "How might we" *after* voting, but Day 3 uses it to frame the brainstorm.
-- The last line on feedback cuts off at "reflect on".
-
-I can do the same for weeks 2–8, or combine them all into one summary.

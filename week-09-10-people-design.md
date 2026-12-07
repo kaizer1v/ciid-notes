@@ -13,6 +13,9 @@ Shruti is also currently working towards 'more-than-human' voices. I can share a
 
 # Learnings / Notes
 
+## Intro
+We asked each other to introduce the other person. This is a nice way for someone who has been together for a while introduce the other person to learn how much they know about the other
+
 **Why do we research?**
 - discover
 - validate or challenge assumptions
