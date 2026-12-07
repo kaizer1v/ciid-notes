@@ -6,6 +6,7 @@
 - based in Berlin
 - Also sings in the choir
 - Brian Wink (who referred her to IDEO)
+- worked at N26 (digital banking)
 
 Shruti is also currently working towards 'more-than-human' voices. I can share and talk, and get feedback on 'impulse 2025' project
 
@@ -145,6 +146,53 @@ Research is like breaking assumptions and hypotheses apart into much smaller gra
 - Observations + Interpretations = Insights (1 level validation of assumptions/hypotheses)
 
 
+> Raw data -> themes & patterns -> insights & sensemaking -> opportunities -> concepts
+
+## Sense making
+
+there are some tools for sense making
+
+### Archetypes
+
+These are specific group of people with common behaviour, mindset, habits, attitudes, contexts. These are different from 'persona'. A good way to picture this is using an illustration to explain the archetype. When designing a product, you are mainly designing for set of characteristics, behaviours and mindsets etc. of a person. The Persona is mostly a lot more things than just the the characteristics and thus, there are more things that one might not require when designing a product
+
+You can take multiple people and put them on multiple 2x2s to see what pattern comes out among groups of people and then see what relationships work and why and where can we intervene?
+
+### Persona
+
+The difference b/w this and archetypes is, when thinking about a persona in much detail - you have to humanise them and when doing that with a lot of imagination and could be used mainly for storytelling and communicating the idea of the type of person. The archetype is even more specific and a subset of a persona. Mainly the idea of a persona is used for product strategy and marketing or communication 
+
+### Journey Maps
+
+Going through step by step journey of stakeholders or a user. You can track and trace the 'know-do-feel' things for each of these touchpoints through the journey and visualise it. There are multiple methods of research that would help define a journey map. Usually, in discovery one would deep dive and use techniques
+
+There are ways to even do a comparative journey to have the as-is journey versus having an area of the journey where to improve the experience touch points on
+
+### Ecosystem maps
+
+This map presents the different stakeholders involved in an experience and the flows connecting them to each other. It defines the degrees of seperation between the user and the other stakeholders, touch points with artefacts, artefacts or even services.
+
+### Design Principles
+
+Usually, the research would extract some of the key principles that come out. It helps define what success looks like. This reminded me of 'inventing by principle' by Bret Victor. These could be stated directly from the pain point - but also it should slightly more specific to the context of the problem space
+
+
+## Moving from Insights to Opportunities
+The insight focuses on the current state, where as the opportunity area help frame where we see a potential. This would require a very 'business minded' state of mind but more informed from the research. This is also a stage where there are generally a lot of existing solutions or people copying - but this framework mainly helps make me conscious of the choice of why we made it and why we got inspired from that solution.
+
+### HMW - How might we
+H - assumes that the solution exists
+M - generate ideas without constraints
+W - collaborate together with the resources available to you
+this framework helps generate ideas towards the things you can solve for
+
+Example: a case study for N26 banking where they had a feature to switch 
+
+Observation: I just move the money out and don't stick with my goal
+Insight: The ease and lack of friction was detrimental to not saving too much
+HMW: How might we ...
+Solution: ...
+
 -----
 
 
@@ -227,10 +275,43 @@ Some of the key learnings from the interviews
 
 * If I have any kind of strong opinions, it's a sign that I should conduct an experiment and validate the assumptions and hypotheses
 
------
 
 ## Activity - Observe
 - Observe in a silent to use all senses
+
+
+## Activity - Synthesise
+
+For us, we defined the two types synthesis
+0. Insights - we definintely derived insights
+1. Archetypes - to help us define what are the characteristics of people that came out from the people we spoke to
+2. [Ecosystem map](https://servicedesigntools.org/tools/ecosystem-map) - to help us identify the various touchpoints around a 'mom' in order for us. 💡 _Map all the relationships as a giving and a receiving: the value is in the loops._
+
+### Ecosystem Map
+
+The goal of an ecosystem map is to define the touchpoints and the relationship b/w the primary user and the touchpoints
+
+**Feedback from Shruti**
+- degree of importantce is too broad to measure
+- you need to define the relationship b/w mom and other things. think about what the subject (mom) gets and what she gives
+2nd map
+- the map should be more specific i.e. "map of factors that affect diaper changing habits"
+  - grouping the stakeholders/touch points based on the relationship types. eg: what relationship affect time
+- do multiple 2x2 axes, usually in the real world, you'll end up doing multiple things to explore and see what the data says
+- use multiple tools to synthesise and see what works
+
+### Archetypes
+
+- feeling of joyfulness but exhausion
+- visibility on short term plans
+- convenience is the top priority
+- just needs rest and sleep
+- multi-tasker and planner to finish chores of the day
+- making decisions based off of their child's needs
+
+### Design Principles
+In our context there could be 1 or 2 principles that we can state, for eg:
+1. Design for convenience for the mom, that is low effort
 
 -----
 
@@ -250,8 +331,8 @@ Some of the key learnings from the interviews
 - [statista](https://www.statista.com/?srsltid=AY6E963O3YhsIxUEDZgxYmeOrpbj4j9qOc5hYd8inyXOMFbmC_vTw5Wh) is a platform for quantitative data, reports
 - Bill Verplank is one of the gods of interaction design
 - [emergencemagazine.org](emergencemagazine.org)
-- Indi Young's research course
-
+- Indi Young's research course (referred by Andy)
+- [Service design tools](https://servicedesigntools.org/)
 
 -----
 
@@ -263,10 +344,23 @@ Some of the key learnings from the interviews
 
 ## About Shruti
 - Very effective with time and conducting the session
-- 
+- In the beginning of week 2, she modified and timeboxed for us as we were getting lost. Very effective and agree to the points
+- very direct feedback on the usage of tools and areas of improvements and guided us to put us back in track
 
-## Team work
+## Our Team work
 _start, stop & continue_
 
 - I think from the clarity standpoint, the first few days, we sort of drifted apart but then maybe, we did converge on specific area to focus on
 - When we were given the list of participants to interview, it felt a little wild, off the chart and seemed wasn't on track - so wrt to doing justice to how it might be in reality, it felt far off
+- cohesiveness in decision making as a team. We all have personal povs but hard to merge our povs
+- taking the lead is a little bit of a task
+- Govind: he is able to identify some of the deep factors, but has a hard time putting it in context and in the framework
+- Andrew: 
+
+## Other Teams
+
+**Team EcoCard**
+- don't make 2x2 and make the archetypes directly 
+
+**Team donors**
+- the relationship b/w primary user and the other stakeholders were around the degree of 'need'

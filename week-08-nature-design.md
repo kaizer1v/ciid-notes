@@ -140,6 +140,9 @@ https://www.linkedin.com/pulse/biomimicrys-life-principles-teenage-edition-lian-
 
 * Is there trust in nature? How do they establish it? How would the organism/animal feel when its broken?
 
+## Letter to Nature
+
+> There seems to be a collective intelligence unseen. Driven by time, as a designer and nature - its product. You've tried many things, some didn't work, some evolved, some perished, the remaining shall stand the test of time. What drives you? asks the man, but they are too busy in their worries, not appreciating the passage of time & what it has done to you. The man should walk with time - neither faster, not slower - but with it and he shall learn the ways of nature and thats when he shall see and understand that 'collective intelligence' - _MAN_
 
 -----
 
