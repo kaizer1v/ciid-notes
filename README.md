@@ -1,9 +1,6 @@
----
-dg-publish: true
----
 # 🧰 The Toolkit
 
-A toolbox and its manual. Built from weeks 1–10 at CIID, to open when I'm stuck on a real project.
+The bunch of tools that I learnt at CIID, mixed with the situations in which I used those tools. This library of tools is meant to be handy so that if I encounter similar situations, I could use them.
 
 **How to use it**
 1. Find your situation in [Which tool do I grab?](#which-tool-do-i-grab)

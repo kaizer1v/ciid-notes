@@ -250,7 +250,15 @@ This is crucial because, it's essentially going to act at as a starting point fr
 # References
 - Leban movement analysis - to understand human behaviour through their movement like body, effort, shape and space
 - universal methods of design
-- interaction aesthetics: https://boxesandarrows.com/foundations-of-interaction-design/. In order to have any sort of productive discussion about aesthetics we need to start by understanding our language, how can we describe aesthetic and formal aspects of a solution in a way that others will understand
+
+
+**Interaction Aesthetics**
+- [interaction aesthetics](https://boxesandarrows.com/foundations-of-interaction-design/)
+In order to have any sort of productive discussion about aesthetics we need to start by understanding our language, how can we describe aesthetic and formal aspects of a solution in a way that others will understand. The article states that the discipline of interaction design is unlike other form-based design fields like industrial design or architecture, because interaction design is very intricate in that it requires other design disciplines in order to communicate its whole. Thus, more akin to choreography; almost like making music or a movie. There's story telling somewhere deep within. It also takes advantage of information architecture and how the information is laid our before the user, as well as motion and sound - which as a whole can impact the way an interaction communicates and makes the user 'feel' about the interaction and thus, overall the experience.
+
+> "For example, the use of color is an aesthetic tool and a functional tool that can enhance or detract from communication of core interaction styles. Language or semiotics as tools for communicating through another discipline called narrative or story telling also come together and make for a better interaction experience. Further, for many experiences, information architecture is required for the preparation and arrangement of information before the interaction can be created."
+
+
 - https://uxdesign.cc/ux-psychology-principles-seven-fundamental-design-principles-39c420a05f84 - 7 design principles
 
 -----
@@ -290,6 +298,7 @@ This is crucial because, it's essentially going to act at as a starting point fr
 
 Erik definitely pushed us in newer directions and beyond by asking many questions. Be shameless in asking every detail of the interaction.. which is out of my comfort zone, which are the things I need to answer for a product that I am designing. Also, get feedback surely
 
+I felt, there were many areas of the subject that I couldn't follow, esp the laban frameworks, why - did you cover that? what was the point of these?
 
 -----
 
