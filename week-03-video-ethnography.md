@@ -14,13 +14,13 @@ anthropology =
 ## Observing
 - People don't observe themselves, they just do. Look for **routines, friction, workarounds, interactions and context**.
 - It helps at every stage: observing before design, documenting the process, giving evidence, testing prototypes, faking interactions (Wizard of Oz) and storytelling.
-- **Modes:** documentary (as it is), sensory (how the audience feels) and participatory.
-- images/video as a medium to understand people and looking at it as data
-- a way that images and video reveal some things that 
+- **Modes:** documentary (as it is), sensory (how the audience feels) and participatory
+- Images/video as a medium to understand people and looking at it as data
+- A way that images and video reveal some things that usually, interviews or audio mediums don't. Videos can capture movement, people acting and doing things where as pictures show proof of an action or an act that someone did or it shows artefacts and items
 
-eg: standing at the same place, observing how people are parking their cars, or how children are entering the school building/campus and identify challenges
+An activity might include something like standing at the same place, observing how people are parking their cars, or how children are entering the school building/campus and identify challenges
 
-**Here are some of the tips for observing as an activity**
+**Tips for observing as an activity**
 - pick a spot, observe and document
 - are people interacting with each other? what are people doing there?
 - identify repetitions
@@ -28,11 +28,7 @@ eg: standing at the same place, observing how people are parking their cars, or 
 - describe what you notice, one-thing that was outstanding
 - do you spot anything interesting?
 
-bus stop and central station?
-
-context is part of the research / process
-
-**why use this method?**
+This method helps in building an observation skill
 - people don't observe themselves, they just do
 - notice routines, repeating patterns
 - notice challenges, points of frictions
@@ -74,7 +70,7 @@ Using this as a paper prototype for story telling, narration and scene setting. 
 * Its a tool to edit movies
 
 ## Profile interviewing (using camera/video)
-some of the tips to better videography
+Some of the tips to better videography
 - know your tools better (focusing / ISO / settings etc.)
 - follow some basic shooting principles landscape vs portrait or using a tri-pod stand and take time to focus on subject
 - find better angles and use light appropriately
@@ -82,10 +78,8 @@ some of the tips to better videography
 - 🚨 i was shooting and asking some impromptu questions on the fly (outside of the script), got hard categorise them and spoilt the narrative maybe
 - 🚨 i kept the audio recording on but broke the video - damn editing is going to be pain in the arse
 - my video became more about the space than the "person"
-
 - 💡 focus on some of the personality traits of the person, their quirks, behaviours - these might help oncover nuances later in the design process
 - 💡 keep in mind the background noise when shooting
-
 Before interviewing for a profile and defining a persona. This is solely for the purpose of creating a profile of someone - a very artistic way or film making way of capturing bits
 
 -----
