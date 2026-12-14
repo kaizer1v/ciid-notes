@@ -1,3 +1,4 @@
+# People
 
 ## 👨‍🎤 Andrew Majek
 > Houston, Texas (USA, 36, M), escape rooms, board game collector (100+), LOTR fan. Experience in working in the teaching industry and has had experience in systems design thinking. Lactose & Gluten intolerant
@@ -8,6 +9,15 @@
 * Able to abstract out the reasoning of what we are trying to do and direct ourselves and make
 * ⭐️ Has had experience & is very comfortable in navigating and making decisions with very little to no data
 * Tends to think about macro PoV and think from a strategy stand point
+
+-----
+
+## Mansi Wadekar
+> Nashik, Maharashtra (26, F), homely, likes to sing bollywood songs and films, cooks amazing indian food. Worked at BITS campus in Mumbai in the design dept
+
+* Soft spoken
+* When under pressure, instead of confronting, succumbs to self and goes quiet
+* 
 
 -----
 
@@ -27,6 +37,8 @@
 * Has ability to go deep into a topic and become research oriented - for personal interests
 * Has a background in teaching kindergarten kids
 * Takes a lot of time to clearly frame a sentence or question
+* Does not have the ability to be a true team player. He isolates himself and does not take into account the team's goals and perspectives
+* Should talk less and do more. He tries to communicate his ideas and thoughts by just talking, rather he should be doing and showing
 
 -----
 
@@ -63,7 +75,7 @@
 * documentation and writing - I am really good at spilling all notes into a form that helps give clarity to me
 
 **Stop...**
-* 
+* cutting others off when they are about to speak
 
 -----
 
@@ -112,28 +124,35 @@ He told me to focus on
 -----
 
 ## Shruti Ramaiah
-> Design researcher, Berlin, Independent consultant, previously at IDEO, Zalando. Worked on womens health, done 0 - 1 and scaled startups as well
+> Design researcher, Berlin, Independent consultant, previously at IDEO, Zalando. Worked on womens health, done 0 - 1 and scaled startups as well, parents in Bangalore
 
 * Vast variety of experience across geography in desing research
 * Has experience in working with 0 - 1 startup as well as scaling to large orgs
-* Currently in Berlin
+* Currently in Berlin, works at Calibre - design consultancy
+* 
 
 -----
 
 # Alumni / Other Students
 
 ## Juan Garro
-Assigned mentor, have a lot of questions for him
+> Costa Rica, Alum - 2024
+* Assigned buddy, have a lot of questions for him about Bergamo & CIID
+
+## Rohan Dharane
+> Mumbai, India, Alum - 2024
+* Moved to Florence, Italy
+* Has a BCA background, knows programming
 
 -----
 
 # Others
 
-- Michael: cycling
+- Michael Brenner: USA, Data guy (supposedly)
 - Davide: host at CIID, mountain climber, cycling, coffee lover
 - Fabio Sergio: staff, Roche 
 - Matteo Signorini: CIID partner projects
 - Kristina - helps in CIID logistics and operations - from Albania
 - Line: Denmark, 
 - Paola: Gigi's assitance (staff)
-- Rocco: 
+- Rocco: Photographer

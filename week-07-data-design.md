@@ -1,20 +1,80 @@
-# Week 06
+# Data as design material
 
-Michael Brenner
-This is part of the life centered design 
-Repair & recycle - at Bergamo over this weekend
+Michael Brenner - This is part of the life centered design
 
+![how to work with data](notes-assets/w07-rules.png)
+
+## Brief
+As part of the Repair & recycle iniatives, at Bergamo over this weekend
 - Bergamo has one of the most aged population (+ also the most # of volunteers in all of Italy)
 - This is part of 4 week life-centred research
-- Lorenzo Costanzo
-- Shruti Ramaiah
 
-## Day 01
+**Team Bubs - Andrew, Govind & Vivek**
+i-Foria is a compnay in Pescara. They worked with elderly homes, hospitals etc. to have a collection centre
 
-- 5 Whys as a technique
+-----
+
+# Tools
+
+## 5 Whys as a technique
 - data not necessariliy does correlation to causation. i.e. data might point out something, but it might not really be the core of the issue/problem
 
-**Data Personalities**
+## Desktop Research
+Given a topic to search on, the first thing that one would essentially do is to google and find out more on the topic and brief from what is available on the internet. The way one would ideally define are the following in order to get more understanding about the brief
+
+**Define the Context**
+This helps understand the topic in a broader way
+
+**Potential data sources**
+These are a bunch of references or links where the data intended can be gathered from
+
+**Question Bank**
+In essence, generate or take notes of questions that get you curious about the topic that came out from desktop research. What are the things that were unanswered? What were the gaps in which data was missing? What didn't the data talk about? Mainly the questions would fall under
+1. what we know
+2. what we dont know
+3. what we want to know (_these can be questions, or even statements that are assumptions or our hypotheses_) - more about [this later](week-09-10-people-design.md)
+
+**Prioritise Questions**
+Ideally, when the questions are broadly categorised, we would brainstorm (amongst team) to prioritise and incline towards the larger group is curious about
+
+**What / Where / How***
+We would then try and see "what" data might help answer the questions we want go get answered. In addition, "who" might be able to have this data, if not found directly and lastly, "how" might we be able to get this data. The "how" particularly then also gets deeper into the methods of research. [following weeks has more on this](week-09-10-people-design.md)
+
+**Collecting the data**
+This point is basically about going and gathering the data that would fill the gaps
+
+## Documenting Observations
+Observations are not 'insights'. Observations are statements that came out of the data directly, without interpretations. These can be gathered from desktop research, documenting photos or videos (eg: ethnography) that capture what people are doing or what we heard from people (eg: interviews) or what we read on articles (eg: desktop research). When documenting these, usually what we read, see or hear - a good way to state them are 
+> In [source], [what], for [who/where], over [when]
+
+## Synthesis
+This is a very large step and consists of many small steps. Usually, after documenting the observation, one would try and synthesise the data gathered. An easy tool to draw synthesis are to identify signals and surprises. State down 
+* Confirms - what supports what we expected
+* Contradicts - what goes against our assumptions
+* Surprise - something that we didn't expect to learn
+* Silent - something that the data doesn't give - which becomes the gap
+
+### Tracking the Trail
+A good way to organise the synthesis is a way to put them together in order
+* original assumption/question -> what we found -> status (confirmed/validated/in-validated/in-conclusive) -> new refined question
+
+### Framing the Opporunity
+When put in a templated form, it would help to make sense.
+> For [who], in [context], the data suggests [pattern or tension], shown by [2–3 findings]. This matters because [hypothesis]. Design could add value by [lever or direction]
+
+## Data Visualisation / Humanisation
+Innately, data in oreder to be understood need to be explained or put in a format that could be understood. This is the biggest challenge of explaining data and one of the biggest way to do it is - put it in a medium that is more 'human' that it already is.
+
+![every shot in the game](notes-assets/w07-every-shot-visualised.png)
+
+## Data Scraping
+One of the best ways to find data is looking at open data. There are many and you know it. If not (which is unlikely), then use scraping - esp on the web
+
+-----
+
+# Exercises
+
+## Activity 01 - Data Personalities
 
 1. How do I feel about data? _I love it_ : it has helped answer a lot of assumptions and it should be open and accessible
 2. Design and data... _should be together_ : 
@@ -38,7 +98,7 @@ Who, what, when and why?
 * what does it taste like? / what do you eat it with?
 - why is 'circular'?
 
-### Bergamo Circular Economy
+## Activity 02 - Bergamo Circular Economy
 Bergamo is trying to figure out how to repair and re-use consumer goods and hmt (how-might-they) enable this. The bg context [to this is](https://drive.google.com/drive/u/0/folders/1JKQ3s_TE3us1rPjtUCKF67HA48ELfvdb). This is all related to policy changes from climate change. So some of the initiatives, ideas that they have implemented are
 - have a 2nd hand market and also incentivise people & sellers for doing this
 - integrating tech & data to monitor/read etc.
@@ -100,16 +160,6 @@ a lot of stakeholders (hospitals, citizens, industries)
 - What about incentives in segregating?
   => there are checks
 
------
-
-## Day 02
-
-Essentially, we are going to collect the questions from the data we gathered yesterday
-
-We looked into what is "circular economy" - a new term for me. 
-
-**Team Bubs - Andrew, Govind & Vivek**
-i-Foria is a compnay in Pescara. They worked with elderly homes, hospitals etc. to have a collection centre
 
 -----
 
@@ -150,55 +200,10 @@ Some of the tools on Day 03 we used were
 - pandas
 - 
 
+-----
+
 # Fun Ideas
 
 - Setup an AI agent that acts like a researcher for me
 - Understand & write about working with a researcher / 
 - Data scraping as a micro excursion 
-
------
-
-# Summary
-
-**In a nutshell:** Data begins with curiosity. Use it to raise better questions, stay close to people, and remember it may point at a symptom and not the cause.
-
-## Thinking about data
-- **Correlation isn't causation:** data can point somewhere that isn't the core issue. Use **5 Whys** to dig deeper.
-- **Data personalities:** I love data, want it open and accessible, see design and data as belonging together, and lean towards words over numbers.
-- **Data objects:** a local cheese prompted who, what, when and why questions. Anything can be read as data.
-- **Data humanism** (Georgia Lupi): keep the human side of data visible.
-
-## Context: Bergamo's circular economy
-- **Goal:** break down emissions and reduce impact by 2030. The circular economy is *one* of several routes, and a low-hanging fruit compared with mobility.
-- **Three pillars:** reuse the city that exists; prevent surplus and redistribute what remains; repair, reuse and consume with care.
-- **In place or being tried:** reuse and recycling centre, compost bins, reused construction debris, wine corks, upcycled fabrics, coffee capsule returns, cigarette butts, e-waste collection, bags that track household waste.
-- **As reported in the discussion:** about 90% of waste is segregated, and collection and processing costs €21 million.
-- **Hard problems:** diapers and menstrual pads, hospital plastic, third-party companies' waste, and people's habits.
-- **Hope:** the closer the municipality gets to people, the more willing they are to change.
-
-## Method
-1. Understand the domain and surface assumptions and hypotheses.
-2. Do desk research and gather questions from the data.
-3. Map the interview (Anja and the municipality) together as a team.
-4. Narrow down, and work with a researcher.
-
-- **Team:** Andrew, Govind and Vivek, looking at i-Foria in Pescara, which worked with elderly homes and hospitals on a collection centre.
-- **Tools:** Beautiful Soup, pandas.
-
-## Questions worth chasing
-- Which materials could be eliminated entirely, and what would that change?
-- How much waste is industrial, and should it stop at manufacturing?
-- What is in the 28.15% organic share (FORSU)?
-- What are the financial effects of reduced manufacturing and consumption?
-- Do incentives improve segregation? Why not open the data?
-- Could combined fabrics make reusable diapers and menstrual cups?
-
-## Reflections
-- Policy-level design is a fresh perspective on data.
-- Being remote is costing me visual context, team bonding and energy, with late evenings across time zones.
-- **Ideas:** an AI agent as a researcher, writing about working with a researcher, data scraping as a micro-excursion.
-
-## Loose ends
-- The file is named week 07 but titled "Week 06".
-- Day 02 and the Day 03 tools are thin, and the outcome of the team's work isn't recorded.
-- "The 3rd better", "Sako" and "ECO card" are unclear and worth checking.

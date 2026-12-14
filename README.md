@@ -416,7 +416,7 @@ The bunch of tools that I learnt at CIID, mixed with the situations in which I u
   | **Idea** | **Metaphor** (prefer verbs) | **Model** | **Display** |
   | **Error** | **Scenario** | **Task** | **Control** |
 
-- 📍 [Week 4](week-04-intro-interaction-design.md): the remote student brief, with notes in Figma. [The board](assets/w3-d2-image.png).
+- 📍 [Week 4](week-04-intro-interaction-design.md): the remote student brief, with notes in Figma. [The board](notes-assets/w3-d2-image.png).
 - ⚠️ Stay in the framework until it's filled. New directions mid-way were exhausting.
 
 ### X3. Loop and frictions ⚪️

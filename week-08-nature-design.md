@@ -57,6 +57,9 @@ Nature is a system. Like nature, there are other systems, relationships b/w the 
 2. processes based mimicry - 
 3. system based mimicry - 
 
+## Life's Principles
+There are some very basic life's at a macro level, a set of principles based on which life in nature thrives. These are great as a evaluation step to validate some of the ideas against these to check which principles are being implemented.
+
 
 -----
 

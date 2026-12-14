@@ -15,7 +15,7 @@ For 3D modeling. Great tool to model in 3D. The basic tool for 3D printing
 
 -----
 
-# Exercise
+# Exercises
 
 ## Brief 01
 - try and inculcate stuff that I learnt in the last week

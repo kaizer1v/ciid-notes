@@ -11,7 +11,7 @@
 Shruti is also currently working towards 'more-than-human' voices. I can share and talk, and get feedback on 'impulse 2025' project
 
 
-# Learnings / Notes
+# Tools
 
 ## Intro
 We asked each other to introduce the other person. This is a nice way for someone who has been together for a while introduce the other person to learn how much they know about the other
@@ -196,6 +196,59 @@ Insight: The ease and lack of friction was detrimental to not saving too much
 HMW: How might we ...
 Solution: ...
 
+## Doughnut Economics
+A framework of sustainable development by kate raworth - intro to doughnut eco
+
+
+## Four design shifts
+1. extract to renegenerate - use materials that regenerate rathar then degrade
+2. dispose to circular - for repair, modularity, recycle
+3. growth to enough - optimise for impact rather than volume
+4. human to life - include ecosystems as stakeholders (living and nonliving)
+
+
+## Using Circular economy or circular-design as a tool for validation
+Using the Ellen MacArthur intr to circular economy can be used as a tool to evaulate a business or a product of how circular their system is i.e. what is taken from nature and how much is given back to nature. Another framework or metaphor is cradle-to-cradle and not cradle-to-grave. It essentially has 2 cycles the technical and the bio degradable cycle. The technical materials are non-biodegradable materials that need to go back into the system by refurbshing, recycling and the other one is stuff that can be left into the ground and it automatically decomposed. There are factors like, remanufacturing, 
+
+![alt text](notes-assets/circular-economy-ellen-macarthur.png)
+
+This could be applied to services
+
+## Developing Concepts
+
+Use brainstorming techniques like using crazy 8 to generate ideas + round robin to generate ideas. When multiple teams are involved, increase the amount of perspective by allowing other team members ideate for you - to get out of the box point of views.
+
+## Testing Concepts
+Dont wait until it's perfect, clear, realistic or usable. you can prototype it even when it's not, this is where AI comes in, it doesn't NEED to be used, unless a very hard evaluation says to.
+
+sacrificial concepts <-> intial concept <-> low-fid prototypes <-> high fidelity
+
+At each of these stages, it's a muscle that is being judged and refined in order to be validated. the low-fidelity you need to identify what you want to get validated
+
+* let people freely explore the prototypes, it should not be explained
+* certain set of things that you can test
+  - 
+  - 
+* ask questions about feedback, why. them saying it's 'good' or 'i like it' is not enough, its important to understand why and ok to get negative feedback
+
+**When putting this in the practice**
+- assess where you are in the process
+- what do you want to learn, therefore what kind of prototype do you need?
+  => 
+- discussion guide for your test
+- logistics for your test
+
+## Communicating the Research
+
+- Storytelling helps in connecting not just what they see, but also what they feel
+- Focus on what we learnt. Its not required to show how much you worked, rather show them what you learnt.
+- Use different forms of narratives. search for narrative structures
+- start the story with 'Aha... fun fact... did you know...' OR start by talking about 'the opportunity... you can do this because...'
+- think about 
+  = who is the audience, what are their questions, context or concerns
+  = what do I want my audience think, feel & do
+  these would lead me to communicate the top 1, 2, 3 points
+
 -----
 
 
@@ -316,6 +369,38 @@ The goal of an ecosystem map is to define the touchpoints and the relationship b
 In our context there could be 1 or 2 principles that we can state, for eg:
 1. Design for convenience for the mom, that is low effort
 
+
+## Activity - Meditating into the future
+
+Distopian, dark, people are not nice or just too selfish and - I just saw my family somewhere far away from the noise, the what would be reality - with loved ones. In some way it helped me think about it and made me realise what it means to me today and how can I change that future to make I want it to be. All these thoughts that rushed by are from the very sources that are fed into my brain, stuff that I read, stuff that I see, stuff that I do, stuff that I hear. What would it be like for me to do what I wish to see in the future and how do I make others see this too, so that we have a shared sense of the same future. I also saw and wished for specific characteristics and personalities that I would want to be with and I would want to be - glimpses of it. Felt a little torn apart between now and then too - the friction, the resistance that I face to change, the difference between the two. The tension was felt in-the-present and the question is what do I do?
+
+
+## Activity - Brainstorming on Ideas
+...
+
+
+## Activity - Building the prototype
+- assess where you are in the process
+- what do you want to learn, therefore what kind of prototype do you need?
+- discussion guide for your test
+- logistics for your test
+
+
+## Activity - Validate the Idea (second round of )
+
+Goal:
+HMW: 
+Idea Name: 
+Desc: 
+Prototype Image: 
+
+**Questions for validation**
+1. 
+2. 
+3. 
+
+
+
 -----
 
 # Summary
@@ -336,6 +421,10 @@ In our context there could be 1 or 2 principles that we can state, for eg:
 - [emergencemagazine.org](emergencemagazine.org)
 - Indi Young's research course (referred by Andy)
 - [Service design tools](https://servicedesigntools.org/)
+- Breaking boundaries - a netflix documentary to be more informed about the sustainable goals defined by the UN
+- Doughnut economics ... lab - a place where others working towards a circular economy gather and discuss the progress towards this
+- A very interesting [example](robinhood.store) of doughnut economy working is called robinhoodstore - a food market that is practicing very organic and sustaining. A community driven supermarkets fighting unjust wealth
+- Alan MacArthur foundation is a foundation about intro to circularity
 
 -----
 
@@ -358,7 +447,18 @@ _start, stop & continue_
 - cohesiveness in decision making as a team. We all have personal povs but hard to merge our povs
 - taking the lead is a little bit of a task
 - Govind: he is able to identify some of the deep factors, but has a hard time putting it in context and in the framework
-- Andrew: 
+- Andrew: ...
+
+- _stop_: discussing in words is something we should stop doing. 
+- _start_: We should start discussing by doing/showing/prototyping. Think with our hands more...
+
+- from the ideas that we had gathered, our prototype was around the 
+- insights
+  => comfort and convenience overpowers price
+  => using re-used inner wear is a matter of very high quality + health concerns
+  => next validation - if we had to choose, would be specifically last mile of diaper wearing 
+  => 
+
 
 ## Other Teams
 
@@ -367,3 +467,7 @@ _start, stop & continue_
 
 **Team donors**
 - the relationship b/w primary user and the other stakeholders were around the degree of 'need'
+- cultural differences b/w people donating and orgs accepting the donations
+
+**Cig Butt**
+there could be feedback that is not targetted towards the prototype, so will need to direct, alter the questions and do it again

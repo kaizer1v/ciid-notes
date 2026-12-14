@@ -105,7 +105,7 @@ A useful framework to break down an interaction design problem into it's compone
 
 This framework is useful after defining a specific problem statement in mind (after defining the HMW). 
 
-![bill-verplank-interaction-design-process-framework](assets/w3-d2-image.png)
+![bill-verplank-interaction-design-process-framework](notes-assets/w3-d2-image.png)
 
 
 - https://www.youtube.com/watch?v=2lXh2n0aPyw - how can we get more people to choose the stairs by making it fun to do?
