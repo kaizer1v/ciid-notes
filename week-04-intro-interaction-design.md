@@ -5,7 +5,7 @@
 
 -----
 
-# Learnings / Notes
+# Notes
 
 who am I?
 
@@ -95,8 +95,9 @@ The combination of doing and feeling, would then trigger the user to understand 
 
 ## Interaction design process framework
 
-A useful framework to break down an interaction design problem into it's components. Generally consisting of
+![bill-verplank-interaction-design-process-framework](notes-assets/w3-d2-image.png)
 
+A useful framework to break down an interaction design problem into it's components. Generally consisting of
 
 | IDEA  | METAPHOR | MODEL | DISPLAY |      --> motivation | meaning | models | mappings            <equivalent terms>
 --
@@ -104,9 +105,6 @@ A useful framework to break down an interaction design problem into it's compone
 
 
 This framework is useful after defining a specific problem statement in mind (after defining the HMW). 
-
-![bill-verplank-interaction-design-process-framework](notes-assets/w3-d2-image.png)
-
 
 - https://www.youtube.com/watch?v=2lXh2n0aPyw - how can we get more people to choose the stairs by making it fun to do?
 - https://vimeo.com/40980676 - how can a boring footpath area be more fun and attract crowd to spend more time there.
@@ -124,7 +122,7 @@ This framework is useful after defining a specific problem statement in mind (af
 6. Mapping - relationship b/w control & feedback/action'
 
 ## Leban's framework
-- https://www.erikdahl.io/writing/2016/4/19/embodied-interactions-and-emotions
+[the framework](https://www.erikdahl.io/writing/2016/4/19/embodied-interactions-and-emotions)
 
 What if there were notations, just like in music, but also for dancing? The link (article) above written by Erik, explores the connection between the human body movement and emotion. The Laban's framework was originally designed for dancing, but Erik explored how this would also fit into "physicality or posture of product design". 
 The framework especially was divided into 3 main factors
@@ -136,7 +134,7 @@ The framework especially was divided into 3 main factors
 Particularly, I feel, this framework might be useful is in situations where there're movement based interactions. It could also be applied to analyse, interaction animations or animations in general. I wonder how these are applied to mathematical functions and bezer curved functions that are used for interactions on the web. I intend to write about this sometime soon/someday. Although it seems like giving these funtions, a more human name using this framework. Sort of like a guide for people to use appropriate function based on a specific use case. 
 
 ## Bodystorming
-- _something that happened in the Atrium_
+- _something that happened in the Atrium that I could not follow remotely_
 
 
 ## Sketching, Storyboarding and Prototyping
@@ -161,9 +159,8 @@ Particularly, I feel, this framework might be useful is in situations where ther
 
 ## Activity 01 - Computational device
 
-Overall, it was an intense start to this week. The brief instigated us to think about
-
-> Design and prototype and interactive “computational” artefact related to your experience adjusting to life at CIID as a temporarily remote student while the rest of the cohort is in Bergamo.
+**Brief**
+Design and prototype and interactive “computational” artefact related to your experience adjusting to life at CIID as a temporarily remote student while the rest of the cohort is in Bergamo.
 
 Now, given a situation or brief like this, the first question that comes to mind is "How do I go about thinking about this"? This was a brain explosion situation where a lot of things came to mind. Past conversations, some little exposure to design thinking methods or just plain and simple, my own way. So, I consciously had to shift gears to think about this more "structurally" that was not my own way.
 
@@ -252,7 +249,6 @@ This is crucial because, it's essentially going to act at as a starting point fr
 - Leban movement analysis - to understand human behaviour through their movement like body, effort, shape and space
 - universal methods of design
 
-
 **Interaction Aesthetics**
 - [interaction aesthetics](https://boxesandarrows.com/foundations-of-interaction-design/)
 In order to have any sort of productive discussion about aesthetics we need to start by understanding our language, how can we describe aesthetic and formal aspects of a solution in a way that others will understand. The article states that the discipline of interaction design is unlike other form-based design fields like industrial design or architecture, because interaction design is very intricate in that it requires other design disciplines in order to communicate its whole. Thus, more akin to choreography; almost like making music or a movie. There's story telling somewhere deep within. It also takes advantage of information architecture and how the information is laid our before the user, as well as motion and sound - which as a whole can impact the way an interaction communicates and makes the user 'feel' about the interaction and thus, overall the experience.
@@ -271,10 +267,9 @@ In order to have any sort of productive discussion about aesthetics we need to s
 **Start**
 - I feel you seem be missing the point at times, about what needs to be done
 - It would help for you to listen more openly, with an open mind
-- maybe take some time to unlearn and get some fresher perspective rather than relying on past experience at times
+- maybe take some time to unlearn and get some fresher perspective rather than relying on past experience at times (talks too much MS)
 
 **Continue**
-- to be confident about your past experience and draw anecdotes from it
 - to reach out to others whenever they might need help (thanks for that)
 - be expressive about your thoughts. I think you are pretty direct in sharing your thoughts, which is great
 
@@ -289,21 +284,13 @@ In order to have any sort of productive discussion about aesthetics we need to s
 
 **Challenging**
 - was definitely very exhausting working with Rishi - trying to convince and sticking to the framework (or making him)
-- just complicating things and not sticking to the framework, coming up with new ideas and new direction every now and then - fcking exhausting
+- just complicating things and not sticking to the framework, coming up with new ideas and new direction every now and then
 
 **Take away**
 - Miscommunication, team-discipline and open-ness
 - We should have split our tasks in a linear fashion rather than both doing all tasks simultaneously
 
 ## For Erik
-
 Erik definitely pushed us in newer directions and beyond by asking many questions. Be shameless in asking every detail of the interaction.. which is out of my comfort zone, which are the things I need to answer for a product that I am designing. Also, get feedback surely
 
-I felt, there were many areas of the subject that I couldn't follow, esp the laban frameworks, why - did you cover that? what was the point of these?
-
------
-
-# TODO
-
-- small intelligences: eg: a cardboard box having some intelligence that is 'closed' or 'being kicked around' or if it's full/empty' etc. making dumb objects into smarter objects that then has the ability to 'interact' to others
--  
+I felt, there were many areas of the subject that I couldn't follow, esp the laban frameworks, why - did you cover that? what was the point of these?  

@@ -86,13 +86,34 @@ Before interviewing for a profile and defining a persona. This is solely for the
 
 # Exercises
 
-### Activity 01 - Artisanal profile
-focus on artisnal work. participatory + sensory
-focus on the person + env around them (working): goal: ...
 
-**TODO**
+## Activity 01 - Observation
+
+**Brief**
+You pass through places everyday. What do you normally overlook because you already know them? Go observe and document. Pay attention to
+* how people use the space
+* light and atmostphere
+* traces of use
+* gestures and movements
+* textures and materials
+
+**Activity Observation**
+Went out and looked around the stadium and paid attention to
+* routines and reptitions - what happens again and again?
+* interactions - between people, objects, tools and spaces
+* frictions and workarounds - where people improvise, hesitate
+* spatial behaviour - people waiting, gathering, pause or cross
+* sensory cues - sound, rhythm, textures
+
+![ethnography observation](notes-assets/w03-video-ethnography-exercise.jpg)
+
+
+### Activity 02 - Artisanal profile
+This exercise aimed to develop an artisanal profile of a person in their professional environment. I chose to interview a potter at her studio. The activity emphasised focus on artisnal work that needed to be participatory + sensory and focused on the person + env around them 
+
+In order to successfully finish the profile, I had to
 1. build a guide (themes of exploration)
-2. perform
+2. perform the interview
 
 **Tips while observing**
 - don't focus on the solution while observing
@@ -115,7 +136,7 @@ Riddhi is a full time UX designer professionally and is a hobby potter who works
 **Schedule**
 20 mins to 30 mins to talk to them.
 
-**Prompts**
+**Interview Prompts**
 1. Tell me about yourself and this studio? and tell me about the studio, how you found it (Objective: to know about the person and the studio)
 2. what's something you particulary enjoy about pottery making? and why? (Objective: to know why they do pottery)
 3. can you show me around the studio's physical space? (Objective: to know how they use the space to do pottery)
@@ -252,7 +273,6 @@ this came to mind: https://opencity.in/bengaluru-walkability-datajam-december-20
 
 ## Feedback for me
 - Know the tools better: focus, ISO, tripod, orientation, angles and light.
-- Work in pairs, with one person moderating and one taking notes.
 - Be careful with impromptu questions; they were hard to categorise and may have hurt the narrative.
 - Plan sound and video together. Continuous audio with broken video makes editing painful, and background noise matters.
 - Stay with the person. The video became more about the space, while quirks and personality reveal useful nuance.
