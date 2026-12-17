@@ -94,24 +94,25 @@
 ## Erik Dahl
 > USA
 
-- 400km endurance athelete runner
-- taching interaction design
-- Anthropologist, independent, been teaching at CIID since 2018
-- https://www.dahl.studio/
-- Brilliant structured teaching and covered some concrete frameworks
+* 400km endurance athelete runner
+* taching interaction design
+* Anthropologist, independent, been teaching at CIID since 2018
+* https://www.dahl.studio/
+* Brilliant structured teaching and covered some concrete frameworks
 
 -----
 
 ## Dennis Paul
+> Bremen, Germany, mid to late 40s, programming, processing, creative coder
 
-- https://www.ciid.dk/community/dennis-paul (Bremen, Germany)
-- has done a lot of work in coding + tech side but creative
-- backrooms is a software tool he developed to generate live looping music
+* https://www.ciid.dk/community/dennis-paul (Bremen, Germany)
+* has done a lot of work in coding + tech side but creative
+* backrooms is a software tool he developed to generate live looping music
 
 He told me to focus on
-- it's hard to keep balance between the creative and the tech side
-- encouraged me to work on the living cities exhibition. Take 1 or 2 word from the chapter and then visualise it
-- do more sketches, its iterative in nature
+* it's hard to keep balance between the creative and the tech side
+* encouraged me to work on the living cities exhibition. Take 1 or 2 word from the chapter and then visualise it
+* do more sketches, its iterative in nature
 
 -----
 
@@ -124,12 +125,25 @@ He told me to focus on
 -----
 
 ## Shruti Ramaiah
-> Design researcher, Berlin, Independent consultant, previously at IDEO, Zalando. Worked on womens health, done 0 - 1 and scaled startups as well, parents in Bangalore
+> Design researcher, Berlin, Independent consultant, IDEO, N26 (neo banking), Zalando. Worked on womens health, done 0 - 1 and scaled startups as well, parents in Bangalore
 
 * Vast variety of experience across geography in desing research
 * Has experience in working with 0 - 1 startup as well as scaling to large orgs
 * Currently in Berlin, works at Calibre - design consultancy
 * 
+
+## Michael Brenner
+> USA, Data guy (supposedly)
+
+* Wants to explore data viz outside of the screen medium like sounds, tangible experiences
+
+## Simona Maschi
+> Italy, Denmark, started CIID
+
+* Every conversation seems like it's an elevator pitch
+* Not so open to accepting ideas or change
+* Conversation is more like if I have a very specific set of questions to ask
+* Pretty direct
 
 -----
 
@@ -147,12 +161,10 @@ He told me to focus on
 -----
 
 # Others
-
-- Michael Brenner: USA, Data guy (supposedly)
-- Davide: host at CIID, mountain climber, cycling, coffee lover
-- Fabio Sergio: staff, Roche 
-- Matteo Signorini: CIID partner projects
-- Kristina - helps in CIID logistics and operations - from Albania
-- Line: Denmark, 
-- Paola: Gigi's assitance (staff)
-- Rocco: Photographer
+* Davide: host at CIID, mountain climber, cycling, coffee lover
+* Fabio Sergio: staff, Roche 
+* Matteo Signorini: CIID partner projects
+* Kristina - helps in CIID logistics and operations - from Albania
+* Line: Denmark, 
+* Paola: Gigi's assitance (staff)
+* Rocco: Photographer

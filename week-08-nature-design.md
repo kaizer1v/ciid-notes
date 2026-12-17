@@ -122,7 +122,7 @@ As part of the systemic thinking exercises, we were prompted to think about the 
 - Govind asks good questions and weighs on small things that one might not think too important
 - Nel has spurts of conversations, not long ones - short ones
 
-Largely, the way we went broad and narrowed down (double diamond) was almost camoflagued in the way we worked on the process/sessions. 
+Largely, the way we went broad and narrowed down (double diamond) was almost camoflagued in the way we worked on the process/sessions.
 
 # References / Links / Read More
 - Donella meadows - what is a system. Thinking in system

@@ -7,7 +7,9 @@
 
 -----
 
-# Learnings / Notes
+# Tools
+
+## Creative Coding
 
 We spoke about what "creative coding" is. The idea of the output not necessarily being solving a problem. We shared a lot of work from various people (see reference section)
 
