@@ -1,5 +1,18 @@
+---
+title: Intro Labs
+week: 2
+tutor: [Andrea Desiato Uabldo, Jose Chavarria]
+tools:
+  - Sketching
+  - Fusion 360
+exercises:
+  - Bird feeder
+projects:
+  - prj-02-intro-labs
+---
 # Intro to Workshops
 
+# Tutor
 Andrea Desiato Uabldo - from south of Italy, CIID 2018 (in copenhagen) - advertising, teaching, freelancing
 Jose Chavarria - 
 
@@ -12,12 +25,22 @@ Jose Chavarria -
 
 ## Fusion 360
 For 3D modeling. Great tool to model in 3D. The basic tool for 3D printing
+- Basic surfaces on fusion 360
+- extrude for expanding from 2D to 3D
+- fillet & champher for smoother surfaces
+- shell for emptying a container
+- project (i.e. projection) for copy pasting a surface from one to another (either on same surface or another surface)
+- section analysis to see cross-section of joinery
+- revolve for extruding from a vertical position rather than horizontal (circular shapes)
+
+always start from a sketch (2D) and then go to 3D
+- sketch (2D)
 
 -----
 
 # Exercises
 
-## Brief 01
+## Activity 01 - Bird Feeder
 - try and inculcate stuff that I learnt in the last week
 - try as many tools as possible
 - aim: to make use of the tools
@@ -38,21 +61,18 @@ For 3D modeling. Great tool to model in 3D. The basic tool for 3D printing
 - should be able to re-fill easily
 
 
-## Fusion 360 modeling objects
+-----
 
-- Basic surfaces on fusion 360
-- extrude for expanding from 2D to 3D
-- fillet & champher for smoother surfaces
-- shell for emptying a container
-- project (i.e. projection) for copy pasting a surface from one to another (either on same surface or another surface)
-- section analysis to see cross-section of joinery
-- revolve for extruding from a vertical position rather than horizontal (circular shapes)
+# Reflections
 
-always start from a sketch (2D) and then go to 3D
-- sketch (2D)
+- Iterations weren’t linear, we went back-and-forth between design and model before printing it out. Even after printing, there were minor changes that we had to tweak to assemble it out. Only at the end, did we realise, we could have done this by modularising the pieces in such a way that it essentially only needed to design 3 pieces of the product and then just repeat print them.
 
+- Getting feedback after 1st prototype was crucial - to help modify our design according to capacity and resources available
+Circular to hexagonal simplified the design and construction part - without compromising on parts of the original idea. The compromise was that the end form didn’t exactly match the shape of a bird’s nest. (Learning: compromised justice to original idea - but that’s alright)
 
-## Final project ppt - notes
+- <BIG> - The compromises we made realising that modeling (fusion360) the original would be challenging based on existing capabilities and assembly structures (“design” is impacted by things that are beyond design - which means, even building and printing is part of ‘design’) as opposed to how organisations look at this separately
+
+- Take assembly into consideration when designing
 
 **Slide 3 - First sketches**
 Before we started out - we asked ourselves, 
@@ -86,17 +106,3 @@ The model was simplified to 3 main shapes - top face, middle face and bottom fac
 - constraints
 - assembly
 - project on a plane (etc.)
-
-
------
-
-# Reflections
-
-- Iterations weren’t linear, we went back-and-forth between design and model before printing it out. Even after printing, there were minor changes that we had to tweak to assemble it out. Only at the end, did we realise, we could have done this by modularising the pieces in such a way that it essentially only needed to design 3 pieces of the product and then just repeat print them.
-
-- Getting feedback after 1st prototype was crucial - to help modify our design according to capacity and resources available
-Circular to hexagonal simplified the design and construction part - without compromising on parts of the original idea. The compromise was that the end form didn’t exactly match the shape of a bird’s nest. (Learning: compromised justice to original idea - but that’s alright)
-
-- <BIG> - The compromises we made realising that modeling (fusion360) the original would be challenging based on existing capabilities and assembly structures (“design” is impacted by things that are beyond design - which means, even building and printing is part of ‘design’) as opposed to how organisations look at this separately
-
-- Take assembly into consideration when designing

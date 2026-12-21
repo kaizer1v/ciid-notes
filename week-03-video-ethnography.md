@@ -1,7 +1,26 @@
+---
+title: Video Ethnography
+week: 3
+tutor: Priscilla Ferreira
+tools:
+  - Observing
+  - Camera
+  - Storyboarding
+  - iMovie / Adobe Premiere pro
+  - Profile interviewing (using camera/video)
+exercises:
+  - Observation
+  - Artisanal profile
+projects:
+  - prj-03-video-ethnography
+ideas:
+  - a picture album of hacks and observations
+---
 # Video Ethnography
-
+## Tutor
 Priscilla Ferreira - Originally from Brazil, runs a studio in Paris
 
+## About
 ethnography = "ethno" (people, culture, community) + "graphy" (field of study)
 anthropology = 
 
@@ -85,8 +104,6 @@ Before interviewing for a profile and defining a persona. This is solely for the
 -----
 
 # Exercises
-
-
 ## Activity 01 - Observation
 
 **Brief**
@@ -108,7 +125,7 @@ Went out and looked around the stadium and paid attention to
 ![ethnography observation](notes-assets/w03-video-ethnography-exercise.jpg)
 
 
-### Activity 02 - Artisanal profile
+## Activity 02 - Artisanal profile
 This exercise aimed to develop an artisanal profile of a person in their professional environment. I chose to interview a potter at her studio. The activity emphasised focus on artisnal work that needed to be participatory + sensory and focused on the person + env around them 
 
 In order to successfully finish the profile, I had to

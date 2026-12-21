@@ -1,5 +1,41 @@
+---
+title: People Design
+week: [9, 10]
+tutor: Shruti Ramaiah
+tools:
+  - Intro
+  - Drafting research plan
+  - How to interview
+  - Matter of Ethics
+  - How to Synthesise
+  - Sense making
+  - Ecosystem Map
+  - Archetypes
+  - Design Principles
+  - Moving from Insights to Opportunities
+  - Doughnut Economics
+  - Using Circular economy or circular-design as a tool for validation
+  - Developing Concepts
+  - Testing Concepts
+  - Communicating the Research
+exercises:
+  - Draft the research plan
+  - Interview role play
+  - Conducted Interviews
+  - Observe
+  - Synthesise
+  - Meditating into the future
+  - Brainstorming on Ideas
+  - Building the prototype
+  - Validate the Idea (second round of )
+projects:
+  - prj-07-08-09-10-data-nature-people
+ideas:
+  - state strong assumptions/opinions and validate them
+---
 # People Centred Design
 
+## Tutor
 - Shruti Ramaiah - she/her IDEO, Zalando, Researcher, Munich, women's health in Bihar, N26 (finance / banking), The studio - which iniated from IDEO. Works independently, mentors. expertises in health
 - shruti.ramaiah@gmail
 - 0 to 1, startups how to scale, how to close
@@ -10,10 +46,7 @@
 
 Shruti is also currently working towards 'more-than-human' voices. I can share and talk, and get feedback on 'impulse 2025' project
 
-
-# Tools
-
-## Intro
+## About
 We asked each other to introduce the other person. This is a nice way for someone who has been together for a while introduce the other person to learn how much they know about the other
 
 **Why do we research?**
@@ -35,6 +68,10 @@ The overview of designing using any framework or process is "going broad" and th
 
 The correct goal of research is not understanding the now, but understanding "enough" about the now, to inspire the next
 > The "enough" is a muscle, that gets built with repetition that gives an intuition enough
+
+
+
+# Tools
 
 ## Drafting research plan
 

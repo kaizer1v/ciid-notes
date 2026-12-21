@@ -1,3 +1,26 @@
+---
+title: Team Building
+week: 1
+tutor: Momo Miyazaki
+tools:
+  - Ice breakers
+  - Museum walks
+  - Culture of scale
+  - Forming - Storming - Norming - Performing
+  - Team contracts
+  - Manual of Me
+  - Brainstorming Tools
+  - Decision making frameworks
+  - Timeboxing
+  - Prototpying
+  - Giving constructive feedback
+exercises:
+  - Game On
+  - The perfect wallet
+  - Transcending human life
+projects:
+  - prj-01-team-building
+---
 # Team Building
 
 **Momo Miyazaki**

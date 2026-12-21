@@ -1,5 +1,27 @@
+---
+title: Nature Design
+week: 8
+tutor: Lorenzo Costanzo
+tools:
+  - System Thinking
+  - Breathing
+  - Forest Bathing
+  - Biomimicry
+  - Life Principles
+exercises:
+  - What happens when the connection changes
+  - Being among nature
+  - Forest Bathing
+  - Letter to Nature
+  - Zoom in & zoom out
+  - Think like an ecosystem
+projects:
+  - prj-07-08-09-10-data-nature-people
+ideas:
+  - 
+---
 # Nature Inspired Design
-
+## Tutor
 Lorenzo Costanzo - an expert in nature inspired design and is an expert in the field. From Italy (from close to the dolomites)
 - phd in chemistry, photocatalysis
 
@@ -119,12 +141,10 @@ As part of the systemic thinking exercises, we were prompted to think about the 
 - how do you take something that happens in nature (or what nature _does_) - look for the verb that happens in nature. Eg: how does the camel stay _hydrated_ in the desert or how does the pebble plant _filter_ sunlight in order to save evaporation of water 
 
 - Andy also has a larger overview of the picture and does what is required
-- Govind asks good questions and weighs on small things that one might not think too important
-- Nel has spurts of conversations, not long ones - short ones
 
 Largely, the way we went broad and narrowed down (double diamond) was almost camoflagued in the way we worked on the process/sessions.
 
-# References / Links / Read More
+# References
 - Donella meadows - what is a system. Thinking in system
 - Nature’s Unifying patterns - https://toolbox.biomimicry.org/core-concepts/natures-unifying-patterns/
 - To read https://toolbox.biomimicry.org/wp-content/uploads/2019/06/NUPs-Examples-PDF-updated.pd

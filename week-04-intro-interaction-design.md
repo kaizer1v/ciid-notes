@@ -1,11 +1,31 @@
+---
+title: Introduction to Interaction Design
+week: 4
+tutor: Erik Dahl
+tools:
+  - Know-Do-Feel
+  - Interaction design process framework (Bill Verplank)
+  - Deriving Insights
+  - Framing HMWs
+  - Design principles
+  - Leban's framework
+  - Bodystorming
+  - Sketching, Storyboarding and Prototyping
+exercises:
+  - Computational device
+projects:
+  - prj-04-intro-interaction-design
+ideas:
+  - 
+---
 # Intro to interaction design
 
+## Tutor
 - Erik Dahl (https://www.dahl.studio/)
 - Anthropologist, independent, been teaching at CIID since 2018
 
------
 
-# Notes
+## About
 
 who am I?
 
@@ -71,6 +91,7 @@ In this loop, there are frictions that can hamper the interaction, usually
 **Leban movement analysis**
 ....
 
+-----
 # Tools
 
 ## Know-Do-Feel
@@ -93,7 +114,7 @@ The combination of doing and feeling, would then trigger the user to understand 
 2. path - some problems require a predetermined set of steps that the user can follow. Good for consistent repetitive workflow
 
 
-## Interaction design process framework
+## Interaction design process framework (Bill Verplank)
 
 ![bill-verplank-interaction-design-process-framework](notes-assets/w3-d2-image.png)
 
@@ -138,7 +159,6 @@ Particularly, I feel, this framework might be useful is in situations where ther
 
 
 ## Sketching, Storyboarding and Prototyping
-
 **Prototyping**
 - Spend least amount of time and resources to make a prototype
 - Always have a compass (a question that we are trying to answer) when prototyping - so that it actually adds value in solving the problem rather than focusing on something else like - _how it looks_

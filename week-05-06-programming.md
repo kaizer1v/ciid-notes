@@ -1,3 +1,19 @@
+---
+title: Programming
+week: [5, 6]
+tutor: [Dennis Paul, Jose]
+tools:
+  - Creative Coding
+  - P5js
+  - Processing
+exercises:
+  - Human Computer
+  - Interaction + computation
+projects:
+  - prj-05-6-programming
+ideas:
+  - 
+---
 # Intro to Programming / Creative coding
 
 * Dennis Paul - https://www.ciid.dk/community/dennis-paul (Munich, Germany)
@@ -42,6 +58,12 @@ Some of the functions that we explored are `map`, mouse events as well as `rando
 - python for running processes, data crunching
 - data visualisation (d3), react
 - Almost every attempt to solve any problems was by programming it
+
+## P5js
+p5js.org
+
+## Processing
+processing.org
 
 -----
 
@@ -205,7 +227,7 @@ projection mapping
 - spike solution: timebox and do quick prototyping with programming
 
 -----
-# Fun To Do
+# Ideas
 
 - Make somethings, has synthesiser access (graphic stuff), ask Jose & Dennis about this
 - Try to teach people, share information, guide others
@@ -220,7 +242,7 @@ projection mapping
 - how-tf does vscode works, can I write some plugins for myself?
 - hack macos and write custom shortcuts / commands and ifttt stuff
 
-## Learnings
+# Learnings
 - keep brainstorming very visual
 - solve with the bare-minimum things first. break the problems into smaller and managable pieces and make it work for minimal resources. which means, solve and visualise, act it out in a way that it starts to reveal unplanned, unthought-of, unforeseen points.
 - think about affordances, interactions, intro to IxD stuff

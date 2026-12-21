@@ -1,3 +1,26 @@
+---
+title: Data Design
+week: 7
+tutor: Michael Brenner
+tools:
+  - 5 Whys
+  - Desktop Research
+  - Documenting Observations
+  - Synthesis
+    - Tracking the Trail
+    - Framing the Opporunity
+  - Data Visualisation / Humanisation
+  - Data Scraping
+exercises:
+  - Activity 01 - Data Personalities
+  - Activity 02 - Bergamo Circular Economy
+projects:
+  - prj-07-08-09-10-data-nature-people
+ideas:
+  - Setup an AI agent that acts like a researcher for me
+  - Understand & write about working with a researcher 
+  - Data scraping as a micro excursion
+---
 # Data as design material
 
 Michael Brenner - This is part of the life centered design
@@ -16,7 +39,7 @@ i-Foria is a compnay in Pescara. They worked with elderly homes, hospitals etc. 
 
 # Tools
 
-## 5 Whys as a technique
+## 5 Whys
 - data not necessariliy does correlation to causation. i.e. data might point out something, but it might not really be the core of the issue/problem
 
 ## Desktop Research
