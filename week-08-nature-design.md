@@ -1,5 +1,27 @@
+---
+title: Nature Design
+week: 8
+tutor: Lorenzo Costanzo
+tools:
+  - System Thinking
+  - Breathing
+  - Forest Bathing
+  - Biomimicry
+  - Life Principles
+exercises:
+  - What happens when the connection changes
+  - Being among nature
+  - Forest Bathing
+  - Letter to Nature
+  - Zoom in & zoom out
+  - Think like an ecosystem
+projects:
+  - prj-07-08-09-10-data-nature-people
+ideas:
+  - 
+---
 # Nature Inspired Design
-
+## Tutor
 Lorenzo Costanzo - an expert in nature inspired design and is an expert in the field. From Italy (from close to the dolomites)
 - phd in chemistry, photocatalysis
 
@@ -79,16 +101,16 @@ There are some very basic life's at a macro level, a set of principles based on 
 
 # Exercises
 
-## Activity 00 - What happens when the connection changes
+## What happens when the connection changes
 Through the entire week, we looked at nature as a system. What are the elements of a system in nature and what are the relationships that it builds with each other. What does it give and what does it take in order to maintain that relationship? There are things that flow through a forest, like water, energy, materials or value exchange
 
-## Activity 01 - Being among nature
+## Being among nature
 We sat and observed and thought about nature/plants and it's roles in nature. particularly a leaf, a cauliflower leaf.
 
 We visualised the connections b/w elements of nature. the network of which parts of nature are connected with each other that built the system. system thinking is about making these relationships visible and how does one thing affect the system. Systems thinking, the patterns that emerge through systems thinking. how things evolve over time and how they interact with each other. 
 We tried
 
-## Activity 02 - Forest Bathing
+## Forest Bathing
 1. what do we see? what do we not see?
   - chameleon
   - cactii
@@ -98,13 +120,13 @@ We tried
 3. what kind of organisms are there?
 4. What would be like to understand? (how do they manage lack-of water?)
 
-## Activity 03 - Letter to Nature
+## Letter to Nature
 > There seems to be a collective intelligence unseen. Driven by time, as a designer and nature - its product. You've tried many things, some didn't work, some evolved, some perished, the remaining shall stand the test of time. What drives you? asks the man, but they are too busy in their worries, not appreciating the passage of time & what it has done to you. The man should walk with time - neither faster, not slower - but with it and he shall learn the ways of nature and thats when he shall see and understand that 'collective intelligence' - _MAN_
 
-## Activity 04 - Zoom in & zoom out
+## Zoom in & zoom out
 We picked a spot in the forest to focus on and we sat and observed what was happening in nature at that spot. We took note of what are the thigns we observed from afar, the patterns, what can we notice from far away versus what are the things that we notice when zooming in only and not visible when zoomed out. This helped get perspective about patterns from outside and devil in the details.
 
-## Activity 05 - Think like an ecosystem
+## Think like an ecosystem
 As part of the systemic thinking exercises, we were prompted to think about the 'desert' as an ecosystem. We thought about what are the elements of a desert and how it changes over time.
 - What makes up this system?
 - What flows through it?
@@ -119,12 +141,10 @@ As part of the systemic thinking exercises, we were prompted to think about the 
 - how do you take something that happens in nature (or what nature _does_) - look for the verb that happens in nature. Eg: how does the camel stay _hydrated_ in the desert or how does the pebble plant _filter_ sunlight in order to save evaporation of water 
 
 - Andy also has a larger overview of the picture and does what is required
-- Govind asks good questions and weighs on small things that one might not think too important
-- Nel has spurts of conversations, not long ones - short ones
 
 Largely, the way we went broad and narrowed down (double diamond) was almost camoflagued in the way we worked on the process/sessions.
 
-# References / Links / Read More
+# References
 - Donella meadows - what is a system. Thinking in system
 - Nature’s Unifying patterns - https://toolbox.biomimicry.org/core-concepts/natures-unifying-patterns/
 - To read https://toolbox.biomimicry.org/wp-content/uploads/2019/06/NUPs-Examples-PDF-updated.pd

@@ -1,11 +1,31 @@
+---
+title: Introduction to Interaction Design
+week: 4
+tutor: Erik Dahl
+tools:
+  - Know-Do-Feel
+  - Interaction design process framework (Bill Verplank)
+  - Deriving Insights
+  - Framing HMWs
+  - Design principles
+  - Leban's framework
+  - Bodystorming
+  - Sketching, Storyboarding and Prototyping
+exercises:
+  - Computational device
+projects:
+  - prj-04-intro-interaction-design
+ideas:
+  - 
+---
 # Intro to interaction design
 
+## Tutor
 - Erik Dahl (https://www.dahl.studio/)
 - Anthropologist, independent, been teaching at CIID since 2018
 
------
 
-# Notes
+## About
 
 who am I?
 
@@ -71,6 +91,7 @@ In this loop, there are frictions that can hamper the interaction, usually
 **Leban movement analysis**
 ....
 
+-----
 # Tools
 
 ## Know-Do-Feel
@@ -93,7 +114,7 @@ The combination of doing and feeling, would then trigger the user to understand 
 2. path - some problems require a predetermined set of steps that the user can follow. Good for consistent repetitive workflow
 
 
-## Interaction design process framework
+## Interaction design process framework (Bill Verplank)
 
 ![bill-verplank-interaction-design-process-framework](notes-assets/w3-d2-image.png)
 
@@ -108,6 +129,12 @@ This framework is useful after defining a specific problem statement in mind (af
 
 - https://www.youtube.com/watch?v=2lXh2n0aPyw - how can we get more people to choose the stairs by making it fun to do?
 - https://vimeo.com/40980676 - how can a boring footpath area be more fun and attract crowd to spend more time there.
+
+
+## Deriving Insights
+
+
+## Framing HMWs
 
 
 ## Design principles
@@ -138,7 +165,6 @@ Particularly, I feel, this framework might be useful is in situations where ther
 
 
 ## Sketching, Storyboarding and Prototyping
-
 **Prototyping**
 - Spend least amount of time and resources to make a prototype
 - Always have a compass (a question that we are trying to answer) when prototyping - so that it actually adds value in solving the problem rather than focusing on something else like - _how it looks_
@@ -157,7 +183,7 @@ Particularly, I feel, this framework might be useful is in situations where ther
 
 # Exercises
 
-## Activity 01 - Computational device
+## Computational device
 
 **Brief**
 Design and prototype and interactive “computational” artefact related to your experience adjusting to life at CIID as a temporarily remote student while the rest of the cohort is in Bergamo.
