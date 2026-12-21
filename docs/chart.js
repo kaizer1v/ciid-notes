@@ -1,8 +1,11 @@
 import * as d3 from 'https://cdn.jsdelivr.net/npm/d3@7.9.0/+esm'
 import { createPanel } from './panel.js'
 
-const SIZE = 1260          // the drawing is a square, centred on 0,0
-const RING = { root: 0, title: 145, leaf: 410 }
+const SIZE = 1380          // the drawing is a square, centred on 0,0
+const RING = { root: 0, title: 160, leaf: 420 }
+const ZONE = 655           // radius of the week zones
+const MIN_SLOTS = 3.3      // width of a zone without leaves, enough for its title
+const EDGE = 8             // space between a node and the edge of its zone
 const TYPES = ['tutor', 'tools', 'exercises', 'projects']
 const NAMES = { root: 'Programme', title: 'Module', tutor: 'Tutor', tools: 'Tool', exercises: 'Exercise', projects: 'Project' }
 // Each type has its own shape too, so colour is never the only clue
@@ -15,38 +18,69 @@ const AREA = { root: 4200, title: 260 }
 
 const shape = type => d3.symbol(SHAPES[type], AREA[type] ?? 130)()
 const ringOf = d => RING[d.type] ?? RING.leaf
-const shorten = s => s.length > 30 ? `${s.slice(0, 29).trimEnd()}…` : s
-const weekText = d => d.weeks.length ? `Week ${d.weeks.join(', ')}` : ''
+const shorten = s => s.length > 27 ? `${s.slice(0, 26).trimEnd()}…` : s
+// ['5', '6'] -> "Weeks 5–6"
+const weekText = ({ weeks }) => weeks.length > 1 ? `Weeks ${weeks[0]}–${weeks.at(-1)}` : weeks.length ? `Week ${weeks[0]}` : ''
 
-// Gives every node a "home" on its ring, so modules stay in week order (clockwise
-// from the top) and leaves sit next to their module.
-// Example: a module with 8 leaves gets a slice about 8 times wider than one with 1
-function setHomes(nodes, neighbours) {
+// Divides the circle into one zone per module, clockwise from the top in week order.
+// Every node gets a `zone` and an `angle` to aim for inside it. Angles are in radians,
+// 0 is 12 o'clock. The more leaves a module has, the wider its zone.
+function makeZones(nodes, neighbours) {
   const titles = nodes.filter(d => d.type === 'title')
-  const leavesOf = new Map(titles.map(t => [t, []]))
+  const zones = titles.map(title => ({ id: title.id, title, weeks: title.weeks, leaves: [] }))
   for(const leaf of nodes.filter(d => TYPES.includes(d.type))) {
-    // A shared leaf goes beside the middle one of its modules
-    const parents = titles.filter(t => neighbours.get(leaf.id).has(t.id))
-    leavesOf.get(parents[Math.floor(parents.length / 2)]).push(leaf)
+    // A leaf shared by several modules goes into the zone of the middle one
+    const parents = zones.filter(z => neighbours.get(leaf.id).has(z.id))
+    parents[Math.floor(parents.length / 2)].leaves.push(leaf)
   }
 
-  const slots = t => Math.max(leavesOf.get(t).length, 1) + 1.2
-  const step = 2 * Math.PI / d3.sum(titles, slots)
-  const place = (d, angle) => {
-    d.homeX = Math.sin(angle) * ringOf(d)
-    d.homeY = -Math.cos(angle) * ringOf(d)
-    // Start near the centre, so the network grows outwards
-    d.x = d.homeX * 0.15
-    d.y = d.homeY * 0.15
-  }
-
+  const slots = z => Math.max(z.leaves.length + 1.2, MIN_SLOTS)
+  const step = 2 * Math.PI / d3.sum(zones, slots)
   let start = 0
-  for(const title of titles) {
-    const width = slots(title) * step
-    place(title, start + width / 2)
-    leavesOf.get(title).forEach((leaf, i) => place(leaf, start + (i + 1.1) * step))
-    start += width
+  for(const zone of zones) {
+    zone.start = start
+    zone.end = start += slots(zone) * step
+    const middle = (zone.start + zone.end) / 2
+    const place = (d, angle) => {
+      // Start near the centre, so the network grows outwards
+      const r = ringOf(d) * 0.15
+      Object.assign(d, { zone, angle, x: Math.sin(angle) * r, y: -Math.cos(angle) * r })
+    }
+    place(zone.title, middle)
+    zone.leaves.forEach((leaf, i) => place(leaf, middle + (i - (zone.leaves.length - 1) / 2) * step))
   }
+  return zones
+}
+
+// Shortest way from angle b to angle a, so 350 and 10 degrees are 20 apart, not 340
+const angleBetween = (a, b) => Math.atan2(Math.sin(a - b), Math.cos(a - b))
+
+// Custom d3 force that groups the nodes by week. It pushes nodes along the circle:
+// 1. gently towards their own angle, fading out as the chart settles (alpha)
+// 2. firmly back inside when they are about to cross the edge of their zone
+function forceZone(strength) {
+  let nodes = []
+  function force(alpha) {
+    for(const d of nodes) {
+      if(!d.zone) continue   // the root belongs to every zone
+      const x = d.x + d.vx
+      const y = d.y + d.vy
+      const r = Math.hypot(x, y) || 1
+      const angle = Math.atan2(x, -y)
+      let turn = angleBetween(d.angle, angle) * strength * alpha
+
+      const middle = (d.zone.start + d.zone.end) / 2
+      const room = Math.max((d.zone.end - d.zone.start) / 2 - EDGE / r, 0)
+      const offset = angleBetween(angle, middle)
+      if(Math.abs(offset) > room) turn -= offset - Math.sign(offset) * room
+
+      // An angle becomes a distance along the circle by multiplying with the radius
+      d.vx += Math.cos(angle) * turn * r
+      d.vy += Math.sin(angle) * turn * r
+    }
+  }
+  force.initialize = all => nodes = all
+  return force
 }
 
 function drawChart({ nodes, links }) {
@@ -56,8 +90,8 @@ function drawChart({ nodes, links }) {
     neighbours.get(target).add(source)
   }
   const byId = new Map(nodes.map(d => [d.id, d]))
-  setHomes(nodes, neighbours)
-  Object.assign(byId.get('root'), { x: 0, y: 0, fx: 0, fy: 0, homeX: 0, homeY: 0 })
+  const zones = makeZones(nodes, neighbours)
+  Object.assign(byId.get('root'), { x: 0, y: 0, fx: 0, fy: 0 })
 
   const svg = d3.select('#chart').append('svg')
     .attr('viewBox', [-SIZE / 2, -SIZE / 2, SIZE, SIZE])
@@ -65,10 +99,26 @@ function drawChart({ nodes, links }) {
     .attr('aria-label', 'Network of CIID modules with their tutors, tools, exercises and projects')
   const scene = svg.append('g')
 
+  // --- Zones, every second one is grey ---
+  const isGrey = zone => zones.indexOf(zone) % 2 === 1
+  const zoneGroup = scene.append('g').attr('class', 'zones').selectAll('g').data(zones, d => d.id).join('g')
+  zoneGroup.append('path')
+    .attr('class', d => isGrey(d) ? 'zone grey' : 'zone')
+    .attr('d', d3.arc().innerRadius(0).outerRadius(ZONE).startAngle(d => d.start).endAngle(d => d.end))
+  zoneGroup.append('text')
+    .attr('transform', d => {
+      const degrees = (d.start + d.end) / 2 * 180 / Math.PI
+      const below = degrees > 90 && degrees < 270   // turned around to stay readable
+      return `rotate(${degrees}) translate(0,${-ZONE - 14}) rotate(${below ? 180 : 0})`
+    })
+    .text(weekText)
+  // Marks where the year starts
+  scene.append('line').attr('class', 'start').attr('y1', -ZONE - 26).attr('y2', 0)
+
   const link = scene.append('g').selectAll('line').data(links).join('line').attr('class', 'link')
 
   const node = scene.append('g').selectAll('g').data(nodes, d => d.id).join('g')
-    .attr('class', d => `node ${d.type}`)
+    .attr('class', d => `node ${d.type}${d.zone && isGrey(d.zone) ? ' on-grey' : ''}`)
     .attr('tabindex', 0)
     .attr('role', 'button')
     .attr('aria-label', d => `${NAMES[d.type]}: ${d.label}`)
@@ -80,10 +130,9 @@ function drawChart({ nodes, links }) {
     .force('link', d3.forceLink(links).id(d => d.id).strength(0.04)
       .distance(l => ringOf(l.target) - ringOf(l.source)))
     .force('charge', d3.forceManyBody().strength(-30).distanceMax(150))
-    .force('collide', d3.forceCollide(d => d.type === 'root' ? 45 : 11))
+    .force('collide', d3.forceCollide(d => d.type === 'root' ? 45 : 9.5))
     .force('ring', d3.forceRadial(ringOf).strength(0.6))
-    .force('homeX', d3.forceX(d => d.homeX).strength(0.25))
-    .force('homeY', d3.forceY(d => d.homeY).strength(0.25))
+    .force('zone', forceZone(0.4))   // last, so it can correct the other forces
     .on('tick', render)
 
   function render() {
