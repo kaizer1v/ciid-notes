@@ -22,6 +22,27 @@ const shorten = s => s.length > 27 ? `${s.slice(0, 26).trimEnd()}…` : s
 // ['5', '6'] -> "Weeks 5–6"
 const weekText = ({ weeks }) => weeks.length > 1 ? `Weeks ${weeks[0]}–${weeks.at(-1)}` : weeks.length ? `Week ${weeks[0]}` : ''
 
+// The filter is kept in the address, so a filtered view can be shared or bookmarked:
+//   ?show=tools,projects  -> only tools and projects
+//   ?show=                -> none of the types
+//   no "show" at all      -> everything
+function readHidden() {
+  const show = new URLSearchParams(location.search).get('show')
+  if(show === null) return new Set()
+  const visible = show.toLowerCase().split(',').map(s => s.trim())
+  return new Set(TYPES.filter(type => !visible.includes(type)))
+}
+
+function writeHidden(hidden) {
+  const url = new URL(location.href)
+  if(hidden.size) url.searchParams.set('show', TYPES.filter(type => !hidden.has(type)).join(','))
+  else url.searchParams.delete('show')
+  // Commas are allowed in an address, keep them readable instead of "%2C"
+  url.search = url.search.replaceAll('%2C', ',')
+  // Replace instead of push, so the back button leaves the page and not every filter step
+  history.replaceState(history.state, '', url)
+}
+
 // Divides the circle into one zone per module, clockwise from the top in week order.
 // Every node gets a `zone` and an `angle` to aim for inside it. Angles are in radians,
 // 0 is 12 o'clock. The more leaves a module has, the wider its zone.
@@ -159,7 +180,7 @@ function drawChart({ nodes, links }) {
 
   // --- Highlight and tooltip ---
   const tooltip = d3.select('#tooltip')
-  const hidden = new Set()
+  const hidden = readHidden()
   let dragging = false
   let selected = null   // the node shown in the panel, stays highlighted
 
@@ -263,13 +284,19 @@ function drawChart({ nodes, links }) {
   const button = d3.select('#legend').selectAll('button').data(TYPES).join('button')
     .attr('type', 'button')
     .attr('class', d => d)
-    .attr('aria-pressed', 'true')
-    .on('click', function(event, type) {
+    .on('click', (event, type) => {
       if(!hidden.delete(type)) hidden.add(type)
-      d3.select(this).attr('aria-pressed', String(!hidden.has(type)))
-      node.style('display', d => hidden.has(d.type) ? 'none' : null)
-      link.style('display', d => hidden.has(d.target.type) ? 'none' : null)
+      writeHidden(hidden)
+      applyFilter()
     })
+
+  function applyFilter() {
+    button.attr('aria-pressed', type => String(!hidden.has(type)))
+    node.style('display', d => hidden.has(d.type) ? 'none' : null)
+    link.style('display', d => hidden.has(d.target.type) ? 'none' : null)
+  }
+  applyFilter()   // the address may already contain a filter
+
   button.append('svg').attr('width', 14).attr('height', 14).attr('viewBox', '-8 -8 16 16').attr('aria-hidden', 'true')
     .append('path').attr('class', 'mark').attr('d', shape)
   button.append('span').text(d => `${d[0].toUpperCase()}${d.slice(1)} (${nodes.filter(n => n.type === d).length})`)

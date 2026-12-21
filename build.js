@@ -1,4 +1,4 @@
-// Builds the static site into ../docs, the folder GitHub Pages can host.
+// Builds the static site into docs/, the folder GitHub Pages can host.
 // Run "npm run build" after committing notes on main, then commit and push docs/ on vis
 import { cp, mkdir, readdir, rm, writeFile } from 'node:fs/promises'
 import { execFile } from 'node:child_process'
@@ -15,7 +15,7 @@ const MAX_IMAGE_SIZE = 1400   // longest side in pixels
 
 const run = promisify(execFile)
 const PUBLIC = fileURLToPath(new URL('./public', import.meta.url))
-const OUT = fileURLToPath(new URL('../docs', import.meta.url))
+const OUT = fileURLToPath(new URL('./docs', import.meta.url))
 
 // docs/ is emptied on every build, so first make sure it is ours
 async function prepareFolder() {

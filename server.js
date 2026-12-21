@@ -7,7 +7,7 @@ import { BRANCH, openNotes } from './notes.js'
 import { loadWeeks, buildGraph } from './graph.js'
 import { loadAllContent } from './content.js'
 
-const PORT = process.env.PORT || 4173
+const PORT = Number(process.env.PORT) || 4173
 const FILES = {
   '/': ['index.html', 'text/html'],
   '/chart.js': ['chart.js', 'text/javascript'],
@@ -19,7 +19,7 @@ const IMAGES = {
   '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.gif': 'image/gif', '.webp': 'image/webp'
 }
 
-createServer(async (req, res) => {
+const server = createServer(async (req, res) => {
   const send = (status, type, body) => {
     res.writeHead(status, { 'Content-Type': type.startsWith('image/') ? type : `${type}; charset=utf-8`, 'Cache-Control': 'no-store' })
     res.end(body)
@@ -47,4 +47,14 @@ createServer(async (req, res) => {
     console.error(error)
     send(500, 'text/plain', 'Something went wrong, see the terminal')
   }
-}).listen(PORT, '127.0.0.1', () => console.log(`CIID network: http://localhost:${PORT} (notes from the "${BRANCH}" branch)`))
+})
+
+// If the port is taken, for example by a server in another terminal, try the next one
+let port = PORT
+server.on('error', error => {
+  if(error.code !== 'EADDRINUSE' || port >= PORT + 10) throw error
+  console.log(`Port ${port} is already in use, trying ${port + 1}`)
+  server.listen(++port, '127.0.0.1')
+})
+server.on('listening', () => console.log(`CIID network: http://localhost:${port} (notes from the "${BRANCH}" branch)`))
+server.listen(port, '127.0.0.1')

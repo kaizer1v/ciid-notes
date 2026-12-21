@@ -8,7 +8,7 @@ import { fileURLToPath } from 'node:url'
 export const BRANCH = process.env.NOTES_BRANCH || 'main'
 
 const run = promisify(execFile)
-const REPO = fileURLToPath(new URL('..', import.meta.url))
+const REPO = fileURLToPath(new URL('.', import.meta.url))
 
 async function git(...args) {
   // Buffers and no size limit, because images are read this way too
