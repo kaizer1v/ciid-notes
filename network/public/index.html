@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CIID network</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>CIID network</h1>
+    <div id="legend" role="group" aria-label="Show or hide types"></div>
+    <button id="reset" type="button">Reset view</button>
+  </header>
+  <main>
+    <div id="chart"></div>
+    <dialog id="panel" aria-labelledby="panel-title">
+      <header>
+        <p id="panel-type"></p>
+        <button id="panel-close" type="button" aria-label="Close">✕</button>
+        <h2 id="panel-title"></h2>
+      </header>
+      <div id="panel-body"></div>
+    </dialog>
+  </main>
+  <details>
+    <summary>View as table</summary>
+    <div class="scroll"><table id="table"></table></div>
+  </details>
+  <div id="tooltip" role="status" hidden></div>
+  <script type="module" src="chart.js"></script>
+</body>
+</html>

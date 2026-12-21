@@ -73,6 +73,9 @@ The correct goal of research is not understanding the now, but understanding "en
 
 # Tools
 
+## Intro
+
+
 ## Drafting research plan
 
 The first few steps before conducting research, it's good to answer these 3 questions. Usually, when you ask these questions, here are a few things to take care of
@@ -208,7 +211,7 @@ Going through step by step journey of stakeholders or a user. You can track and 
 
 There are ways to even do a comparative journey to have the as-is journey versus having an area of the journey where to improve the experience touch points on
 
-### Ecosystem maps
+### Ecosystem Map
 
 This map presents the different stakeholders involved in an experience and the flows connecting them to each other. It defines the degrees of seperation between the user and the other stakeholders, touch points with artefacts, artefacts or even services.
 
@@ -291,7 +294,7 @@ At each of these stages, it's a muscle that is being judged and refined in order
 
 # Exercises
 
-## Activity - Draft the research plan
+## Draft the research plan
 
 Moved to [Figma](https://www.figma.com/board/1mpClBowm3vhObNgoDeK66/People-Centred-Dersign?node-id=0-1&p=f&t=b2jNbfQSsSfakopw-0)
 
@@ -350,7 +353,7 @@ Moved to [Figma](https://www.figma.com/board/1mpClBowm3vhObNgoDeK66/People-Centr
   (for a)
 
 
-## Activity - Interview role play
+## Interview role play
 
 Interviewee (Vivek) - only give general answers not specific | Mati = Ask specific questions
 - it was hard to NOT give specific answers
@@ -362,18 +365,18 @@ Interviewer (Vivek) - ask 5 whys | Mati = had to give very generilised answers
 
 -----
 
-## Activity - Conducted Interviews
+## Conducted Interviews
 
 Some of the key learnings from the interviews
 
 * If I have any kind of strong opinions, it's a sign that I should conduct an experiment and validate the assumptions and hypotheses
 
 
-## Activity - Observe
+## Observe
 - Observe in a silent to use all senses
 
 
-## Activity - Synthesise
+## Synthesise
 
 For us, we defined the two types synthesis
 0. Insights - we definintely derived insights
@@ -407,23 +410,23 @@ In our context there could be 1 or 2 principles that we can state, for eg:
 1. Design for convenience for the mom, that is low effort
 
 
-## Activity - Meditating into the future
+## Meditating into the future
 
 Distopian, dark, people are not nice or just too selfish and - I just saw my family somewhere far away from the noise, the what would be reality - with loved ones. In some way it helped me think about it and made me realise what it means to me today and how can I change that future to make I want it to be. All these thoughts that rushed by are from the very sources that are fed into my brain, stuff that I read, stuff that I see, stuff that I do, stuff that I hear. What would it be like for me to do what I wish to see in the future and how do I make others see this too, so that we have a shared sense of the same future. I also saw and wished for specific characteristics and personalities that I would want to be with and I would want to be - glimpses of it. Felt a little torn apart between now and then too - the friction, the resistance that I face to change, the difference between the two. The tension was felt in-the-present and the question is what do I do?
 
 
-## Activity - Brainstorming on Ideas
+## Brainstorming on Ideas
 ...
 
 
-## Activity - Building the prototype
+## Building the prototype
 - assess where you are in the process
 - what do you want to learn, therefore what kind of prototype do you need?
 - discussion guide for your test
 - logistics for your test
 
 
-## Activity - Validate the Idea (second round of )
+## Validate the Idea (second round of )
 
 Goal:
 HMW: 

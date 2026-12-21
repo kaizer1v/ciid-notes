@@ -23,6 +23,7 @@ ideas:
 ---
 # Data as design material
 
+## Tutor
 Michael Brenner - This is part of the life centered design
 
 ![how to work with data](notes-assets/w07-rules.png)

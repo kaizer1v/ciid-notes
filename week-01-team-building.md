@@ -23,6 +23,7 @@ projects:
 ---
 # Team Building
 
+## Tutor
 **Momo Miyazaki**
 - Based out of USA
 - IDP alumni
@@ -31,7 +32,7 @@ projects:
 - Holocaust memorial (from IDEO) -> NASA (mission critical systems) -> civictech work + textile archive art installation
 
 
-**Thoughts before I begin**
+## Thoughts before I begin
 The disappointing thing about joining is - I am joining remotely. Thanks to the Italian consulate and the grumpy interviewer who rejected my visa. Regardless, I do start CIID remotely - from Bangalore, from my own room, my own desk, yet preparing to re-apply for my visa
 
 -----
@@ -213,7 +214,7 @@ When trying to give feedback, categorise the points within 3 buckets i.e. start,
 
 # Exercises
 
-## Activity 01 - Game On
+## Game On
 As part of the activity, we were asked to design a game
 1. should be played within 5 mins
 2. definitive winner/loser
@@ -221,7 +222,7 @@ As part of the activity, we were asked to design a game
 
 This was essentially a test of using some of the brainstorming and prototyping tools we had learnt earlier
 
-## Activity 01 - The perfect wallet
+## The perfect wallet
 
 1. current picture - what's he carrying in his bag/pocket/generally
 alan key
@@ -257,7 +258,7 @@ I rarely wear pants/shorts without pockets. PS - like the thing that goes around
 - slim. 
 
 
-## Activity 02 - Transcending human life
+## Transcending human life
 
 > Design and prototype an experience that transcends the time scale of a human life.
 

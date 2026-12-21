@@ -104,7 +104,7 @@ Before interviewing for a profile and defining a persona. This is solely for the
 -----
 
 # Exercises
-## Activity 01 - Observation
+## Observation
 
 **Brief**
 You pass through places everyday. What do you normally overlook because you already know them? Go observe and document. Pay attention to
@@ -125,7 +125,7 @@ Went out and looked around the stadium and paid attention to
 ![ethnography observation](notes-assets/w03-video-ethnography-exercise.jpg)
 
 
-## Activity 02 - Artisanal profile
+## Artisanal profile
 This exercise aimed to develop an artisanal profile of a person in their professional environment. I chose to interview a potter at her studio. The activity emphasised focus on artisnal work that needed to be participatory + sensory and focused on the person + env around them 
 
 In order to successfully finish the profile, I had to

@@ -40,7 +40,7 @@ always start from a sketch (2D) and then go to 3D
 
 # Exercises
 
-## Activity 01 - Bird Feeder
+## Bird feeder
 - try and inculcate stuff that I learnt in the last week
 - try as many tools as possible
 - aim: to make use of the tools

@@ -16,6 +16,7 @@ ideas:
 ---
 # Intro to Programming / Creative coding
 
+## Tutor
 * Dennis Paul - https://www.ciid.dk/community/dennis-paul (Munich, Germany)
 * Jose
 - Dennis is a German, from Munich. Loves nerd t-shirts. Loves cycling and hates 'mobile' stands on his bike(cycle).
@@ -69,7 +70,7 @@ processing.org
 
 # Exercises
 
-## Activity 01 - Human Computer
+## Human Computer
 
 Write instructions for another human so that they are able to follow it and draw a piece of computed art and share the output. With multiple people, let this be done in a circular manner
 
@@ -84,7 +85,7 @@ Write instructions for another human so that they are able to follow it and draw
 - and now for the inner diamond, connect the adjacent vertices with an bulging arch, such that the arch passes through the outer vertex for each
 
 
-## Activity 02 - Interaction + computation
+## Interaction + computation
 
 ### Team
 Nelson & Siddhant

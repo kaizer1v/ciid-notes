@@ -131,6 +131,12 @@ This framework is useful after defining a specific problem statement in mind (af
 - https://vimeo.com/40980676 - how can a boring footpath area be more fun and attract crowd to spend more time there.
 
 
+## Deriving Insights
+
+
+## Framing HMWs
+
+
 ## Design principles
 
 [Don norman's principles](https://uxdesign.cc/ux-psychology-principles-seven-fundamental-design-principles-39c420a05f84)
@@ -177,7 +183,7 @@ Particularly, I feel, this framework might be useful is in situations where ther
 
 # Exercises
 
-## Activity 01 - Computational device
+## Computational device
 
 **Brief**
 Design and prototype and interactive “computational” artefact related to your experience adjusting to life at CIID as a temporarily remote student while the rest of the cohort is in Bergamo.
