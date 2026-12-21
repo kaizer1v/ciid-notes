@@ -1,14 +1,13 @@
-// Tiny server without dependencies. The notes are re-read on every request,
-// so after editing front matter you only need to refresh the browser
+// Tiny server without dependencies. The notes are re-read from the main branch on
+// every request, so after committing a change there you only need to refresh the browser
 import { createServer } from 'node:http'
 import { readFile } from 'node:fs/promises'
-import { extname, resolve, sep } from 'node:path'
-import { fileURLToPath } from 'node:url'
-import { loadNotes, buildGraph } from './graph.js'
+import { extname } from 'node:path'
+import { BRANCH, openNotes } from './notes.js'
+import { loadWeeks, buildGraph } from './graph.js'
 import { loadAllContent } from './content.js'
 
 const PORT = process.env.PORT || 4173
-const NOTES = fileURLToPath(new URL('..', import.meta.url))
 const FILES = {
   '/': ['index.html', 'text/html'],
   '/chart.js': ['chart.js', 'text/javascript'],
@@ -28,17 +27,17 @@ createServer(async (req, res) => {
   try {
     const path = new URL(req.url, 'http://localhost').pathname
     if(path === '/graph.json') {
-      return send(200, 'application/json', JSON.stringify(buildGraph(await loadNotes(NOTES))))
+      return send(200, 'application/json', JSON.stringify(buildGraph(await loadWeeks(await openNotes()))))
     }
     if(path === '/content.json') {
-      return send(200, 'application/json', JSON.stringify(await loadAllContent(NOTES)))
+      return send(200, 'application/json', JSON.stringify(await loadAllContent(await openNotes())))
     }
     if(path.startsWith('/notes/')) {
-      const file = resolve(NOTES, decodeURIComponent(path.slice('/notes/'.length)))
+      const file = decodeURIComponent(path.slice('/notes/'.length))
       const image = IMAGES[extname(file).toLowerCase()]
-      // "../" in the address must not reach files outside the notes
-      if(!image || !file.startsWith(resolve(NOTES) + sep)) return send(404, 'text/plain', 'Not found')
-      return send(200, image, await readFile(file))
+      const notes = await openNotes()
+      if(!image || !notes.files.includes(file)) return send(404, 'text/plain', 'Not found')
+      return send(200, image, await notes.read(file))
     }
     if(!FILES[path]) return send(404, 'text/plain', 'Not found')
     const [name, type] = FILES[path]
@@ -48,4 +47,4 @@ createServer(async (req, res) => {
     console.error(error)
     send(500, 'text/plain', 'Something went wrong, see the terminal')
   }
-}).listen(PORT, '127.0.0.1', () => console.log(`CIID network: http://localhost:${PORT}`))
+}).listen(PORT, '127.0.0.1', () => console.log(`CIID network: http://localhost:${PORT} (notes from the "${BRANCH}" branch)`))

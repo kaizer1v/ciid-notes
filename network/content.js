@@ -1,7 +1,5 @@
 // Finds the markdown that belongs to a node of the chart
-import { readdir, readFile } from 'node:fs/promises'
-import { join } from 'node:path'
-import { loadNotes, buildGraph } from './graph.js'
+import { loadWeeks, buildGraph } from './graph.js'
 
 const PARENT = { tools: 'Tools', exercises: 'Exercises' }
 
@@ -36,37 +34,35 @@ export function getSection(text, name, parent) {
 }
 
 // All write-ups inside projects/<name>/
-async function loadProject(folder, name) {
+async function loadProject(notes, name) {
   const base = `projects/${name}/`
-  const files = await readdir(join(folder, base)).catch(() => [])
-  return Promise.all(files.filter(f => f.endsWith('.md')).sort().map(async file => ({
-    base, markdown: await readFile(join(folder, base, file), 'utf8')
-  })))
+  const files = notes.files.filter(f => f.startsWith(base) && f.endsWith('.md')).sort()
+  return Promise.all(files.map(async file => ({ base, markdown: await notes.text(file) })))
 }
 
 // Returns { modules, sections }, or null if the node does not exist.
 // `base` is the folder that image paths in the markdown are relative to
-async function loadContent(folder, notes, id) {
+async function loadContent(notes, weeks, id) {
   const split = id.indexOf(':')
   const type = split < 0 ? id : id.slice(0, split)
   const key = id.slice(split + 1)
   const module = note => ({ id: `title:${note.file}`, label: note.data.title?.[0] ?? note.file, weeks: note.data.week ?? [] })
 
-  if(type === 'root') return { modules: notes.map(module), sections: [] }
+  if(type === 'root') return { modules: weeks.map(module), sections: [] }
 
   if(type === 'title') {
-    const note = notes.find(n => n.file === key)
+    const note = weeks.find(n => n.file === key)
     if(!note) return null
     return { modules: [], sections: [{ base: '', markdown: note.text.replace(/^---\r?\n[\s\S]*?\r?\n---\r?\n?/, '') }] }
   }
 
   if(!['tutor', 'projects', 'tools', 'exercises'].includes(type)) return null
   const labelIn = note => note.data[type]?.find(l => l.toLowerCase() === key)
-  const found = notes.filter(labelIn)
+  const found = weeks.filter(labelIn)
   if(!found.length) return null
 
   if(type === 'projects') {
-    return { modules: found.map(module), sections: await loadProject(folder, labelIn(found[0])) }
+    return { modules: found.map(module), sections: await loadProject(notes, labelIn(found[0])) }
   }
   return {
     modules: [],
@@ -79,10 +75,10 @@ async function loadContent(folder, notes, id) {
 }
 
 // The content of every node in one object: { 'tools:camera': { modules, sections }, ... }
-export async function loadAllContent(folder) {
-  const notes = await loadNotes(folder)
-  const { nodes } = buildGraph(notes)
-  const entries = nodes.map(async ({ id }) => [id, await loadContent(folder, notes, id)])
+export async function loadAllContent(notes) {
+  const weeks = await loadWeeks(notes)
+  const { nodes } = buildGraph(weeks)
+  const entries = nodes.map(async ({ id }) => [id, await loadContent(notes, weeks, id)])
   return Object.fromEntries(await Promise.all(entries))
 }
 

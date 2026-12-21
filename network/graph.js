@@ -1,7 +1,4 @@
 // Turns the front matter of the week notes into { nodes, links } for the chart
-import { readdir, readFile } from 'node:fs/promises'
-import { join } from 'node:path'
-
 export const TYPES = ['tutor', 'tools', 'exercises', 'projects']
 
 const unquote = s => s.trim().replace(/^(["'])(.*)\1$/, '$2')
@@ -63,11 +60,11 @@ export function buildGraph(notes) {
 }
 
 // Markdown files without front matter (README.md, people.md...) are skipped
-export async function loadNotes(folder) {
-  const files = (await readdir(folder)).filter(f => f.endsWith('.md')).sort()
-  const notes = await Promise.all(files.map(async file => {
-    const text = await readFile(join(folder, file), 'utf8')
+export async function loadWeeks(notes) {
+  const files = notes.files.filter(f => f.endsWith('.md') && !f.includes('/')).sort()
+  const weeks = await Promise.all(files.map(async file => {
+    const text = await notes.text(file)
     return { file, text, data: parseFrontMatter(text) }
   }))
-  return notes.filter(n => n.data)
+  return weeks.filter(n => n.data)
 }
