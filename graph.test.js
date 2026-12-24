@@ -2,6 +2,7 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import { parseFrontMatter, buildGraph } from './graph.js'
 import { getSection, removePrivate } from './content.js'
+import { fixImagePaths } from './images.js'
 
 test('reads single values, inline lists, nested lists and empty values', () => {
   const data = parseFrontMatter(
@@ -37,4 +38,14 @@ test('gets a section up to the next heading of the same or a higher level', () =
 test('removes feedback chapters and emails for the public site', () => {
   const text = '# Tools\nmail a.b@c.com now\n# Feedback / Thoughts\nsecret\n## For X\nsecret\n# References\nend'
   assert.equal(removePrivate(text), '# Tools\nmail [email removed] now\n# References\nend')
+})
+
+test('finds the real file behind a near miss image path and rewrites the link', () => {
+  const files = ['projects/p/01.png', 'notes-assets/w03-d2-image.png', 'a/same.png', 'b/same.png']
+  const fix = (markdown, base) => fixImagePaths(markdown, base, files)
+  assert.equal(fix('![a](./01.png)', 'projects/p/').markdown, '![a](./01.png)')
+  assert.equal(fix('![a](1.PNG "title")', 'projects/p/').markdown, '![a](01.png "title")')
+  assert.equal(fix('![b](notes-assets/w3-d2-image.png)', '').markdown, '![b](notes-assets/w03-d2-image.png)')
+  assert.deepEqual(fix('![c](same.png) ![d](http://x.com/e.png)', '').missing, ['same.png'])
+  assert.deepEqual(fix('![c](same.png)', 'b/').found, ['b/same.png'])
 })

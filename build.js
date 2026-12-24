@@ -3,11 +3,12 @@
 import { cp, mkdir, readdir, rm, writeFile } from 'node:fs/promises'
 import { execFile } from 'node:child_process'
 import { promisify } from 'node:util'
-import { dirname, resolve, posix } from 'node:path'
+import { dirname, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { BRANCH, openNotes } from './notes.js'
 import { loadWeeks, buildGraph } from './graph.js'
 import { loadAllContent, removePrivate } from './content.js'
+import { fixImagePaths } from './images.js'
 
 // Set to true to also publish the "# Feedback" chapters and email addresses
 const INCLUDE_PRIVATE = false
@@ -27,20 +28,8 @@ async function prepareFolder() {
   await cp(PUBLIC, OUT, { recursive: true, filter: file => !file.endsWith('.DS_Store') })
 }
 
-// Paths of the images used in the markdown, relative to the root of the repo.
-// Example: "![](01.png)" with base "projects/prj-02/" -> "projects/prj-02/01.png"
-// normalize drops a leading "./", so "./01.png" gives the same path as "01.png"
-function findImages(sections) {
-  const paths = sections.flatMap(({ base, markdown }) =>
-    [...markdown.matchAll(/!\[[^\]]*\]\(([^)\s]+)/g)]
-      .filter(match => !/^https?:/.test(match[1]))
-      .map(match => posix.normalize(base + decodeURIComponent(match[1]))))
-  return [...new Set(paths)]
-}
-
 async function copyImage(path) {
   const to = resolve(OUT, 'notes', path)
-  if(!notes.files.includes(path)) return console.warn(`Image not found, skipped: ${path}`)
   await mkdir(dirname(to), { recursive: true })
   await writeFile(to, await notes.read(path))
   // sips comes with macOS. Elsewhere the original size is kept
@@ -61,10 +50,25 @@ if(!INCLUDE_PRIVATE) {
   for(const section of sections) section.markdown = removePrivate(section.markdown)
 }
 
+// Point every image at a file that exists, so the site and the copied files agree.
+// The notes on main are not changed: fix the paths listed below there too
+const images = new Set()
+const fixed = new Map()
+const missing = new Set()
+for(const section of sections) {
+  const result = fixImagePaths(section.markdown, section.base, notes.files)
+  section.markdown = result.markdown
+  result.found.forEach(path => images.add(path))
+  result.fixed.forEach(([from, to]) => fixed.set(from, to))
+  result.missing.forEach(path => missing.add(path))
+}
+for(const [from, to] of fixed) console.warn(`Image path fixed: ${from} -> ${to}`)
+for(const path of missing) console.warn(`Image not found, skipped: ${path}`)
+
 await prepareFolder()
 await writeFile(resolve(OUT, 'graph.json'), JSON.stringify(graph))
 await writeFile(resolve(OUT, 'content.json'), JSON.stringify(content))
 await writeFile(resolve(OUT, '.nojekyll'), '')   // tells GitHub to serve the files as they are
-for(const path of findImages(sections)) await copyImage(path)
+for(const path of images) await copyImage(path)
 
 console.log(`Built ${graph.nodes.length} nodes from "${BRANCH}" (${notes.commit.slice(0, 7)}) into ${OUT}`)
