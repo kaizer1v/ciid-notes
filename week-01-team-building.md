@@ -23,17 +23,14 @@ projects:
 ---
 # Team Building
 
-## Tutor
+## People
+
 **Momo Miyazaki**
 - Based out of USA
 - IDP alumni
 - momomiyazaki.design@gmail.com
 - jewelry -> product design -> CIID ->
 - Holocaust memorial (from IDEO) -> NASA (mission critical systems) -> civictech work + textile archive art installation
-
-
-## Thoughts before I begin
-The disappointing thing about joining is - I am joining remotely. Thanks to the Italian consulate and the grumpy interviewer who rejected my visa. Regardless, I do start CIID remotely - from Bangalore, from my own room, my own desk, yet preparing to re-apply for my visa
 
 -----
 
@@ -89,9 +86,7 @@ we scaled ourselves based on a set of 20 questions.
 we learnt when people prefer to work vs who likes to work in silos vs teams
 
 ## Forming - Storming - Norming - Performing
-A frameowrk by Bruce tuckman (1960s framework)
-
-a good exercise to profile each other
+A frameowrk by Bruce tuckman (1960s framework). A good exercise to profile each other
 
 1. **Forming** - meet/greet & getting into sync with eachother
 - what does success look like?
@@ -124,7 +119,40 @@ This is a great tool that describes what others should know about you when they 
 5. When I'm stressed you can help me by...
 6. Other things you should know about me
 
-## Brainstorming Tools
+Here's the manual of me (Vivek)
+
+**What gives me energy in my work is…**
+1. Collaboration
+2. New perspectives
+3. When there’s mix of hands + digital
+
+**What drains me when I work is…**
+1. Ambiguity / non-goals or targets
+2. Non communication
+3. Conflicts / Disagreements
+
+**My superpowers are…**
+1. I do try to make it easy to grasp / funny / relatable / visualise
+2. I am slightly technically adept - can break down harder problems into fun things
+3. Really good at documenting stuff
+
+**I’m trying to learn…**
+1. Sticking to the goal and relate my work to the larger goal (not get lost in the way)
+2. How not to strongly be opinionated/attached to my ideas
+3. How to trust the process
+
+**When I'm stressed you can help me by...**
+1. Making it easy & clear to follow directions, I'll just follow
+2. Don't assume I know things, just explain it explicitly
+3. 
+
+**Other things you should know about me**
+1. I usually, repeatedly go back to the beginning in order to learn the context better. I need to revise to learn better
+2. I am hard on efficiency and time (not a great thing 🥸)
+3. 
+
+
+## Brainstorming
 ❌ HMW design a new coffee cup for CIID? (not a good HWM)
 ✅ HMW design a new coffee experience at CIID? (a good HMW that allows ideas to be generated and not too specific)
 
@@ -165,6 +193,7 @@ when you want to generate ideas, there are some stuff that are helpful
 
 ### 4 player model
 this is a david kantor - framework that brings perspectives in brainstorming (everybody plays a bit of these roles)
+
 - Mover: Proposes an idea, initiates action, or sets a direction
 - Follower: Supports, completes, or builds on a proposal 
 - Opposers: Challenges assumptions, raises concerns, or pushes back on a move
@@ -182,21 +211,18 @@ When there are too many ideas, take a vote using these lenses
 
 You can make your own decision matrices, based on the idea in context and judgement that we want. Here are some that we used
 1. Low impact vs high imact and low effort vs high effort
-2. 
+...
 
 ## Timeboxing 
-8 switches with 2 states - 20 mins
-
-One tactic to get through to the goal is
-1. timeboxing
-2. pomodoro (focused sprints)
+One tactic to get through to the goal is by timeboxing or pomodoro (focused sprints). These help get into the zone very quickly with least resistence. The mind automatically starts to focus on the most important things to be done.
 
 use this when
 1. when we are stuck and want to unstuck
 2. want to create momentum
-3. when it's hard to focus on things and things are going to wild
+3. when it's hard to focus on things and things are going to wild (in multiple directions)
 4. when time is of the essence / deadline
 
+We used this to prototype "8 switches with binary states" in 20 mins
 
 ## Prototpying
 Almost everything is re-designing than just designing from scratch. so does mish-mashing existing stuff together count as a prototype?
@@ -214,17 +240,13 @@ When trying to give feedback, categorise the points within 3 buckets i.e. start,
 
 # Exercises
 
-## Game On
-As part of the activity, we were asked to design a game
-1. should be played within 5 mins
-2. definitive winner/loser
-3. ...
-
-This was essentially a test of using some of the brainstorming and prototyping tools we had learnt earlier
-
 ## The perfect wallet
 
-1. current picture - what's he carrying in his bag/pocket/generally
+> Design the perfect wallet for a participant
+Some of the notes from our quick chat with the participant are below.
+
+**Q: Show or tell us the things that you are carrying in your pocket and bag right now**
+Things that he carrying in his bag/pocket/generally
 alan key
 iphone
 keys
@@ -237,10 +259,11 @@ climber (carries a hook) - like a holster
 things that distinctly go into bag packs vs in your pocket
 
 I rarely wear pants/shorts without pockets. PS - like the thing that goes around the shoulder rather than around the waist
+cool factor
 
-- cool factor
+**What is your take on security? How secure do you feel about your wallet? What do you do about it?** 
 
-**security** - stuff that are safe.. more precious stuff goes in the bag
+stuff that are safe.. more precious stuff goes in the bag
 
 2. commute behaviours / activity behaviours
 - got a new bike 
@@ -255,52 +278,13 @@ I rarely wear pants/shorts without pockets. PS - like the thing that goes around
 
 4. idea of a wallet? wish list? 
 - should never be able to forget it
-- slim. 
+- slim
 
+-----
 
-## Transcending human life
+# Feedback
 
-> Design and prototype an experience that transcends the time scale of a human life.
-
-Audience should be able to experience this fully
-
-- team contract (measures of success + points of frictions)
-
-**measure of success**
-1. anything >= 100 years in human span
-2. there should be moving/transcendence of time
-3. experiencial - Momo should be able to experience it
-
-- brainstorm
-1. chernobyl - elephant's foot
-2. waste production - diapers
-3. coal burning in Dhanbad
-4. natural shaping of statue/monuments + human interactions + 
-5. Nature of PI -> biggest prime -> kosch -> fibbonacci
-6. recusion (kosch tree, bacteria, cellular automata, random number generation)
-7. skate park thing ()
-8. items put inside the voyeger
-9. music a person sufferring through dimentia - collection of album (collection of things that are static). Interstellar soundtrack
-
-**10 mins**
-1. sound / music / audio / polyrhythm
-2. visual
-3. objects / collection of objects
-4. algorithms / fibbonacci / pi / 
-
-* combination of music + fibbonacci series -> bpm + randomness
-* birth & death of star - show evolution of things that are beyond (bonsai taking)
-    - eg: houdini magic of card 
-* natural decay / or nature contributing to our planet
-* interjection of us/user
-
-**vote**
-2 x 2 matrix
-dot vote
-
-- prototype
-- finesse
-- ppt
+Govind, Siddhant
 
 **Our team Feedback**
 - get to the point faster
@@ -308,12 +292,6 @@ dot vote
 - we in some ways over emphasised
 
 "I am here to make mistakes" - "experiment" 
-
------
-
-# Feedback
-
-Govind, Siddhant
 
 **Start**
 - going broader with our ideas (we did, but)

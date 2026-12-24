@@ -12,9 +12,9 @@ projects:
 ---
 # Intro to Workshops
 
-# Tutor
-Andrea Desiato Uabldo - from south of Italy, CIID 2018 (in copenhagen) - advertising, teaching, freelancing
-Jose Chavarria - 
+## People
+**Andrea Desiato Uabldo**
+from south of Italy, CIID 2018 (in copenhagen) - advertising, teaching, freelancing
 
 # Tools
 

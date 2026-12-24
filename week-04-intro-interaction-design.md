@@ -20,38 +20,14 @@ ideas:
 ---
 # Intro to interaction design
 
-## Tutor
-- Erik Dahl (https://www.dahl.studio/)
+## People
+**Erik Dahl**
+- https://www.dahl.studio/
 - Anthropologist, independent, been teaching at CIID since 2018
-
 
 ## About
 
-who am I?
-
-what do I hope to get out of this week?
-- what's the grammer or communication
-
-what is interaction design for me?
-- any communication b/w two faces
-
-what is an example of an interaction?
-- operating an oven
-- chatting with a chatbot
-
-
-it's the language
-we would be focusing on computational design than. many of the interactions would be 
-
-goal: the platform for myself to build upon
-
-interaction 
-
-Edic: capitalism / interaction designs has been coopted by corporations. design is not art, by nature, it's made to be 'used' for others. there's tension b/w things we are making does not need to be coopted
-
-interaction vs industrial - having a computational capability is something that interaction focuses on vs industrial
-
-## History of Interaction Design
+### History of Interaction Design
 
 [Douglas Engelbart mother of all demos](https://youtu.be/yJDv-zdhzMY?si=YygepN5DYz4v_Trd)
 
@@ -182,6 +158,31 @@ Particularly, I feel, this framework might be useful is in situations where ther
 -----
 
 # Exercises
+
+## What does interaction design mean to me?
+
+what do I hope to get out of this week?
+- what's the grammer or communication
+
+what is interaction design for me?
+- any communication b/w two faces
+
+what is an example of an interaction?
+- operating an oven
+- chatting with a chatbot
+
+
+it's the language
+we would be focusing on computational design than. many of the interactions would be 
+
+goal: the platform for myself to build upon
+
+interaction 
+
+Edic: capitalism / interaction designs has been coopted by corporations. design is not art, by nature, it's made to be 'used' for others. there's tension b/w things we are making does not need to be coopted
+
+interaction vs industrial - having a computational capability is something that interaction focuses on vs industrial
+
 
 ## Computational device
 

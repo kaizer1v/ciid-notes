@@ -12,8 +12,8 @@ tools:
   - Data Visualisation / Humanisation
   - Data Scraping
 exercises:
-  - Activity 01 - Data Personalities
-  - Activity 02 - Bergamo Circular Economy
+  - Data Personalities
+  - Bergamo Circular Economy
 projects:
   - prj-07-08-09-10-data-nature-people
 ideas:
@@ -23,7 +23,7 @@ ideas:
 ---
 # Data as design material
 
-## Tutor
+## People
 Michael Brenner - This is part of the life centered design
 
 ![how to work with data](notes-assets/w07-rules.png)
@@ -98,7 +98,7 @@ One of the best ways to find data is looking at open data. There are many and yo
 
 # Exercises
 
-## Activity 01 - Data Personalities
+## Data Personalities
 
 1. How do I feel about data? _I love it_ : it has helped answer a lot of assumptions and it should be open and accessible
 2. Design and data... _should be together_ : 
@@ -122,7 +122,7 @@ Who, what, when and why?
 * what does it taste like? / what do you eat it with?
 - why is 'circular'?
 
-## Activity 02 - Bergamo Circular Economy
+## Bergamo Circular Economy
 Bergamo is trying to figure out how to repair and re-use consumer goods and hmt (how-might-they) enable this. The bg context [to this is](https://drive.google.com/drive/u/0/folders/1JKQ3s_TE3us1rPjtUCKF67HA48ELfvdb). This is all related to policy changes from climate change. So some of the initiatives, ideas that they have implemented are
 - have a 2nd hand market and also incentivise people & sellers for doing this
 - integrating tech & data to monitor/read etc.

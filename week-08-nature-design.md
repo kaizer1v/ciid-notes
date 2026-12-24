@@ -21,7 +21,7 @@ ideas:
   - 
 ---
 # Nature Inspired Design
-## Tutor
+## People
 Lorenzo Costanzo - an expert in nature inspired design and is an expert in the field. From Italy (from close to the dolomites)
 - phd in chemistry, photocatalysis
 

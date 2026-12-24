@@ -17,7 +17,7 @@ ideas:
   - a picture album of hacks and observations
 ---
 # Video Ethnography
-## Tutor
+## People
 Priscilla Ferreira - Originally from Brazil, runs a studio in Paris
 
 ## About

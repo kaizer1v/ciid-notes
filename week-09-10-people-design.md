@@ -35,7 +35,7 @@ ideas:
 ---
 # People Centred Design
 
-## Tutor
+## People
 - Shruti Ramaiah - she/her IDEO, Zalando, Researcher, Munich, women's health in Bihar, N26 (finance / banking), The studio - which iniated from IDEO. Works independently, mentors. expertises in health
 - shruti.ramaiah@gmail
 - 0 to 1, startups how to scale, how to close

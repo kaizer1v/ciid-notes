@@ -16,11 +16,14 @@ ideas:
 ---
 # Intro to Programming / Creative coding
 
-## Tutor
-* Dennis Paul - https://www.ciid.dk/community/dennis-paul (Munich, Germany)
-* Jose
-- Dennis is a German, from Munich. Loves nerd t-shirts. Loves cycling and hates 'mobile' stands on his bike(cycle).
+## People
+### Dennis Paul
+https://www.ciid.dk/community/dennis-paul (Munich, Germany)
+- Loves nerd t-shirts. Loves cycling and hates 'mobile' stands on his bike(cycle).
 - Dennis also had an exhibition called 'Backroom' - exhibited sounds
+
+### Jose
+- Into hardware + software + tangible media and also synth
 
 -----
 
@@ -242,6 +245,8 @@ projection mapping
 - wtf is processing vs p5 vs openframeworks
 - how-tf does vscode works, can I write some plugins for myself?
 - hack macos and write custom shortcuts / commands and ifttt stuff
+- generative design elements for a 'farm plot' that has permutations of types of plants, trees, vegetation etc. - almost like Owen D Pomery's airbnb
+- using generative algorithms to generate colours that are appealing. [read](https://programmingdesignsystems.com/color/a-short-history-of-color-theory/index.html)
 
 # Learnings
 - keep brainstorming very visual
