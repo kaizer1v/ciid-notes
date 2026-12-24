@@ -3,7 +3,7 @@
 import { cp, mkdir, readdir, rm, writeFile } from 'node:fs/promises'
 import { execFile } from 'node:child_process'
 import { promisify } from 'node:util'
-import { dirname, resolve } from 'node:path'
+import { dirname, resolve, posix } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { BRANCH, openNotes } from './notes.js'
 import { loadWeeks, buildGraph } from './graph.js'
@@ -29,11 +29,12 @@ async function prepareFolder() {
 
 // Paths of the images used in the markdown, relative to the root of the repo.
 // Example: "![](01.png)" with base "projects/prj-02/" -> "projects/prj-02/01.png"
+// normalize drops a leading "./", so "./01.png" gives the same path as "01.png"
 function findImages(sections) {
   const paths = sections.flatMap(({ base, markdown }) =>
     [...markdown.matchAll(/!\[[^\]]*\]\(([^)\s]+)/g)]
       .filter(match => !/^https?:/.test(match[1]))
-      .map(match => base + decodeURIComponent(match[1])))
+      .map(match => posix.normalize(base + decodeURIComponent(match[1]))))
   return [...new Set(paths)]
 }
 
