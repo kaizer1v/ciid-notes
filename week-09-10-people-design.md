@@ -29,7 +29,7 @@ exercises:
   - Building the prototype
   - Validate the Idea (second round of )
 projects:
-  - prj-07-08-09-10-data-nature-people
+  - prj-07080910-research
 ideas:
   - state strong assumptions/opinions and validate them
 ---

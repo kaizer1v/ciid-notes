@@ -16,7 +16,7 @@ exercises:
   - Zoom in & zoom out
   - Think like an ecosystem
 projects:
-  - prj-07-08-09-10-data-nature-people
+  - prj-07080910-research
 ideas:
   - 
 ---

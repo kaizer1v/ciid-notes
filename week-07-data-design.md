@@ -15,7 +15,7 @@ exercises:
   - Data Personalities
   - Bergamo Circular Economy
 projects:
-  - prj-07-08-09-10-data-nature-people
+  - prj-07080910-research
 ideas:
   - Setup an AI agent that acts like a researcher for me
   - Understand & write about working with a researcher 

@@ -10,7 +10,7 @@ exercises:
   - Human Computer
   - Interaction + computation
 projects:
-  - prj-05-6-programming
+  - prj-0506-programming
 ideas:
   - 
 ---
