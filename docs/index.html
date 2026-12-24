@@ -5,6 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>CIID network</title>
   <link rel="icon" href="data:,">
+  <!-- JetBrains Mono from Google Fonts. display=swap shows text in a fallback font while it loads -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400..700&display=swap">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -16,9 +20,14 @@
   <main>
     <div id="chart"></div>
     <dialog id="panel" aria-labelledby="panel-title">
+      <div id="panel-resize" role="separator" aria-orientation="vertical" aria-label="Resize the notes panel" tabindex="0"></div>
       <header>
         <p id="panel-type"></p>
-        <button id="panel-close" type="button" aria-label="Close">✕</button>
+        <div id="panel-actions">
+          <button id="panel-previous" type="button" aria-label="Previous">‹</button>
+          <button id="panel-next" type="button" aria-label="Next">›</button>
+          <button id="panel-close" type="button" aria-label="Close">✕</button>
+        </div>
         <h2 id="panel-title"></h2>
       </header>
       <div id="panel-body"></div>

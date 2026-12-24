@@ -1,13 +1,26 @@
 import * as d3 from 'https://cdn.jsdelivr.net/npm/d3@7.9.0/+esm'
 import { createPanel } from './panel.js'
 
-const SIZE = 1380          // the drawing is a square, centred on 0,0
-const RING = { root: 0, title: 160, leaf: 420 }
-const ZONE = 655           // radius of the week zones
+// Every type has its own ring, from the centre out: modules, people, tools, then
+// exercises and projects. Labels point outwards, so the gap between two rings
+// is as long as the longest label on the inner one (MAX_CHARS, 9px a letter)
+const RING = { root: 0, title: 100, tutor: 270, tools: 460, exercises: 650, projects: 650 }
+const MAX_CHARS = { title: 17, tutor: 17, tools: 17, exercises: 24, projects: 24 }
+const BAND_GAP = 22        // a dotted circle this far inside a ring starts its band
+const BANDS = [
+  { radius: RING.tutor - BAND_GAP, label: 'People' },
+  { radius: RING.tools - BAND_GAP, label: 'Tools' },
+  { radius: RING.exercises - BAND_GAP, label: 'Exercises & projects' }
+]
+const ZONE = 895           // radius of the week zones, just past the longest outer label
+const SIZE = 2 * (ZONE + 50)   // the drawing is a square, centred on 0,0, with room for the week names
 const MIN_SLOTS = 3.3      // width of a zone without leaves, enough for its title
 const EDGE = 8             // space between a node and the edge of its zone
 const TYPES = ['tutor', 'tools', 'exercises', 'projects']
-const NAMES = { root: 'Programme', title: 'Module', tutor: 'Tutor', tools: 'Tool', exercises: 'Exercise', projects: 'Project' }
+// Words shown to readers. The keys stay as in the front matter, so "tutor:" in a
+// note still works and is shown as "Person" in the panel and "People" on the button
+const NAMES = { root: 'Programme', title: 'Module', tutor: 'Person', tools: 'Tool', exercises: 'Exercise', projects: 'Project' }
+const PLURALS = { tutor: 'People', tools: 'Tools', exercises: 'Exercises', projects: 'Projects' }
 // Each type has its own shape too, so colour is never the only clue
 const SHAPES = {
   root: d3.symbolCircle, title: d3.symbolCircle,
@@ -17,8 +30,13 @@ const SHAPES = {
 const AREA = { root: 4200, title: 260 }
 
 const shape = type => d3.symbol(SHAPES[type], AREA[type] ?? 130)()
-const ringOf = d => RING[d.type] ?? RING.leaf
-const shorten = s => s.length > 27 ? `${s.slice(0, 26).trimEnd()}…` : s
+const ringOf = d => RING[d.type]
+// Cuts a label to fit the gap before the next ring. The full name is in the tooltip
+// Example: shorten({ type: 'tools', label: 'Interaction design process framework' }) -> 'Interaction desi…'
+function shorten({ type, label }) {
+  const max = MAX_CHARS[type]
+  return max && label.length > max ? `${label.slice(0, max - 1).trimEnd()}…` : label
+}
 // ['5', '6'] -> "Weeks 5–6"
 const weekText = ({ weeks }) => weeks.length > 1 ? `Weeks ${weeks[0]}–${weeks.at(-1)}` : weeks.length ? `Week ${weeks[0]}` : ''
 
@@ -55,7 +73,10 @@ function makeZones(nodes, neighbours) {
     parents[Math.floor(parents.length / 2)].leaves.push(leaf)
   }
 
-  const slots = z => Math.max(z.leaves.length + 1.2, MIN_SLOTS)
+  // Leaves on different rings do not take each other's place, so a zone is as
+  // wide as its busiest ring. Example: 12 tools and 5 exercises -> 12 slots, plus a margin
+  const busiest = z => Math.max(0, ...d3.rollup(z.leaves, v => v.length, ringOf).values())
+  const slots = z => Math.max(busiest(z) + 1.2, MIN_SLOTS)
   const step = 2 * Math.PI / d3.sum(zones, slots)
   let start = 0
   for(const zone of zones) {
@@ -68,7 +89,10 @@ function makeZones(nodes, neighbours) {
       Object.assign(d, { zone, angle, x: Math.sin(angle) * r, y: -Math.cos(angle) * r })
     }
     place(zone.title, middle)
-    zone.leaves.forEach((leaf, i) => place(leaf, middle + (i - (zone.leaves.length - 1) / 2) * step))
+    // Each ring of the zone is centred on its own, one slot (step) apart
+    for(const ring of d3.groups(zone.leaves, ringOf).map(([, leaves]) => leaves)) {
+      ring.forEach((leaf, i) => place(leaf, middle + (i - (ring.length - 1) / 2) * step))
+    }
   }
   return zones
 }
@@ -117,7 +141,7 @@ function drawChart({ nodes, links }) {
   const svg = d3.select('#chart').append('svg')
     .attr('viewBox', [-SIZE / 2, -SIZE / 2, SIZE, SIZE])
     .attr('role', 'group')
-    .attr('aria-label', 'Network of CIID modules with their tutors, tools, exercises and projects')
+    .attr('aria-label', 'Network of CIID modules with their people, tools, exercises and projects')
   const scene = svg.append('g')
 
   // --- Zones, every second one is grey ---
@@ -136,6 +160,12 @@ function drawChart({ nodes, links }) {
   // Marks where the year starts
   scene.append('line').attr('class', 'start').attr('y1', -ZONE - 26).attr('y2', 0)
 
+  // --- Dotted circles between the rings, named at the top, left of the start line
+  // where the last weeks have few nodes ---
+  const band = scene.append('g').attr('class', 'bands').selectAll('g').data(BANDS).join('g')
+  band.append('circle').attr('r', d => d.radius)
+  band.append('text').attr('x', -8).attr('y', d => -d.radius - 10).text(d => d.label)
+
   const link = scene.append('g').selectAll('line').data(links).join('line').attr('class', 'link')
 
   const node = scene.append('g').selectAll('g').data(nodes, d => d.id).join('g')
@@ -145,7 +175,7 @@ function drawChart({ nodes, links }) {
     .attr('aria-label', d => `${NAMES[d.type]}: ${d.label}`)
   node.append('circle').attr('r', 13).attr('fill', 'transparent')   // easier to hover
   node.append('path').attr('class', 'mark').attr('d', d => shape(d.type))
-  const label = node.append('text').text(d => d.type === 'title' ? d.label : shorten(d.label))
+  const label = node.append('text').text(shorten)
 
   const simulation = d3.forceSimulation(nodes)
     .force('link', d3.forceLink(links).id(d => d.id).strength(0.04)
@@ -237,8 +267,26 @@ function drawChart({ nodes, links }) {
     })
 
   // --- Panel with the notes of the clicked node ---
+  // Reading order for the previous and next buttons: the centre, then clockwise
+  // around the circle, each module followed by the items in its zone.
+  // Example: CIID, Team Building, Momo Miyazaki, Ice breakers, ..., Intro Labs, ...
+  const order = [byId.get('root'), ...zones.flatMap(zone => [zone.title, ...zone.leaves])]
+
+  // The nearest node before (-1) or after (1) `d` whose type is not hidden
+  function stepFrom(d, direction) {
+    for(let i = order.indexOf(d) + direction; i >= 0 && i < order.length; i += direction) {
+      if(!hidden.has(order[i].type)) return order[i]
+    }
+    return null
+  }
+  const steps = d => ({ previous: stepFrom(d, -1)?.label, next: stepFrom(d, 1)?.label })
+
   const panel = createPanel({
     onModule: id => open(byId.get(id)),
+    onStep: direction => {
+      const d = selected && stepFrom(selected, direction)
+      if(d) open(d)
+    },
     onClose: () => {
       const last = selected
       selected = null
@@ -252,7 +300,7 @@ function drawChart({ nodes, links }) {
     selected = d
     node.classed('selected', n => n === d)
     clear()
-    panel.show({ id: d.id, type: d.type, label: d.label, name: NAMES[d.type], icon: shape(d.type) })
+    panel.show({ id: d.id, type: d.type, label: d.label, name: NAMES[d.type], icon: shape(d.type), ...steps(d) })
   }
 
   // --- Drag a node, scroll to zoom, drag the background to pan ---
@@ -294,16 +342,17 @@ function drawChart({ nodes, links }) {
     button.attr('aria-pressed', type => String(!hidden.has(type)))
     node.style('display', d => hidden.has(d.type) ? 'none' : null)
     link.style('display', d => hidden.has(d.target.type) ? 'none' : null)
+    if(selected) panel.setSteps(steps(selected))   // hidden types are skipped
   }
   applyFilter()   // the address may already contain a filter
 
   button.append('svg').attr('width', 14).attr('height', 14).attr('viewBox', '-8 -8 16 16').attr('aria-hidden', 'true')
     .append('path').attr('class', 'mark').attr('d', shape)
-  button.append('span').text(d => `${d[0].toUpperCase()}${d.slice(1)} (${nodes.filter(n => n.type === d).length})`)
+  button.append('span').text(d => `${PLURALS[d]} (${nodes.filter(n => n.type === d).length})`)
 
   // --- Table with the same data ---
   const table = d3.select('#table')
-  table.append('thead').append('tr').selectAll('th').data(['Module', 'Week', ...TYPES]).join('th').text(d => d[0].toUpperCase() + d.slice(1))
+  table.append('thead').append('tr').selectAll('th').data(['Module', 'Week', ...TYPES.map(t => PLURALS[t])]).join('th').text(d => d)
   table.append('tbody').selectAll('tr').data(nodes.filter(d => d.type === 'title')).join('tr')
     .selectAll('td').data(d => {
       const near = [...neighbours.get(d.id)].map(id => byId.get(id))
